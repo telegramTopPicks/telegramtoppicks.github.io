@@ -1,0 +1,15 @@
+<section class="metrics">
+<h2>인원 변화</h2>
+<div class="metrics-grid">
+{% for span in (1..2) %}
+{% if span == 1 %}{% assign trend = item.d1 %}{% assign duration = '전일 대비' %}{% else %}{% assign trend = item.d7 %}{% assign duration = '7일 전 대비' %}{% endif %}
+<div>{{ duration }}{% if trend %}<strong class="{% if trend.delta > 0 %}positive{% elsif trend.delta < 0 %}negative{% endif %}">{% if trend.delta > 0 %}+{% endif %}{{ trend.delta }}명 ({{ trend.pct }}%)</strong><small>{{ trend.date }} 기준</small>{% else %}<strong>비교 자료 부족</strong>{% endif %}</div>
+{% endfor %}
+</div>
+<p>{{ item.state | default: '이전 자료' }}{% if item.observed %} · 인원 확인일 {{ item.observed }}{% endif %}{% if item.lastPost %} · 수집처의 마지막 게시 기록 {{ item.lastPost }}{% endif %}</p>
+{% if item.state == '재확인 필요' %}<p>수집처에서 두 차례 이상 목록을 찾지 못했습니다. 삭제 여부는 확인되지 않았습니다.</p>{% endif %}
+<a href="/ranking/">급상승 채널 비교 →</a>
+</section>
+{% if item.linkState %}<p class="note">{{ item.linkState }} · {{ item.linkCheck }}{% if item.linkState == '주소 재확인 필요' %} · 두 차례 이상 공개 채널 또는 그룹 페이지를 확인하지 못했습니다. 주소 변경 가능성이 있습니다.{% endif %}</p>{% endif %}
+{% if item.series %}<details class="records"><summary>과거 인원 기록 보기</summary><p>수집처의 기록이 있는 날짜만 표시합니다.</p>
+{% for sample in item.series %}<div class="row"><time>{{ sample[0] }}</time><b>{{ sample[1] }}명</b></div>{% endfor %}</details>{% endif %}

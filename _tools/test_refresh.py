@@ -28,4 +28,8 @@ class Tests(unittest.TestCase):
         self.assertFalse(handle({'username':'../abc'}))
         self.assertIsNone(change({'2026-03-07':0,'2026-03-08':9},date(2026,3,8),1))
         with self.assertRaises(RuntimeError):update([],{}, {},Fixture(),DAY)
+    def test_link(self):
+        self.assertEqual(link_state(404,"",False),"missing")
+        self.assertEqual(link_state(429,"",False),"unknown")
+        self.assertEqual(link_state(200,'<div class="tgme_page_extra">14 subscribers</div>',False),"ok")
 if __name__=='__main__':unittest.main()

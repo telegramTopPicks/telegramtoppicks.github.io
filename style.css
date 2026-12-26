@@ -41,3 +41,13 @@ article,article .row{min-width:0}article p{overflow-wrap:anywhere}@media(max-wid
 .reading>div a:hover{border-color:#1476fa}.reading span{display:block;color:#506480;font-size:14px;margin-top:6px}
 .crumb{overflow-wrap:anywhere}.questions h2,.reading h2,.compare h2{font-size:23px}
 @media(max-width:700px){.manual{font-size:16px;margin:24px auto}.manual h2,.compare h2{font-size:21px}.compare,.lead{padding:18px}.reading>div{grid-template-columns:1fr}}
+.monitor,.metrics{padding:18px 22px;border-radius:16px;background:#f4f8fe;margin-top:24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;color:#435673;font-size:14px}
+.monitor span{margin-right:auto}.monitor a,.metrics a,.hint a{color:#075ec8;display:inline;font-weight:600}
+.metrics{display:block;margin-top:-10px}.metrics h2{font-size:20px}.metrics-grid,.discover{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:12px 0}
+.metrics-grid>div,.discover a{border-radius:12px;background:white;padding:14px}.metrics-grid strong{display:block;font-size:19px;margin:6px 0;color:#344a69}
+.metrics p{margin:8px 0}.metrics-grid .positive,.growth{color:#047851}.metrics-grid .negative{color:#c1384a}.growth{margin:12px 0 0;font-size:13px;font-weight:600}
+.discover a{display:block;overflow-wrap:anywhere;text-decoration:none}.discover small{margin-top:6px}
+#new,#rising{scroll-margin-top:90px}
+#explain{margin:-6px 0 18px;color:#516785;font-size:14px}
+@media(max-width:700px){.monitor,.metrics{padding:14px;gap:10px}.monitor span{width:100%}.monitor a{font-size:13px}.growth{font-size:12px}.rates button{padding:8px}}
+.records{margin:0 0 26px}.records .row{justify-content:space-between;max-width:450px;padding:8px 0;border-bottom:1px solid #e5edf8}.records p{font-size:14px;margin:12px 0}

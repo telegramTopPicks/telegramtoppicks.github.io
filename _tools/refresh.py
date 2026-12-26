@@ -97,7 +97,7 @@ def update(rows,hist,old,api,day):
         if link and info.get('language')=='ko' and info.get('type')=='channel':
             new.setdefault(h,dict(id=h,first=today,url=link))
     quick=os.getenv('GITHUB_EVENT_NAME')=='push'
-    for kind,limit in [('channel',3 if quick else 8),('group',1 if quick else 2)]:
+    for kind,limit in [('channel',6 if quick else 8),('group',1 if quick else 2)]:
         for page in range(1,limit+1):
             res=api.get(f'?language=ko&type={kind}&sort=members&perPage=20&page={page}')
             if not res or not res.get('channels'):break
@@ -113,10 +113,12 @@ def update(rows,hist,old,api,day):
             if row.get('reviewed')!=today:row['missing']=row.get('missing',0)+1
             row['reviewed']=today
         elif handle(res.get('channel'))==h:record(res['channel'],res.get('stats') or {})
-    if not seen:raise RuntimeError('No valid measurements. Previous files left unchanged.')
+    if not seen:raise RuntimeError('No new API readings')
+    seen.update(x['slug'] for x in rows if x.get('observed')==today and x['slug'] in hist and today in hist[x['slug']])
+
     # Keep historical API readings separate from our daily observations.
     for row in sorted(rows,key=lambda x:x.get('historyCheck',''))[:]:
-        if api.calls>=(13 if quick else 245 if KEY else 69) or api.stopped:break
+        if api.calls>=(17 if quick else 245 if KEY else 69) or api.stopped:break
         h=row['slug']
         if h not in seen or row['group']:continue
         if all(change(hist[h],day,n) for n in (1,7)):continue
@@ -157,11 +159,42 @@ def update(rows,hist,old,api,day):
         review=sum(x['state'] in ('재확인 필요','최근 게시 확인 필요','활동 저조') for x in rows))
     return report
 
+def link_state(status,body,group):
+    # A generic Telegram user/contact landing page can also return HTTP 200.
+    if status in (404,410):return 'missing'
+    if status!=200:return 'unknown'
+    extra=re.search(r"""class=["']tgme_page_extra["'][^>]*>(.*?)</div>""",body,re.S)
+    if extra and ('members' if group else 'subscribers') in extra[1].lower():return 'ok'
+    if 'tgme_page_action' in body and ('Send Message' in body or 'Contact' in body):return 'missing'
+    return 'unknown'
+
+def check_links(rows):
+    client=build_opener(NoRedirect)
+    queue=sorted(rows,key=lambda x:x.get('linkCheck',''))
+    for row in queue[:5 if os.getenv('GITHUB_EVENT_NAME')=='push' else 22]:
+        if not HANDLE.fullmatch(row['id']):continue
+        request=Request('https://t.me/'+row['id'],headers={'User-Agent':'TelegramTopPicks-LinkCheck/1.0','Accept-Language':'en'})
+        try:
+            with client.open(request,timeout=8) as page:
+                state=link_state(page.status,page.read(90000).decode('utf8','ignore'),row['group'])
+        except HTTPError as e:
+            if e.code in (403,429):break
+            state=link_state(e.code,'',row['group'])
+        except OSError:state='unknown'
+        if state=='missing' and row.get('linkCheck')!=str(DAY):
+            row['misses']=row.get('misses',0)+1
+        if state=='ok':row['misses']=0
+        row['linkCheck']=str(DAY)
+        row['linkState']='주소 재확인 필요' if row.get('misses',0)>=2 else '공개 링크 확인' if state=='ok' else '링크 확인 보류'
+        time.sleep(1.5)
+
 def main():
     files=[ROOT/p for p in ['_data/channels.json','_tools/history.json','_data/monitor.json']]
     rows,hist,old=[json.loads(f.read_text()) if f.exists() else {} for f in files]
     api=Client()
     report=update(rows,hist,old,api,DAY)
+    check_links(rows)
+    report['links']=sum(row.get('linkCheck')==str(DAY) for row in rows)
     for f,x in zip(files,[rows,hist,report]):
         f.write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
     print('Updated',report['updated'],'of',len(rows),'Requests',api.calls,'Review',report['review'],'Discovered',len(report['new']))
