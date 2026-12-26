@@ -2,5 +2,17 @@
 layout: null
 ---
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{% for entry in site.pages %}{% if entry.layout == 'directory' %}{% assign route = entry.url | remove: 'index.html' %}{% unless route == '/search/' or route == '/favorites/' %}<url><loc>https://telegramtoppicks.github.io{{ route }}</loc></url>
-{% endunless %}{% endif %}{% endfor %}</urlset>
+{% for entry in site.pages %}{% if entry.layout == 'directory' %}
+{% assign route = entry.url | remove: 'index.html' %}
+{% unless route == '/favorites/' %}
+{% assign modified = '2026-12-27' %}
+{% assign parts = route | split: '/' %}
+{% if parts[1] == 'channel' %}
+{% assign record = site.data.channels | where: 'slug', parts[2] | first %}
+{% if record.observed and record.observed > modified %}{% assign modified = record.observed %}{% endif %}
+{% elsif parts[1] != 'guide' and site.data.monitor.day > modified %}
+{% assign modified = site.data.monitor.day %}
+{% endif %}
+<url><loc>https://telegramtoppicks.github.io{{ route | xml_escape }}</loc><lastmod>{{ modified }}</lastmod></url>
+{% endunless %}{% endif %}{% endfor %}
+</urlset>
