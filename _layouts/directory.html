@@ -10,7 +10,7 @@
 {% assign slug = parts[2] %}{% assign item = db | where: 'slug', slug | first %}
 {% capture heading %}{{ item.name }} (@{{ item.id }}){% endcapture %}
 {% assign about = item.desc %}{% assign list = db | where: 'cat', item.cat %}
-{% when 'search' %}{% assign heading = '텔레그램 채널 검색' %}
+{% when 'search' %}{% assign heading = '텔레그램 채널 검색' %}{% assign about = '채널명이나 관심 주제, @아이디를 입력하세요. t.me 공개 주소를 붙여 넣어 채널과 그룹방을 찾을 수도 있습니다.' %}
 {% when 'favorites' %}{% assign heading = '즐겨찾기' %}{% assign about = '이 브라우저에 저장한 채널과 그룹방을 모았습니다.' %}
 {% when 'ranking' %}{% assign heading = '텔레그램 채널 순위' %}{% assign about = '등록된 채널만 구독자 수로 비교합니다. 그룹방은 순위에서 제외합니다.' %}{% assign list = db | where_exp: 'row', 'row.cat != "groups"' | sort: 'num' | reverse %}
 {% when 'guide' %}
@@ -22,6 +22,14 @@
 {% capture about %}{{ list.first.label }} 분야의 채널 {{ list.size }}개를 비교하고 관심 있는 채널을 저장하세요.{% endcapture %}
 {% if section == 'groups' %}{% assign heading = '텔레그램 방 추천' %}{% assign about = '한국어로 대화할 수 있는 그룹방입니다. 참여 전에 공지와 운영 규칙을 확인하세요.' %}{% endif %}
 {% if section == 'stock' %}{% assign about = '국내외 주식부터 공시·실적, 증권사 리서치까지 필요한 정보를 골라 보세요.' %}{% endif %}
+{% endcase %}
+{% case section %}
+{% when 'economy' %}{% assign about = '물가·금리 지표를 해설하는 채널부터 중국 시장, 해외 채권, 부동산 소식까지 주제별로 찾아보세요.' %}
+{% when 'news' %}{% assign about = '빠른 속보와 탐사보도, 정책 소식, 제약·바이오 전문 뉴스를 비교해 나에게 필요한 소식만 구독하세요.' %}
+{% when 'tech' %}{% assign about = '텔레그램 사용 팁과 AI 활용법을 읽거나, 반도체·소프트웨어 기업을 다루는 산업 리서치를 찾아보세요.' %}
+{% when 'crypto' %}{% assign about = '해외 암호화폐 뉴스와 한국어 번역, 온체인 데이터 해설을 구분해 보고 원문 출처를 비교하세요.' %}
+{% when 'shopping' %}{% assign about = '국내 커뮤니티 특가와 예약 판매 알림을 모았습니다. 구매 전에 판매처에서 배송비와 할인 조건을 확인하세요.' %}
+{% when 'life' %}{% assign about = '영화관 예매 알림, 가수 소식, 대기질 정보, 매일 읽을 짧은 글을 관심사에 따라 골라보세요.' %}
 {% endcase %}
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 {% include metadata.html %}
