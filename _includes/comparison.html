@@ -1,0 +1,9 @@
+{% assign peers = list | where: 'topic', item.topic | sort: 'num' | reverse %}
+{% for peer in peers %}{% if peer.slug == slug %}{% assign pos = forloop.index %}{% break %}{% endif %}{% endfor %}
+{% assign following = peers | slice: pos, 3 %}
+{% assign previous = peers | slice: 0, pos %}
+{% assign list = following | concat: previous %}
+<section class="compare"><h2>{{ item.topic }} 안에서 비교하기</h2>
+<p>등록된 {{ item.topic }} {% if item.group %}그룹 {{ peers.size }}개 중 멤버{% else %}채널 {{ peers.size }}개 중 구독자{% endif %} 수 기준 <strong>{{ pos }}위</strong>입니다. 집계 시점은 항목마다 다릅니다.</p>
+<p>{{ site.data.topics[item.topic] }}</p>
+<p><a href="/{{ item.cat }}/">{{ item.label }} 전체 보기 →</a>　<a href="/guide/{% if item.cat == 'stock' %}stock{% elsif item.group %}channels-and-groups{% else %}ranking{% endif %}/">비교 가이드 →</a></p></section>

@@ -13,6 +13,8 @@
 {% when 'search' %}{% assign heading = '텔레그램 채널 검색' %}
 {% when 'favorites' %}{% assign heading = '즐겨찾기' %}{% assign about = '이 브라우저에 저장한 채널과 그룹방을 모았습니다.' %}
 {% when 'ranking' %}{% assign heading = '텔레그램 채널 순위' %}{% assign about = '등록된 채널만 구독자 수로 비교합니다. 그룹방은 순위에서 제외합니다.' %}{% assign list = db | where_exp: 'row', 'row.cat != "groups"' | sort: 'num' | reverse %}
+{% when 'guide' %}
+{% assign heading = page.headline %}{% assign about = page.summary %}{% if parts[2] %}{% assign article_page = true %}{% endif %}
 {% when 'home' %}
 {% else %}
 {% assign list = db | where: 'cat', section %}
@@ -22,15 +24,11 @@
 {% if section == 'stock' %}{% assign about = '국내외 주식부터 공시·실적, 증권사 리서치까지 필요한 정보를 골라 보세요.' %}{% endif %}
 {% endcase %}
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ heading | escape }} | {% if section == 'home' %}주식 텔레그램·인기 채널 순위 및 검색{% else %}Telegram Top Picks{% endif %}</title>
-<meta name="description" content="{{ about | escape }}"><link rel="canonical" href="https://telegramtoppicks.github.io{{ canonical_path }}">
-<meta property="og:title" content="{{ heading | escape }}"><meta property="og:type" content="website"><meta property="og:url" content="https://telegramtoppicks.github.io{{ canonical_path }}"><meta property="og:description" content="{{ about | escape }}">
-{% if section == 'favorites' or section == 'search' %}<meta name="robots" content="noindex,follow">{% endif %}
-{% if section == 'home' %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Telegram Top Picks","url":"https://telegramtoppicks.github.io/","inLanguage":"ko-KR"}</script>{% endif %}
-<link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css?v=2"><script src="/app.js?v=2" defer></script></head>
+{% include metadata.html %}
+<link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css?v=3"><script src="/app.js?v=3" defer></script></head>
 <body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="istar" viewBox="0 0 24 24"><path d="m12 2 3 6.6 7.2 1-5.3 5.1 1.4 7.2-6.3-3.5-6.3 3.5 1.4-7.2-5.3-5.1 7.2-1Z"/></symbol><symbol id="isearch" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol><symbol id="i주식" viewBox="0 0 24 24"><path d="m2 17 7-7 4 4 9-10m-7 0h7v7"/></symbol><symbol id="i경제" viewBox="0 0 24 24"><path d="M2 9h20L12 3ZM5 12v6m5-6v6m4-6v6m5-6v6M2 21h20"/></symbol><symbol id="i뉴스" viewBox="0 0 24 24"><path d="M5 20h14a2 2 0 0 0 2-2V4H7v14a2 2 0 0 1-4 0V8h4m4 0h6m-6 4h6m-6 4h4"/></symbol><symbol id="i코인" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 7h6a2.5 2.5 0 0 1 0 5H9h5a2.5 2.5 0 0 1 0 5H8m2 0V7m2-2v2m0 10v2"/></symbol><symbol id="iIT·AI" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M10 10h4v4h-4Z"/></symbol><symbol id="i그룹방" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 5 0 0 1 14 0v2m0-17a4 4 0 0 1 0 8m2 3q4 1 4 6"/></symbol><symbol id="i전체" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol><symbol id="iarrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol><symbol id="icopy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16H3V3h13v2"/></symbol><symbol id="imenu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol><symbol id="ipeople" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 5 0 0 1 14 0v2m0-17a4 4 0 0 1 0 8m2 3q4 1 4 6"/></symbol></svg>
 <header><div class="wrap row"><a class="brand" href="/"><img alt="" src="/logo.svg" width="36" height="36">Telegram <em>Top Picks</em></a>
-<nav><a href="/">홈</a><a href="/search/">채널 검색</a><a href="/ranking/">채널 순위</a><a href="/stock/">주식 채널</a><a href="/groups/">그룹방</a><a href="/#guide">이용 가이드</a></nav>
+<nav><a href="/">홈</a><a href="/search/">채널 검색</a><a href="/ranking/">채널 순위</a><a href="/stock/">주식 채널</a><a href="/groups/">그룹방</a><a href="/guide/">이용 가이드</a></nav>
 <a class="favs" href="/favorites/"><svg class="ico" aria-hidden="true"><use href="#istar"/></svg> 즐겨찾기 <b id="count">0</b></a><button id="menu" aria-label="메뉴" aria-expanded="false"><svg class="ico" aria-hidden="true"><use href="#imenu"/></svg></button></div></header>
 
 <main data-view="{{ section }}">
@@ -49,11 +47,16 @@
 <use href="#plane" transform="translate(1102 53) rotate(-5 90 65) scale(1.08)"/><use href="#plane" transform="translate(248 115) rotate(13) scale(.39)" opacity=".75"/>
 <g fill="#58aaff"><use href="#spark" x="389" y="119"/><use href="#spark" x="1050" y="115"/><circle cx="319" cy="279" r="4"/><circle cx="1340" cy="169" r="5"/></g><g fill="#ffbf39"><use href="#spark" x="189" y="100"/><use href="#spark" x="1286" y="207"/></g>
 </svg>
-<div class="intro"><h1>텔레그램 채널 <em>추천</em></h1><p>주식부터 경제, 뉴스, IT까지 관심 있는 채널을 한곳에서 찾아보세요.</p>
+<div class="intro"><h1>텔레그램 채널 <em>추천</em></h1><p>관심 주제로 검색하거나 구독자 순위에서 한국어 채널을 찾아보세요.</p>
 <form role="search" action="/search/"><svg class="ico" aria-hidden="true"><use href="#isearch"/></svg><input name="q" type="search" aria-label="채널 검색" placeholder="채널명, 키워드 또는 @아이디 검색" autocomplete="off"><button>검색</button></form>
 <div class="quick"><strong>추천 검색어</strong><button>미국주식</button><button>경제</button><button>속보</button><button>AI</button></div></div></section>
 {% endif %}
 <div class="wrap" id="list">
+{% if section == 'guide' %}
+<div class="crumb"><a href="/">홈</a> / {% if article_page %}<a href="/guide/">이용 가이드</a> / {{ heading }}{% else %}이용 가이드{% endif %}</div>
+<div class="manual"><h1>{{ heading }}</h1><p class="lead">{{ about }}</p>{{ content }}</div>
+{% include reading.html %}
+{% else %}
 {% if item %}
 <div class="crumb"><a href="/">홈</a> / <a href="/{{ item.cat }}/">{{ item.label }}</a> / 상세 정보</div>
 <section class="profile" data-id="{{ item.id }}">
@@ -63,7 +66,8 @@
 <p>{{ about | escape }}</p><div class="row meta"><span class="tag">{{ item.topic }}</span>{% if item.group %}그룹 멤버{% else %}구독자{% endif %} {{ item.count }}명</div>
 <div class="actions"><button class="copy" aria-label="링크 복사"><svg class="ico"><use href="#icopy"/></svg></button><a class="out" href="https://t.me/{{ item.id }}" target="_blank" rel="noopener noreferrer">텔레그램에서 보기 ↗</a></div>
 <p class="hint">인원 출처 · {% if item.source == 'csv' %}TelegramChannels.io 수집 자료{% else %}텔레그램 공개 페이지의 검색 기록{% endif %} · 실시간 정보가 아닙니다.</p></section>
-<h2>같은 분야의 다른 {% if item.group %}그룹방{% else %}채널{% endif %}</h2>
+{% include comparison.html %}
+<h2>같은 주제의 다른 {% if item.group %}그룹방{% else %}채널{% endif %}</h2>
 {% elsif section != 'home' %}
 <div class="sub"><a href="/">홈으로 돌아가기</a><h1>{{ heading }}</h1><p>{{ about }}</p></div>
 {% endif %}
@@ -73,29 +77,32 @@
 <div class="stocknav"><button aria-pressed="true">전체 주식</button><button>미국주식</button><button>국내주식</button><button>공시·실적</button><button>증권사</button><button>산업분석</button></div>
 {% endif %}
 {% unless section == 'home' or section == 'favorites' %}<form role="search"><svg class="ico"><use href="#isearch"/></svg><input type="search" aria-label="목록 검색" placeholder="이 목록에서 채널명, 키워드, @아이디 검색"><button>검색</button></form>{% endunless %}
-<div class="row heading"><h2 id="title">{% if section == 'home' %}추천 채널{% elsif section == 'groups' %}그룹방 목록{% elsif section == 'ranking' %}구독자 순위{% else %}목록{% endif %}</h2><span id="total" aria-live="polite">{{ list.size }}</span>
+<div class="row heading"><h2 id="title">{% if section == 'home' %}추천 채널·그룹{% elsif section == 'groups' %}그룹방 목록{% elsif section == 'ranking' %}구독자 순위{% else %}목록{% endif %}</h2><span id="total" aria-live="polite">{{ list.size }}</span>
 {% unless section == 'ranking' %}<select aria-label="정렬"><option value="pick">추천순</option><option value="size">인원 많은 순</option><option value="name">이름순</option></select>{% endunless %}</div>
 {% endunless %}
+<template id="controls"><button class="save" aria-pressed="false"><svg class="ico"><use href="#istar"/></svg></button><div class="actions"><button class="copy" aria-label="링크 복사"><svg class="ico"><use href="#icopy"/></svg></button><a class="detail">상세보기</a><a class="out" target="_blank" rel="noopener noreferrer">텔레그램 ↗</a></div></template>
 <div id="grid">
 {% assign shown = 0 %}{% for c in list %}
 {% if item %}{% if c.slug == item.slug %}{% continue %}{% endif %}{% if shown >= 3 %}{% break %}{% endif %}{% endif %}
 {% assign shown = shown | plus: 1 %}
-<article data-id="{{ c.id }}" data-users="{{ c.num }}" data-topic="{{ c.topic }}">
+<article data-id="{{ c.id }}" data-users="{{ c.num }}" data-topic="{{ c.topic }}" data-label="{{ c.label }}">
 <div class="row"><span class="avatar a{{ shown | modulo: 9 }}">{{ c.label | slice: 0 }}{% if c.photo != '' %}<img referrerpolicy="no-referrer" loading="lazy" alt="" data-src="{{ c.photo }}">{% endif %}</span>
-<div class="name"><h3><a href="/channel/{{ c.slug }}/">{{ c.name | escape }}</a></h3><small>@{{ c.id }}</small></div>
-<button class="save" aria-label="{{ c.name | escape }} 즐겨찾기" aria-pressed="false"><svg class="ico"><use href="#istar"/></svg></button></div>
-<p>{{ c.desc | escape }}</p><div class="row meta"><span class="tag">{{ c.topic }}</span><svg class="ico"><use href="#ipeople"/></svg>{{ c.count }}명<span class="kind">{% if section == 'ranking' %}{{ shown }}위{% elsif c.group %}그룹방{% else %}채널{% endif %}</span></div>
-<div class="actions"><button class="copy" aria-label="링크 복사"><svg class="ico"><use href="#icopy"/></svg></button><a href="/channel/{{ c.slug }}/">상세보기</a><a class="out" href="https://t.me/{{ c.id }}" target="_blank" rel="noopener noreferrer">텔레그램 ↗</a></div></article>
+<div class="name"><h3><a href="/channel/{{ c.slug }}/">{{ c.name | escape }}</a></h3><small>@{{ c.id }}</small></div></div>
+<p>{{ c.desc | escape }}</p><div class="row meta"><span class="tag">{{ c.topic }}</span>{{ c.count }}명<span class="kind">{% if section == 'ranking' %}{{ shown }}위{% elsif c.group %}그룹방{% else %}채널{% endif %}</span></div></article>
 {% endfor %}</div>
 <div id="empty" hidden><p></p><a href="/">전체 채널 보기</a></div>
 <button id="more" hidden>더 보기</button>
 <p class="note">텔레그램 공개 검색 기록과 TelegramChannels.io 수집 자료 기준입니다. 인원 집계 시점이 다르며 실시간 순위가 아닙니다. 입장 전에 주소와 운영 주체를 확인하세요.</p>
 {% if section == 'stock' %}<section class="tips"><h2>주식 텔레그램 선택 가이드</h2><h3>기업 실적을 빠르게 확인하려면</h3><p>공시·실적에서 알림 채널을 찾고, 실제 매출액과 영업이익은 금융감독원 전자공시시스템의 원문과 비교하세요. 연결 실적과 별도 실적을 구분하면 서로 다른 수치를 비교하는 실수를 줄일 수 있습니다.</p><h3>미국 증시를 따라가려면</h3><p>미국주식 속보와 증권사 분석을 함께 읽어 보세요. 실적 발표가 정규장 전인지 장 마감 뒤인지 확인하고, 한국 시간으로 날짜가 달라지는 점도 살펴보세요.</p><h3>주식 리딩방에 주의하세요</h3><p>구독자 수는 투자 성과를 의미하지 않습니다. 수익을 보장하거나 개인 계좌로 입금을 요구하면 응하지 마세요.</p></section>{% endif %}
-<section id="guide"><h2>이용 가이드</h2>
+{% if section == 'home' %}
+<section class="compare"><h2>어떤 텔레그램 채널을 찾으세요?</h2><p>기업 발표를 먼저 확인하려면 <a href="/channel/maindisclosurenews/">주요공시 알리미</a>, 해설을 비교하려면 <a href="/stock/">주식 텔레그램 추천 목록</a>에서 증권사나 산업분석을 선택하세요. 대화가 목적이라면 <a href="/groups/">그룹방</a>에서 참여할 주제를 고를 수 있습니다.</p><p>등록된 채널의 규모를 비교하려면 <a href="/ranking/">구독자 순위</a>를, 이름이나 주소를 알고 있다면 <a href="/search/">채널 검색</a>을 이용하세요.</p></section>
+<section class="questions"><h2>자주 묻는 질문</h2>
 <details><summary>텔레그램 채널과 그룹방은 어떻게 다른가요?</summary>채널은 운영자가 발행하는 글을 구독하는 공간입니다. 그룹방은 참여자끼리 대화하는 공간으로, 방마다 발언 규칙이 다릅니다.</details>
 <details><summary>채널 추천과 순위는 어떻게 정하나요?</summary>추천순은 여러 분야를 비교할 수 있도록 편집한 순서입니다. 채널 순위는 이곳에 등록된 채널의 공개 자료에 나온 구독자 수를 기준으로 하며 그룹은 제외합니다. 인원수는 정보의 정확성이나 투자 성과를 뜻하지 않습니다.</details>
 <details><summary>즐겨찾기는 어디에 저장되나요?</summary>카드의 별을 누르면 지금 사용하는 브라우저에 저장됩니다. 다른 기기와 동기화되지 않으며 사이트 데이터를 지우면 사라집니다.</details>
-<details><summary>주식 채널에 들어가기 전에 무엇을 확인해야 하나요?</summary>금융사 공식 홈페이지의 채널 주소와 대조하세요. 원금이나 수익을 보장한다며 송금이나 앱 설치를 요구하는 경우 응하지 마세요. 이 목록은 투자 권유가 아닙니다.</details></section></div></main>
+<details><summary>주식 채널에 들어가기 전에 무엇을 확인해야 하나요?</summary>금융사 공식 홈페이지의 채널 주소와 대조하세요. 원금이나 수익을 보장한다며 송금이나 앱 설치를 요구하는 경우 응하지 마세요. 이 목록은 투자 권유가 아닙니다.</details></section>{% endif %}
+{% unless item %}{% include reading.html %}{% endunless %}
+{% endif %}</div></main>
 <footer><div class="wrap row">© Telegram Top Picks <a href="https://github.com/telegramTopPicks/telegramtoppicks.github.io/issues">정보 수정·삭제 요청 ↗</a></div>텔레그램과 독립적으로 운영됩니다. 공개 문의에 개인정보를 적지 마세요.</footer>
 <div id="toast" role="status"></div></body></html>
 

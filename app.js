@@ -11,7 +11,10 @@ all('nav a,.filters a').forEach(a=>{a.classList.toggle('active',!a.hash&&a.pathn
 document.addEventListener('error',e=>{if(e.target.matches?.('.avatar img'))e.target.remove()},true)
 all('.profile img').forEach(img=>{if(img.complete&&!img.naturalWidth)img.remove()})
 const clean=s=>s.toLowerCase().replace(/https?:\/\/|t\.me\/|[\s@#·/]/g,'')
-const terms=new Map(cards.map(a=>[a,clean(a.textContent+' '+a.dataset.topic+' '+(view==='stock'?'주식':''))]))
+read()
+$('#count').textContent=saved.size
+if(view!=='guide'){
+const terms=new Map(cards.map(a=>[a,clean(a.textContent+' '+a.dataset.label+' '+a.dataset.topic+' '+(view==='stock'?'주식':''))]))
 function render(){
  const q=clean(input?.value||''),fav=view==='favorites'
  const results=cards.filter(a=>(!fav||saved.has(a.dataset.id))&&(!topic||a.dataset.topic===topic)&&terms.get(a).includes(q))
@@ -19,10 +22,20 @@ function render(){
  if(sort?.value==='name')results.sort((a,b)=>a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent,'ko'))
  cards.forEach(a=>a.hidden=true)
  results.slice(0,limit).forEach(a=>{
+ if(!a.querySelector('.save')){
+ const controls=$('#controls').content.cloneNode(true),link=a.querySelector('h3 a')
+ const star=controls.querySelector('.save')
+ star.setAttribute('aria-label',link.textContent+' 즐겨찾기')
+ a.querySelector('.row').append(star)
+ controls.querySelector('.detail').href=link.href
+ controls.querySelector('.out').href='https://t.me/'+a.dataset.id
+ a.append(controls)
+ bind(a)
+ }
  a.hidden=false;$('#grid').append(a)
  let im=a.querySelector('img[data-src]');if(im){im.src=im.dataset.src;im.removeAttribute('data-src')}
  })
- all('[data-id]').forEach(a=>a.querySelector('.save').setAttribute('aria-pressed',saved.has(a.dataset.id)))
+ all('[data-id] .save').forEach(btn=>{const a=btn.closest('[data-id]');btn.setAttribute('aria-pressed',saved.has(a.dataset.id))})
  $('#count').textContent=saved.size
  if($('#total'))$('#total').textContent=results.length
  $('#empty').hidden=results.length>0
@@ -40,7 +53,7 @@ if(input){
 all('.stocknav button').forEach((b,i)=>b.onclick=()=>{topic=i?b.textContent:'';all('.stocknav button').forEach(x=>x.setAttribute('aria-pressed',x===b));refresh()})
 if(sort)sort.onchange=refresh
 $('#more').onclick=()=>{limit+=9;render()}
-all('[data-id]').forEach(a=>{
+function bind(a){
  const id=a.dataset.id
  a.querySelector('.save').onclick=()=>{
  saved.has(id)?saved.delete(id):saved.add(id)
@@ -48,7 +61,9 @@ all('[data-id]').forEach(a=>{
  render()
  }
  a.querySelector('.copy').onclick=async()=>{const url=a.querySelector('.out').href;try{await navigator.clipboard.writeText(url);notify('링크를 복사했습니다.')}catch{prompt('링크를 복사하세요.',url)}}
-})
+}
+if($('.profile'))bind($('.profile'))
 window.onstorage=()=>{read();render()}
 window.onpageshow=e=>{if(e.persisted){read();render()}}
-read();render()
+render()
+}
