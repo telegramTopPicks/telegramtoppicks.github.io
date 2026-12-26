@@ -5,5 +5,11 @@
 {% assign list = following | concat: previous %}
 <section class="compare"><h2>{{ item.topic }} 안에서 비교하기</h2>
 <p>등록된 {{ item.topic }} {% if item.group %}그룹 {{ peers.size }}개 중 멤버{% else %}채널 {{ peers.size }}개 중 구독자{% endif %} 수 기준 <strong>{{ pos }}위</strong>입니다. 집계 시점은 항목마다 다릅니다.</p>
+{% if peers.size > 1 %}
+{% assign idx = pos | minus: 2 %}{% if pos == 1 %}{% assign idx = 1 %}{% endif %}
+{% assign other = peers[idx] %}{% assign gap = item.num | minus: other.num | abs %}
+<p>같은 주제의 <a href="/channel/{{ other.slug }}/">{{ other.name | escape }}</a>({{ other.count }}명)와 비교하면 {{ item.name | escape }}의 {% if item.group %}멤버{% else %}구독자{% endif %} 수가 {% if gap == 0 %}같습니다{% else %}{{ gap }}명 {% if item.num > other.num %}더 많습니다{% else %}더 적습니다{% endif %}{% endif %}.{% if item.observed and other.observed %} 두 항목의 확인일은 각각 {{ other.observed }}, {{ item.observed }}입니다.{% else %} 일부 수치의 확인일이 없어 현재 차이와 다를 수 있습니다.{% endif %}</p>
+{% endif %}
+<p><a href="/methodology/">순위 계산 방식</a> · <a href="/data-policy/">인원 확인일과 자료 출처</a></p>
 <p>{{ site.data.topics[item.topic] }}</p>
 <p><a href="/{{ item.cat }}/">{{ item.label }} 전체 보기 →</a>　<a href="/guide/{% if item.cat == 'stock' %}stock{% elsif item.group %}channels-and-groups{% else %}ranking{% endif %}/">비교 가이드 →</a></p></section>

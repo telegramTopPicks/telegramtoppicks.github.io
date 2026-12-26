@@ -1,6 +1,7 @@
 {% assign canonical_path = page.url | remove: 'index.html' %}
 {% assign parts = canonical_path | split: '/' %}
 {% assign section = parts[1] | default: 'home' %}
+{% if page.policy %}{% assign section = 'guide' %}{% endif %}
 {% assign db = site.data.channels %}
 {% assign list = db %}
 {% assign heading = '텔레그램 채널 추천' %}
@@ -61,9 +62,9 @@
 {% endif %}
 <div class="wrap" id="list">
 {% if section == 'guide' %}
-<div class="crumb"><a href="/">홈</a> / {% if article_page %}<a href="/guide/">이용 가이드</a> / {{ heading }}{% else %}이용 가이드{% endif %}</div>
+<div class="crumb"><a href="/">홈</a> / {% if page.policy %}{{ heading }}{% elsif article_page %}<a href="/guide/">이용 가이드</a> / {{ heading }}{% else %}이용 가이드{% endif %}</div>
 <div class="manual"><h1>{{ heading }}</h1><p class="lead">{{ about }}</p>{{ content }}</div>
-{% include reading.html %}
+{% unless page.policy %}{% include reading.html %}{% endunless %}
 {% else %}
 {% if item %}
 <div class="crumb"><a href="/">홈</a> / <a href="/{{ item.cat }}/">{{ item.label }}</a> / 상세 정보</div>
@@ -73,7 +74,7 @@
 <button class="save" aria-label="즐겨찾기" aria-pressed="false"><svg class="ico"><use href="#istar"/></svg></button></div>
 <p>{{ about | escape }}</p><div class="row meta"><span class="tag">{{ item.topic }}</span>{% if item.group %}그룹 멤버{% else %}구독자{% endif %} {{ item.count }}명</div>
 <div class="actions"><button class="copy" aria-label="링크 복사"><svg class="ico"><use href="#icopy"/></svg></button><a class="out" href="https://t.me/{{ item.id }}" target="_blank" rel="noopener noreferrer">텔레그램에서 보기 ↗</a></div>
-<p class="hint">인원 출처 · {% if item.source == 'TGDirectory' %}<a href="{{ item.directory | escape }}" rel="noopener noreferrer">TGDirectory</a>{% elsif item.source == 'csv' %}TelegramChannels.io 수집 자료{% else %}텔레그램 공개 페이지의 검색 기록{% endif %} · 실시간 정보가 아닙니다.</p></section>
+<p class="hint">인원 출처 · {% if item.source == 'TGDirectory' %}<a href="{{ item.directory | escape }}" rel="noopener noreferrer">TelegramChannels.io</a>{% elsif item.source == 'csv' %}TelegramChannels.io 수집 자료{% else %}텔레그램 공개 페이지의 검색 기록{% endif %} · 실시간 정보가 아닙니다.</p></section>
 {% include metrics.html %}
 {% include comparison.html %}
 <h2>같은 주제의 다른 {% if item.group %}그룹방{% else %}채널{% endif %}</h2>
@@ -120,8 +121,12 @@
 <details><summary>채널 추천과 순위는 어떻게 정하나요?</summary>추천순은 여러 분야를 비교할 수 있도록 편집한 순서입니다. 채널 순위는 이곳에 등록된 채널의 공개 자료에 나온 구독자 수를 기준으로 하며 그룹은 제외합니다. 인원수는 정보의 정확성이나 투자 성과를 뜻하지 않습니다.</details>
 <details><summary>즐겨찾기는 어디에 저장되나요?</summary>카드의 별을 누르면 지금 사용하는 브라우저에 저장됩니다. 다른 기기와 동기화되지 않으며 사이트 데이터를 지우면 사라집니다.</details>
 <details><summary>주식 채널에 들어가기 전에 무엇을 확인해야 하나요?</summary>금융사 공식 홈페이지의 채널 주소와 대조하세요. 원금이나 수익을 보장한다며 송금이나 앱 설치를 요구하는 경우 응하지 마세요. 이 목록은 투자 권유가 아닙니다.</details></section>{% endif %}
+{% assign qa = site.data.category_faq[section] %}
+{% if qa %}<section class="questions"><h2>{{ list.first.label }} 자주 묻는 질문</h2>
+<details><summary>{{ qa[0] }}</summary>{{ qa[1] }}</details>
+<details><summary>{{ qa[2] }}</summary>{{ qa[3] }}</details></section>{% endif %}
 {% unless item %}{% include reading.html %}{% endunless %}
 {% endif %}</div></main>
-<footer><div class="wrap row">© Telegram Top Picks <a href="https://github.com/telegramTopPicks/telegramtoppicks.github.io/issues">정보 수정·삭제 요청 ↗</a></div>텔레그램과 독립적으로 운영됩니다. 공개 문의에 개인정보를 적지 마세요.</footer>
+<footer><div class="wrap row" style="flex-wrap:wrap;gap:10px 20px"><a href="/about/">사이트 소개</a><a href="/editorial-policy/">채널 선정 기준</a><a href="/methodology/">순위 산정 기준</a><a href="/data-policy/">데이터 갱신 정책</a><a href="/privacy/">개인정보처리방침</a></div><div class="wrap row">© Telegram Top Picks <a href="https://github.com/telegramTopPicks/telegramtoppicks.github.io/issues">정보 수정·삭제 요청 ↗</a></div>텔레그램과 독립적으로 운영됩니다. 공개 문의에 개인정보를 적지 마세요.</footer>
 <div id="toast" role="status"></div></body></html>
 
