@@ -1,0 +1,43 @@
+name: Refresh Korean channel data
+on:
+  schedule:
+    - cron: '17 21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '_tools/refresh.py'
+      - '.github/workflows/refresh.yml'
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: telegram-daily
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validate calculations
+        run: python3 -B _tools/test_refresh.py
+      - name: Read public channel statistics
+        env:
+          TGD_API_KEY: ${{ secrets.TGD_API_KEY }}
+        run: python3 -B _tools/refresh.py
+      - name: Publish measured changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add -- _data/channels.json _data/monitor.json _tools/history.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update measured audience and discovery list'
+          git push origin HEAD:main
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
