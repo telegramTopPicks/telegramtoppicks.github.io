@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://telegramtoppicks.github.io/sitemap.xml
