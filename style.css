@@ -7,3 +7,22 @@
 @media(max-width:940px){#menu{display:flex;margin-left:12px}nav{display:none;position:absolute;top:100%;left:0;width:100%;background:white;height:auto;padding:20px;grid-template-columns:repeat(3,1fr);box-shadow:0 10px 15px #16376314}nav.open{display:grid}nav .active:after{display:none}.favs{margin-left:auto}.sky{opacity:.5}h1{font-size:38px}}
 @media(max-width:700px){header .row{height:62px}.brand{font-size:17px;gap:3px}.brand img{width:29px;height:29px}.favs{font-size:12px;padding:7px;gap:4px}.favs svg{width:16px}#grid{grid-template-columns:1fr;gap:15px}.intro{padding:36px 0 28px}.intro p{font-size:14px;width:72%;margin:10px auto 19px}.sky{width:800px;left:calc(50% - 400px);height:190px;opacity:.8}h1{font-size:31px}form{width:92%;height:54px;padding:5px 5px 5px 13px;border-radius:15px;gap:6px}form svg.ico{width:20px}form button{width:58px;font-size:14px}input{font-size:14px}.quick{font-size:12px;gap:11px;margin-top:14px}.filters{gap:7px;padding:21px 0;flex-wrap:wrap}.filters button{padding:7px 12px;font-size:13px}.filters svg{width:16px;height:16px}article{padding:19px}h2{font-size:21px}.heading{gap:6px}#total{font-size:15px}select{font-size:13px;padding:6px}.note,footer{font-size:12px;padding:20px 12px}#list,#guide{scroll-margin-top:65px}}
 @media(max-width:370px){.brand{font-size:15px}.brand img{width:24px;height:24px}.favs{font-size:0;gap:2px}.favs b{font-size:13px}#menu{margin-left:8px}h1{font-size:27px}h3{font-size:16px}.avatar{width:43px;height:43px;margin-right:9px}footer .row{flex-wrap:wrap}}
+.filters,.stocknav{display:flex;flex-wrap:wrap;gap:8px}
+.filters a,.stocknav button{border:1px solid #dce4ee;border-radius:24px;padding:10px 16px;font-weight:600;font-size:15px;color:#394862}
+.filters a:hover,.stocknav button:hover{border-color:#1476fa}
+.filters a:not(.active) svg{color:var(--color,#2777fa)}
+.filters a.active,.stocknav button[aria-pressed=true]{color:white;background:#1476fa;border-color:#1476fa}
+.avatar{position:relative;overflow:hidden;font-weight:bold;font-size:22px}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+h3 a{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.actions .out{background:#1476fa;color:white}.actions .out:hover{background:#005bcb}
+.heading{scroll-margin-top:92px}
+.sub,.profile,.tips{background:linear-gradient(115deg,#e6f4ff,#f5f9ff);padding:32px 38px;border-radius:24px;margin:32px auto 0}
+.sub a,.crumb a{display:inline;color:#1062c7;font-size:14px}
+.sub h1,.profile h1{font-size:34px;margin:8px 0;overflow-wrap:anywhere}
+.sub p,.profile p,.tips p{color:#485e77;word-break:keep-all}
+#list form{width:100%;margin:0 0 26px;height:55px;max-width:760px}
+.stocknav{margin-bottom:20px}.stocknav button{font-size:14px;border-radius:10px;background:#f6f9fc}
+.crumb{margin-top:30px;color:#64748a;font-size:14px}
+.profile{margin:15px 0 35px}.profile .avatar{width:86px;height:86px;margin-right:20px}.profile p{margin:20px 0 14px}.profile .hint{font-size:13px;margin-bottom:0}.profile .actions{max-width:380px}.profile .save{background:white;border-radius:50%;padding:10px}.profile+h2{margin-bottom:16px}.tips h3{margin:20px 0 6px}
+@media(max-width:700px){.filters a,.stocknav button{font-size:13px;padding:7px 11px}.profile,.sub,.tips{padding:20px;border-radius:16px}.profile h1,.sub h1{font-size:23px}.profile .avatar{width:48px;height:48px;margin-right:10px}.profile small{white-space:normal;overflow-wrap:anywhere}.profile .save{padding:5px}.profile .hint{font-size:12px}.tips h3{white-space:normal}#list form input{font-size:13px}.actions>*{font-size:13px}.sub p,.tips p{font-size:15px}.meta{font-size:13px}.tag,.kind{font-size:12px;padding:3px 6px}}
