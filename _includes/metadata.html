@@ -10,7 +10,7 @@ if(new URLSearchParams(location.search).has('q')){
 }
 </script>{% endif %}
 {% if item %}{% capture description %}{{ item.name }} (@{{ item.id }}) · {{ item.topic }} {% if item.group %}그룹방{% else %}채널{% endif %}. {{ about }} 공개 주소와 같은 분야의 목록을 비교하세요.{% endcapture %}{% endif %}
-{% capture title %}{{ heading }} | {% case section %}{% when 'home' %}인기 채널 순위·주식·그룹방 검색{% when 'stock' %}국내·미국주식, 공시와 증권사 리서치{% when 'search' %}이름·아이디·공개 링크로 찾기{% when 'groups' %}한국어 텔레방 찾기{% when 'ranking' %}한국어 채널 구독자 수 비교{% when 'channel' %}텔레그램 {{ item.topic }} {% if item.group %}추천{% else %}채널{% endif %}{% else %}Telegram Top Picks{% endcase %}{% endcapture %}
+{% capture title %}{{ heading }} | {% case section %}{% when 'members' %}한국어 그룹 멤버 수 비교{% when 'home' %}인기 채널 순위·주식·그룹방 검색{% when 'stock' %}국내·미국주식, 공시와 증권사 리서치{% when 'search' %}이름·아이디·공개 링크로 찾기{% when 'groups' %}한국어 텔레방 찾기{% when 'ranking' %}한국어 채널 구독자 수 비교{% when 'channel' %}텔레그램 {{ item.topic }} {% if item.group %}추천{% else %}채널{% endif %}{% else %}Telegram Top Picks{% endcase %}{% endcapture %}
 <title>{{ title | escape }}</title>
 <link rel="canonical" href="{{ here }}"><meta name="description" content="{{ description | escape }}">
 <meta property="og:title" content="{{ title | escape }}"><meta property="og:description" content="{{ description | escape }}"><meta property="og:locale" content="ko_KR"><meta property="og:site_name" content="Telegram Top Picks"><meta property="og:url" content="{{ here }}"><meta property="og:type" content="{% if article_page %}article{% else %}website{% endif %}"><meta name="twitter:card" content="summary_large_image">
@@ -29,6 +29,6 @@ if(new URLSearchParams(location.search).has('q')){
 {"@type":"{% if article_page %}Article{% elsif item or page.headline %}WebPage{% else %}CollectionPage{% endif %}","url":"{{ here }}","name":{{ heading | jsonify }},"description":{{ description | jsonify }},"inLanguage":"ko-KR"
 {% if article_page %},"headline":{{ heading | jsonify }},"mainEntityOfPage":"{{ here }}"
 {% elsif item %},"about":{"@type":"WebPage","name":{{ item.name | jsonify }},"url":"https://t.me/{{ item.id }}"}
-{% elsif section != 'guide' %},"mainEntity":{"@type":"ItemList",{% if section == "ranking" %}"itemListOrder":"https://schema.org/ItemListOrderDescending",{% endif %}"name":{{ heading | jsonify }},"itemListElement":[{% for row in list limit:9 %}{"@type":"ListItem","position":{{ forloop.index }},"name":{{ row.name | jsonify }},"url":"{{ origin }}/channel/{{ row.slug }}/"}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+{% elsif section != 'guide' %},"mainEntity":{"@type":"ItemList",{% if section == "ranking" or page.group_rank %}"itemListOrder":"https://schema.org/ItemListOrderDescending",{% endif %}"name":{{ heading | jsonify }},"itemListElement":[{% for row in list limit:9 %}{"@type":"ListItem","position":{{ forloop.index }},"name":{{ row.name | jsonify }},"url":"{{ origin }}/channel/{{ row.slug }}/"}{% unless forloop.last %},{% endunless %}{% endfor %}]}
 {% endif %}}]}
 </script>{% endif %}

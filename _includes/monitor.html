@@ -1,10 +1,10 @@
 {% assign report = site.data.monitor %}
 <div class="monitor">
 {% if report.day %}<span>최근 집계 <b>{{ report.day }}</b> · 인원 갱신 {{ report.updated }}/{{ report.total }}개</span>{% else %}<span>자동 집계 준비 중</span>{% endif %}
-<a href="/report/">통계 리포트 ↗</a><a href="/ranking/#rising">급상승 순위 ↗</a>{% if report.new.size > 0 and page.rankcat == nil %}<a href="/ranking/#new">새로 발견한 채널 ↗</a>{% endif %}
+<a href="/report/">통계 리포트 ↗</a><a href="/ranking/rising/">급상승 순위 ↗</a>{% if report.new.size > 0 and page.rankcat == nil %}<a href="/ranking/#new">새로 발견한 채널 ↗</a>{% endif %}
 </div>
 {% if section == 'ranking' %}
-<p class="note">분야별 순위　<a href="/ranking/">전체</a>　<a href="/stock/ranking/">주식</a>　<a href="/economy/ranking/">경제</a>　<a href="/news/ranking/">뉴스</a>　<a href="/crypto/ranking/">코인</a>　<a href="/tech/ranking/">IT·AI</a>　<a href="/shopping/ranking/">쇼핑</a>　<a href="/life/ranking/">생활·문화</a></p>
+<p class="note">분야별 순위　<a href="/ranking/">전체</a>　<a href="/stock/ranking/">주식</a>　<a href="/economy/ranking/">경제</a>　<a href="/news/ranking/">뉴스</a>　<a href="/crypto/ranking/">코인</a>　<a href="/tech/ranking/">IT·AI</a>　<a href="/shopping/ranking/">쇼핑</a>　<a href="/life/ranking/">생활·문화</a>　<a href="/groups/ranking/">그룹방</a></p>
 <div class="stocknav rates" id="rising"><button aria-pressed="true" data-period="">구독자순</button><button aria-pressed="false" data-period="d1">일간 급상승</button><button aria-pressed="false" data-period="d7">주간 급상승</button><button aria-pressed="false" data-period="d30">월간 급상승(30일)</button></div>
 <p id="explain">등록 채널의 구독자 수를 비교합니다. 상세보기에서 개별 집계일을 확인하세요.</p>
 {% endif %}
