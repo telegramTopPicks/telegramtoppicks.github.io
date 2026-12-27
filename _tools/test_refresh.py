@@ -22,6 +22,17 @@ class Tests(unittest.TestCase):
         self.assertEqual(rows[1]['state'],'재확인 필요')
         self.assertEqual(rows[1]['num'],77)
         self.assertIsNone(rows[0]['d7'])
+    def test_month(self):
+        from insights import insights
+        rows=[dict(slug='name1',group=False,num=77,cat='news')]
+        hist={'name1':{'2026-02-06':100,'2026-02-05':50}}
+        update(rows,hist,{},Fixture(),date(2026,3,8))
+        self.assertEqual(rows[0]['d30']['pct'],10)
+        self.assertNotIn('2026-02-05',hist['name1'])
+        out=insights(rows,hist,'2026-03-08')
+        self.assertEqual(out['periods'][2]['up'],1)
+        self.assertEqual(out['categories']['news']['median'],'110')
+        self.assertEqual([p['x'] for p in out['charts']['name1']],[10,490])
     def test_guard(self):
         self.assertFalse(valid_url('https://telegramchannels.io.evil/channel/a'))
         self.assertFalse(number(None))

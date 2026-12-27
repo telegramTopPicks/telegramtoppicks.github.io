@@ -97,15 +97,16 @@ def update(rows,hist,old,api,day):
         if link and info.get('language')=='ko' and info.get('type')=='channel':
             new.setdefault(h,dict(id=h,first=today,url=link))
     quick=os.getenv('GITHUB_EVENT_NAME')=='push'
-    for kind,limit in [('channel',6 if quick else 8),('group',1 if quick else 2)]:
+    for kind,limit in [('channel',9 if quick else 28),('group',2 if quick else 6)]:
         for page in range(1,limit+1):
             res=api.get(f'?language=ko&type={kind}&sort=members&perPage=20&page={page}')
             if not res or not res.get('channels'):break
             for info in res['channels']:record(info)
             if page>=res.get('totalPages',10):break
     # Oldest inspections first. A missing directory listing is never proof of deletion.
-    queue=sorted(rows,key=lambda r:(r.get('reviewed',''),r['slug'] in seen))
-    for row in queue[:4 if quick else 134 if KEY else 40]:
+    queue=sorted(rows,key=lambda r:(r['slug'] in seen,r.get('reviewed',''),r.get('observed','')))
+    for row in queue[:5 if quick else len(rows) if KEY else 32]:
+        if api.stopped or api.calls >= (17 if quick else 210 if KEY else 63):break
         h=row['slug']
         res=api.get('/@'+h)
         if not res:continue
@@ -121,7 +122,7 @@ def update(rows,hist,old,api,day):
         if api.calls>=(17 if quick else 245 if KEY else 69) or api.stopped:break
         h=row['slug']
         if h not in seen or row['group']:continue
-        if all(change(hist[h],day,n) for n in (1,7)):continue
+        if all(change(hist[h],day,n) for n in (1,7,30)):continue
         res=api.get('/@'+h+'/history')
         if not res or handle(res.get('channel'))!=h:continue
         row['historyCheck']=today
@@ -129,23 +130,23 @@ def update(rows,hist,old,api,day):
         for pt in res.get('points') or []:
             when=stamp(pt.get('date'))
             if when and when<=day and number(pt.get('members')):pairs[str(when)]=pt['members']
-        if pairs:row['series']=dict(sorted(pairs.items())[-9:])
+        if pairs:row['series']=dict(sorted({**row.get('series',{}),**pairs}.items())[-45:])
     for row in rows:
         h=row['slug']
         series=hist.get(h,{})
         series={k:v for k,v in series.items() if str(day-timedelta(days=30))<=k<=today}
         if series:hist[h]=series
         else:hist.pop(h,None)
-        row['d1']=row['d7']=None
+        row['d1']=row['d7']=row['d30']=None
         if h in seen:
-            for span in (1,7):
+            for span in (1,7,30):
                 value=change(series,day,span)
                 if value:value['date']=today
                 else:
                     alt=row.get('series',{})
                     if alt:
                         last=date.fromisoformat(max(alt))
-                        if 0<=(day-last).days<=1:
+                        if last==day and alt[str(last)]==row['num']:
                             value=change(alt,last,span)
                             if value:value['date']=str(last)
                 row['d'+str(span)]=value

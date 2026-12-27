@@ -50,7 +50,7 @@ function render(){
  $('#count').textContent=saved.size
  if($('#total'))$('#total').textContent=results.length
  $('#empty').hidden=results.length>0
- $('#empty p').textContent=period&&!ranked.length?'해당 기간에 증가가 확인된 채널이 없습니다. 비교할 수 없는 항목은 제외합니다.':fav?'현재 목록에 저장된 채널이 없습니다. 카드의 별을 눌러 추가하세요.':'일치하는 결과가 없습니다. 다른 검색어를 입력해 보세요.'
+ $('#empty p').textContent=period&&!ranked.length?(cards.some(a=>a.dataset[period])?'비교 가능한 채널 중 증가한 곳이 없습니다.':'비교 자료가 부족합니다. 두 날짜의 인원이 확인되면 순위를 표시합니다.'):fav?'현재 목록에 저장된 채널이 없습니다. 카드의 별을 눌러 추가하세요.':'일치하는 결과가 없습니다. 다른 검색어를 입력해 보세요.'
  $('#more').hidden=results.length<=limit
  $('#more').textContent='더 보기  ('+limit+' / '+results.length+')'
 }
@@ -67,12 +67,12 @@ if(view==='ranking'){
  function selectPeriod(next){
    period=next
    tabs.forEach(t=>t.setAttribute('aria-pressed',t.dataset.period===period))
-   $('#title').textContent=period?(period==='d1'?'일간 급상승':'주간 급상승'):'구독자 순위'
+   $('#title').textContent=period?(period==='d1'?'일간 급상승':period==='d7'?'주간 급상승':'월간 급상승(30일)'):'구독자 순위'
    $('#explain').textContent=period?'정확히 '+period.slice(1)+'일 전보다 구독자가 증가한 채널을 증가율 순으로 표시합니다. 기준일은 카드에 표시됩니다.':'구독자 수를 비교합니다. 상세보기에서 개별 집계일을 확인하세요.'
    refresh()
  }
  tabs.forEach(t=>t.onclick=()=>{history.replaceState(null,'',location.pathname+(t.dataset.period?'#'+t.dataset.period:''));selectPeriod(t.dataset.period)})
- function sync(){if(['#rising','#d1','#d7'].includes(location.hash)){selectPeriod(location.hash==='#d7'?'d7':'d1');$('#rising').scrollIntoView()}}
+ function sync(){if(['#rising','#d1','#d7','#d30'].includes(location.hash)){selectPeriod(location.hash==='#d30'?'d30':location.hash==='#d7'?'d7':'d1');$('#rising').scrollIntoView()}}
  window.addEventListener('hashchange',sync)
  sync()
 }
