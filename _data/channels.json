@@ -15,8 +15,8 @@
   "order": 3,
   "directory": "https://telegramchannels.io/channel/us-stocks-insider",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
   "historyCheck": "2026-12-26",
   "series": {
    "2026-11-28": 74534,
@@ -25,12 +25,17 @@
    "2026-12-18": 74946,
    "2026-12-23": 74957
   },
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "misses": 0,
   "linkCheck": "2026-12-26",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "d30": null
  },
  {
   "id": "coinnesskr",
@@ -48,8 +53,8 @@
   "order": 14,
   "directory": "https://telegramchannels.io/channel/coinness-news-feed",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
   "historyCheck": "2026-12-26",
   "series": {
    "2026-11-28": 30184,
@@ -57,12 +62,17 @@
    "2026-12-18": 29966,
    "2026-12-23": 29917
   },
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "misses": 0,
   "linkCheck": "2026-12-26",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "d30": null
  },
  {
   "id": "samsung_global_ai_sw",
@@ -80,22 +90,27 @@
   "order": 86,
   "directory": "https://telegramchannels.io/channel/aisw",
   "missing": 0,
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "reviewed": "2026-12-26",
   "lastPost": "2026-12-18",
   "active": false,
-  "observed": "2026-12-26",
+  "observed": "2026-12-27",
   "historyCheck": "2026-12-26",
   "series": {
    "2026-12-10": 13363,
    "2026-12-18": 13484
   },
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "활동 저조",
   "misses": 0,
   "linkCheck": "2026-12-26",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "d30": null
  },
  {
   "id": "hanaresearch",
@@ -113,20 +128,25 @@
   "order": 19,
   "directory": "https://telegramchannels.io/channel/channel-upmtcty6",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
   "historyCheck": "2026-12-26",
   "series": {
    "2026-11-29": 25176,
    "2026-12-14": 25560,
    "2026-12-20": 25577
   },
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "misses": 0,
   "linkCheck": "2026-12-26",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "d30": null
  },
  {
   "id": "lim_econ",
@@ -144,12 +164,16 @@
   "order": 79,
   "directory": "https://telegramchannels.io/channel/channel-m4niqw0j",
   "missing": 0,
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "reviewed": "2026-12-26",
   "lastPost": "2026-12-24",
   "active": true,
-  "observed": "2026-12-26",
-  "d1": null,
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "historyCheck": "2026-12-26",
@@ -161,7 +185,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-26",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "d30": null
  },
  {
   "id": "telonews_kr",
@@ -179,9 +204,13 @@
   "order": 33,
   "directory": "https://telegramchannels.io/channel/telo-news-3",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "historyCheck": "2026-12-26",
@@ -189,7 +218,11 @@
    "2026-11-28": 22748,
    "2026-12-01": 22699,
    "2026-12-22": 22382
-  }
+  },
+  "d30": null,
+  "misses": 0,
+  "linkCheck": "2026-12-27",
+  "linkState": "공개 링크 확인"
  },
  {
   "id": "maindisclosurenews",
@@ -209,7 +242,11 @@
   "reviewed": "2026-12-26",
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null,
+  "misses": 0,
+  "linkCheck": "2026-12-27",
+  "linkState": "공개 링크 확인"
  },
  {
   "id": "newstapa",
@@ -229,7 +266,11 @@
   "reviewed": "2026-12-26",
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null,
+  "misses": 0,
+  "linkCheck": "2026-12-27",
+  "linkState": "공개 링크 확인"
  },
  {
   "id": "TelegramTipsKo",
@@ -259,7 +300,11 @@
   "series": {
    "2026-12-02": 94888,
    "2026-12-06": 94516
-  }
+  },
+  "d30": null,
+  "misses": 0,
+  "linkCheck": "2026-12-27",
+  "linkState": "공개 링크 확인"
  },
  {
   "id": "yongsan_cgv_imax",
@@ -279,7 +324,11 @@
   "d7": null,
   "state": "이전 자료",
   "missing": 1,
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "d30": null,
+  "misses": 0,
+  "linkCheck": "2026-12-27",
+  "linkState": "공개 링크 확인"
  },
  {
   "id": "community_hotdeal",
@@ -299,7 +348,8 @@
   "d7": null,
   "state": "이전 자료",
   "missing": 1,
-  "reviewed": "2026-12-26"
+  "reviewed": "2026-12-26",
+  "d30": null
  },
  {
   "id": "aptoskr",
@@ -317,11 +367,16 @@
   "order": 227,
   "directory": "https://telegramchannels.io/channel/aptos-korea",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "sejongdata2013",
@@ -339,16 +394,21 @@
   "order": 27,
   "directory": "https://telegramchannels.io/channel/channel-6t6sksj7",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "historyCheck": "2026-12-26",
   "series": {
    "2026-12-18": 23057,
    "2026-12-23": 23020
-  }
+  },
+  "d30": null
  },
  {
   "id": "kwusa",
@@ -366,7 +426,7 @@
   "order": 308,
   "d1": null,
   "d7": null,
-  "state": "인원 확인",
+  "state": "이전 자료",
   "directory": "https://telegramchannels.io/channel/channel-76zae7qq",
   "missing": 0,
   "checked": "2026-12-26",
@@ -380,7 +440,8 @@
    "2026-12-12": 35945,
    "2026-12-19": 35899,
    "2026-12-24": 35891
-  }
+  },
+  "d30": null
  },
  {
   "id": "mkglobalinvest",
@@ -398,7 +459,10 @@
   "order": 320,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "missing": 1,
+  "reviewed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "faststocknews",
@@ -408,15 +472,23 @@
   "cat": "stock",
   "label": "주식",
   "topic": "국내주식",
-  "num": 128774,
-  "count": "128,774",
-  "photo": "https://cdn5.telesco.pe/file/t4Tq9ioSykR3TA3g8GhzTQW5b3pDxvxeiNW1nWgQhvwAEwL_qLKMsg91u33Is17sSu0koGYHF0sFtBs_OEEIujWW6zrbIxCGGng3G5pnJERNaDlvTTMwPApT6tyfnlNt-YfQ990lDeEOfzNJ8WOZZazcTz39qK2vVxy-jHX4FD2CZIBR5rHabCfkGq1OZlje_9IU9oOB662TztWtilEmwrPeEA_LBET3iscbyQLJokNv_kDKtbtG6HPvM2IAUHxGENjJcO70y49Bm1l5nbWFqwLC8L9HLtp4aPREoZYfPuRVUC5DzVpz6nROaGc5EYBCGplW9X1MSB3Qtb82kpIKRg.jpg",
+  "num": 128777,
+  "count": "128,777",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=faststocknews",
   "desc": "국내 증시의 급등 테마와 관련 종목 뉴스를 모아 봅니다.",
-  "source": "yesterday",
+  "source": "TGDirectory",
   "order": 301,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/korean-stocks",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "reviewed": "2026-12-27",
+  "lastPost": "2026-12-24",
+  "active": true,
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "growthresearch",
@@ -434,11 +506,16 @@
   "order": 7,
   "directory": "https://telegramchannels.io/channel/growth-research",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "hanasmallcap",
@@ -454,13 +531,18 @@
   "desc": "국내 중소형주와 성장 산업을 다루는 스몰캡 리서치입니다.",
   "source": "TGDirectory",
   "order": 61,
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/channel-aq3tdkrj",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "deandatbond",
@@ -470,15 +552,20 @@
   "cat": "economy",
   "label": "경제",
   "topic": "경제",
-  "num": 7468,
-  "count": "7,468",
-  "photo": "https://cdn5.telesco.pe/file/RB7-z9MB6hrxCrvdb3LgZ0kUx2Pau1XcWJaVqjAGd9yaUwblVb_9WA9gp4UbT_xf81-IWQOafxA_tzK5RNOfLMkA4jsfcf1sy2XJcvYLxCwiFUtDaDPQrFgcHzD5u1wPrPPl-wZ7t6P6vAVqcB9CnUY9KWuQXOZToKVdRqlCO57PzdfjsmbaUjs_LUX-BTrLYPT_Jtr6uSzMxFhL9hepxz03pL1gl9_zu3sMgSzWfStN2Pzq5lQwxbmGZk4ucDMqS7adA5P2hw_o6xL-ILAoN2timuwK3O-L2S1wMzQyrSH10wdYLX2Tb4b3Woo3TwUm-GCZFKIjkIMdzEKR4wNw8Q.jpg",
+  "num": 7459,
+  "count": "7,459",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=deandatbond",
   "desc": "해외 채권시장과 금리 변화를 따라갈 때 참고하세요.",
-  "source": "last week",
+  "source": "TGDirectory",
   "order": 176,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/channel-9j0iuiaj",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "FastStockNewsUSA",
@@ -488,15 +575,23 @@
   "cat": "stock",
   "label": "주식",
   "topic": "미국주식",
-  "num": 41564,
-  "count": "41,564",
-  "photo": "https://cdn5.telesco.pe/file/eSQfeglTiUEjJ_uvs5X-VddTdOrUZ3uTTvgavPwIsl3zVUjS3wz-d5eDf-YjfIST8bDaDpCP_5zVl-4IU_sO9o5N_whjFFrXEc1MyGzAE0WOTjAqXOMHosGRltJ3xZxvQggP6LhYJYCfnZBpss8CBGtr3wjIJYXqVJzWEAqjb-7G26r1zW0MW6ZU-7BC3iisjey8JWIFJlsSvuUmJ09iYTzsUWyCSTeFsZEq_gY_esQEdLhsfImfMjll7iqS3osMUuN07SLKuvE4NpKqf_7Ta0Gq94Dp8Jz8tFVk217gEjtgMpQbgwcJi6OHbisLGm0y0uMHkLRSuxWFdlGz5x62Vg.jpg",
+  "num": 41580,
+  "count": "41,580",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=faststocknewsusa",
   "desc": "미국 시장에서 주목받은 종목과 관련 뉴스를 살펴보세요.",
-  "source": "today",
+  "source": "TGDirectory",
   "order": 305,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/channel-wch8h95s",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "reviewed": "2026-12-27",
+  "lastPost": "2026-12-22",
+  "active": true,
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "itechkorea",
@@ -506,15 +601,23 @@
   "cat": "stock",
   "label": "주식",
   "topic": "미국주식",
-  "num": 14053,
-  "count": "14,053",
-  "photo": "https://cdn1.telesco.pe/file/JC7i2uXQZou_ti8SNw9sBvepg2ZYA2Na8Zm8lQuxza9Nv_CDq8Pme5SMgPinYpx4dp9r4Q-Z1ji5l-uX3Q4N1mns84G0GfCs1LPs1x2kLkhh1bHx5EsuUxPkIk86JaKEIPDGovVNcgweT_7U__6-FXFENM__jPk329PXPYE4JmO4xV1bb_YVA28Rur73BFb8es2tM1hvZtzNO7NWOPm6_ZfL247Wh5EU5e9gS61HdCfJTgCuOD9d-DI5KmCTfIaWBJmFG6PHIKxKmj2s8eUcDpV6-2yKpZpoHTq1Up9jv4JvSFoPtCfApA6YPd7W2ZKc2PTtBbhX2W_eZGZbq5J6vg.jpg",
+  "num": 14068,
+  "count": "14,068",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=itechkorea",
   "desc": "미국 주식을 중심으로 투자 이야기를 읽을 수 있습니다.",
-  "source": "today",
+  "source": "TGDirectory",
   "order": 321,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "활동 저조",
+  "directory": "https://telegramchannels.io/channel/channel-keqxqwzj",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "reviewed": "2026-12-27",
+  "lastPost": "2026-12-17",
+  "active": false,
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "yakjangsu",
@@ -524,15 +627,23 @@
   "cat": "stock",
   "label": "주식",
   "topic": "미국주식",
-  "num": 11337,
-  "count": "11,337",
-  "photo": "https://cdn1.telesco.pe/file/f6hckFp7sK5TetdiSw7gua1DmN9Qizfubc4wLYFolsQOBFrrNrji1gCi1iMpHODk9yQN-cUTRfsgg6GaICdm2GJZlvGl-Rxew9D1F9xpKMojPbW1ojk4zSp_UM1aDrzbTxkj3YnFUizDXLLvucXEVMa8JntXu7DGO4SdXWXpGutWhPGJcvidHqj0Q6t9K7vEGiGRvNM7jSIFqNV6U16_IIpzD022vpJ3kAFps89il2-Rj3DpvaVWR8RYOr00UBpS8uStChTMrfDLGN2M6EIUAIUHwjKaO1RF17f2jpPy-xmahA6nBpUAuw0S1zonKZFjwjFT86zrTNvAg_c21EbzOg.jpg",
+  "num": 11339,
+  "count": "11,339",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=yakjangsu",
   "desc": "미국 제약·바이오 종목을 따로 살펴볼 때 유용합니다.",
-  "source": "today",
+  "source": "TGDirectory",
   "order": 329,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "활동 저조",
+  "directory": "https://telegramchannels.io/channel/channel-uwbjys3l",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "reviewed": "2026-12-27",
+  "lastPost": "2026-12-16",
+  "active": false,
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "yeonsour",
@@ -548,13 +659,18 @@
   "desc": "연수르의 해외주식 이야기를 찾을 때 참고하세요.",
   "source": "TGDirectory",
   "order": 101,
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/channel-gppiioys",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "g2strategy",
@@ -572,11 +688,16 @@
   "order": 53,
   "directory": "https://telegramchannels.io/channel/channel-1pr2q6wt",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "hanaglobalbottomup",
@@ -586,19 +707,24 @@
   "cat": "stock",
   "label": "주식",
   "topic": "미국주식",
-  "num": 11095,
-  "count": "11,095",
+  "num": 11108,
+  "count": "11,108",
   "photo": "https://telegramchannels.io/api/telegram/photo?channel=hanaglobalbottomup",
   "desc": "해외 상장 기업과 산업별 투자 환경을 다룹니다.",
   "source": "TGDirectory",
   "order": 111,
-  "d1": null,
+  "d1": {
+   "delta": 13,
+   "pct": 0.117,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/channel-7lpf8jd5",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "mirae_dm",
@@ -616,7 +742,8 @@
   "order": 194,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "corevalue",
@@ -634,7 +761,8 @@
   "order": 302,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "small_stock",
@@ -644,15 +772,20 @@
   "cat": "stock",
   "label": "주식",
   "topic": "국내주식",
-  "num": 9510,
-  "count": "9,510",
-  "photo": "https://cdn5.telesco.pe/file/akzjgf2ivi3wIQTSzbvlHZ-133v2XGRZ8JHqXJtm6dM0fBVwAdQbx_X0YMfomDKnZxo6crQyAKDTaQwgmnhBWA_nV_FIxgPBMufElg8fQw557OgrfWdihKJbK9pj6r_YWqpeG1EFXZ99YiKX-ujAcssxi2ZI1Y04dTpw-nlu1iu_0qc9TvyOvCsKqnxzFjHKLqd6wPD6lD2zonBV5St1CmHHsqXI-aK45ycLF8931hv7ekMNz3nH02SuO-iOO_ol57DZVBuSii0WiQAWxKsauU_MHmbsWMsyKLok9hWWHB7CwpTckg_rgNgrCAWgtW3IoH3NL--JS976rIhZL8qa_A.jpg",
+  "num": 9518,
+  "count": "9,518",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=small_stock",
   "desc": "국내 소형주를 별도로 살펴보는 투자자를 위한 채널입니다.",
-  "source": "3 days ago",
+  "source": "TGDirectory",
   "order": 134,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/channel-bdngpkal",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "SmallCap",
@@ -670,7 +803,8 @@
   "order": 314,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "sk_smallcap",
@@ -688,7 +822,8 @@
   "order": 357,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "earlystock1",
@@ -706,11 +841,16 @@
   "order": 24,
   "directory": "https://telegramchannels.io/channel/channel-ujnbh03c",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "valuefinder",
@@ -726,13 +866,18 @@
   "desc": "밸류파인더의 독립 기업 분석을 참고하세요.",
   "source": "TGDirectory",
   "order": 97,
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/channel-rt90yp7j",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "jstockclass",
@@ -750,11 +895,16 @@
   "order": 18,
   "directory": "https://telegramchannels.io/channel/jay",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "frankinvest",
@@ -770,13 +920,18 @@
   "desc": "국내 주식 투자 아이디어를 비교할 때 참고하세요.",
   "source": "TGDirectory",
   "order": 108,
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/smart-2",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "valjuman",
@@ -794,7 +949,8 @@
   "order": 345,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "rassiro_gongsi",
@@ -812,7 +968,8 @@
   "order": 365,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "irgoirgo",
@@ -830,7 +987,8 @@
   "order": 348,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "valueir",
@@ -848,7 +1006,8 @@
   "order": 366,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "moneycalendar",
@@ -866,7 +1025,8 @@
   "order": 379,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "awake_realtimeCheck",
@@ -884,7 +1044,8 @@
   "order": 313,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "shinhanresearch",
@@ -902,11 +1063,16 @@
   "order": 34,
   "directory": "https://telegramchannels.io/channel/channel-x4dznchd",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "globaletfi",
@@ -924,11 +1090,16 @@
   "order": 40,
   "directory": "https://telegramchannels.io/channel/global-etf",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "kyoborsc",
@@ -940,13 +1111,18 @@
   "topic": "증권사",
   "num": 8366,
   "count": "8,366",
-  "photo": "https://cdn5.telesco.pe/file/I9Oh8ZF_HxO7W5xSkeC6tczQIWZNFUfwe1wXnZp6DtI40NyK8oNfOWoyOXSqZv3YEc9vNgwe_XsRja0PDoP4IyI1rIhTgYSuX4-D_XZAhRnf7Wpl-DXUIgTXuoeEUvZmxuifArD0Res1qbWAgvTDBahtz3sLaCQ8De9E_UI5bY2lr9WNs10X5Zpcam-z1EZQllJ23SbQ5mRwqX7naHNzBA9usmVEfBtnvauk7QzdbWF0IWdhtL-IbUfOTP4vaQz10td5QyY9ViQBMxcXIuFjvaYKDxWmqyUr80otv_741gB5pee2G0J7yDBW9w0e-c2tMafu1DUOm6L2yGuIROcr3Q.jpg",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=kyoborsc",
   "desc": "교보증권의 시장 분석과 기업 리포트를 찾을 때 참고하세요.",
-  "source": "today",
+  "source": "TGDirectory",
   "order": 155,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/channel-c1o7hwxj",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "shstrategy",
@@ -964,7 +1140,8 @@
   "order": 207,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "hedgecat0301",
@@ -982,7 +1159,8 @@
   "order": 310,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "meritz_research",
@@ -1000,7 +1178,8 @@
   "order": 311,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "KiwoomResearch",
@@ -1018,7 +1197,8 @@
   "order": 316,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "yuantaresearch",
@@ -1036,7 +1216,8 @@
   "order": 324,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "yuantais",
@@ -1054,7 +1235,8 @@
   "order": 346,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "leadingR",
@@ -1072,7 +1254,8 @@
   "order": 360,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "hanastrategy",
@@ -1082,19 +1265,24 @@
   "cat": "stock",
   "label": "주식",
   "topic": "증권사",
-  "num": 19201,
-  "count": "19,201",
+  "num": 19227,
+  "count": "19,227",
   "photo": "https://telegramchannels.io/api/telegram/photo?channel=hanastrategy",
   "desc": "하나증권 주식전략 담당자의 시장 해설을 읽어보세요.",
   "source": "TGDirectory",
   "order": 47,
   "directory": "https://telegramchannels.io/channel/channel-n8w0h2x8",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 26,
+   "pct": 0.135,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "bio_shinhan",
@@ -1112,11 +1300,16 @@
   "order": 37,
   "directory": "https://telegramchannels.io/channel/channel-7zgkcn0o",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "bioksm",
@@ -1132,13 +1325,18 @@
   "desc": "미래에셋의 제약·바이오 산업 분석을 확인하세요.",
   "source": "TGDirectory",
   "order": 73,
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/channel-zt1f7j8f",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "bdragon0808",
@@ -1154,13 +1352,18 @@
   "desc": "한양증권 오병용의 제약과 바이오 기업 분석입니다.",
   "source": "TGDirectory",
   "order": 85,
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/channel-noagl3xt",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "growthbio",
@@ -1176,13 +1379,18 @@
   "desc": "바이오 기업을 따로 공부할 때 참고할 산업 분석 채널입니다.",
   "source": "TGDirectory",
   "order": 88,
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/channel-17sur2bk",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "alexppark",
@@ -1192,15 +1400,20 @@
   "cat": "stock",
   "label": "주식",
   "topic": "산업분석",
-  "num": 8704,
-  "count": "8,704",
-  "photo": "https://cdn5.telesco.pe/file/Q2UwJJlgHH3ZdThk9A29y46XKyWj6hY7szB5leaRfD9l8TLbcJikLCCQBc2SOMKtEJ3nFFvCGbhx6AI3FwYoR0HBcCSU2f_BLRPKAnIESWXYhI0P_JjUyKRvh0FIhS7MxfxlvZEpjUY4FoV5UuOHzpXpzJ0evEk-sg2JCnw-c0u7Tuh0f6gWw-Fr_rRHVo90AYHZr2LSWbEw-AVxtkmdvqoeThnNJHZ44rwt3W9CXCMPOlhpLhPsAH_7ustp-UOvo1lTG8xTOl_SgL7qI4PEksbLH0xea0q0qRzMjwZQML8D_NC8UIXc1vamn0Ef3MEaoNWQBdxYjBsU_5y7FbKUTg.jpg",
+  "num": 8710,
+  "count": "8,710",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=alexppark",
   "desc": "의료기기와 화장품 산업의 흐름을 함께 비교해 보세요.",
-  "source": "3 days ago",
+  "source": "TGDirectory",
   "order": 146,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/channel-u348qieg",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "kis_healthcare",
@@ -1210,15 +1423,20 @@
   "cat": "stock",
   "label": "주식",
   "topic": "산업분석",
-  "num": 6902,
-  "count": "6,902",
-  "photo": "",
+  "num": 8580,
+  "count": "8,580",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=kis_healthcare",
   "desc": "한국투자증권의 제약·바이오 업종 소식입니다.",
-  "source": "10 months ago",
+  "source": "TGDirectory",
   "order": 150,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/channel-dnwztp87",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "kyobofnbcosmetic",
@@ -1236,7 +1454,8 @@
   "order": 208,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "joonsungkim",
@@ -1254,7 +1473,8 @@
   "order": 328,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "HanaResearchTelecom",
@@ -1272,7 +1492,8 @@
   "order": 332,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "anna7673",
@@ -1290,7 +1511,8 @@
   "order": 334,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "kmj_retailcosmetics",
@@ -1308,7 +1530,8 @@
   "order": 338,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "KB_EPC_MJ",
@@ -1326,7 +1549,8 @@
   "order": 353,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "meritz_fnb",
@@ -1344,7 +1568,8 @@
   "order": 358,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "hanabuild",
@@ -1362,7 +1587,8 @@
   "order": 363,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "hanafincial",
@@ -1380,7 +1606,8 @@
   "order": 368,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "semirae",
@@ -1398,7 +1625,8 @@
   "order": 377,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "hanachina",
@@ -1416,11 +1644,16 @@
   "order": 9,
   "directory": "https://telegramchannels.io/channel/channel-58kc9669",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "globalmktinsight",
@@ -1438,11 +1671,16 @@
   "order": 48,
   "directory": "https://telegramchannels.io/channel/channel-vfl2wsso",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "ehdwl",
@@ -1460,11 +1698,16 @@
   "order": 12,
   "directory": "https://telegramchannels.io/channel/channel-7eb565kl",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "macrojunglemicrolens",
@@ -1474,19 +1717,24 @@
   "cat": "economy",
   "label": "경제",
   "topic": "경제",
-  "num": 22983,
-  "count": "22,983",
+  "num": 22975,
+  "count": "22,975",
   "photo": "https://telegramchannels.io/api/telegram/photo?channel=macrojunglemicrolens",
   "desc": "거시경제와 개별 시장을 연결해 보는 채널입니다.",
   "source": "TGDirectory",
   "order": 28,
   "directory": "https://telegramchannels.io/channel/macro-jungle-micro-lens",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": -8,
+   "pct": -0.035,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "econostudy",
@@ -1496,15 +1744,20 @@
   "cat": "economy",
   "label": "경제",
   "topic": "경제",
-  "num": 8847,
-  "count": "8,847",
-  "photo": "https://cdn5.telesco.pe/file/Vh-mahjNeE7hHYmLg0cLjDrkHMyTwZUQai7uMboABExbGVdoOV7HwapSs6C6x_GMHTe0x3Qy8ZH0mPeT807TZ1xV1yquy6xyHwWvV95HSf68hCthQKMiFvoDua8-ThfxWt_P1r1Z2fmlKz4eM01Jx_FOncdqrFCN-gLkWEPkeaJS4tl8xTpeSpfp3u7s3iR04dqOeeWQam2un2tatpmnZHc5cTMzd4Y8I3Q7CjGMvqD7hFEFXWXa30k6rch3KJmmpgfrUWGOXF8E0iORx_415oQeqEOCu-BKEH8JLXgPXZ4dmcUmzr82-WbWestUVixlsufzDMSpTVZ4xxqQhxkDfQ.jpg",
+  "num": 8836,
+  "count": "8,836",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=econostudy",
   "desc": "경제 개념과 시장 흐름을 함께 공부할 때 참고하세요.",
-  "source": "last week",
+  "source": "TGDirectory",
   "order": 143,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/channel-wwq2mz3s",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "economicrypto",
@@ -1522,7 +1775,8 @@
   "order": 193,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "miraebond",
@@ -1540,7 +1794,8 @@
   "order": 200,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "hanabond",
@@ -1558,7 +1813,8 @@
   "order": 205,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "fastlandnews",
@@ -1576,7 +1832,8 @@
   "order": 380,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "hankyung_fin",
@@ -1594,7 +1851,8 @@
   "order": 382,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "Meritz_strategy",
@@ -1612,7 +1870,8 @@
   "order": 383,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "china_kis",
@@ -1630,7 +1889,8 @@
   "order": 385,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "SK_Research_Asset",
@@ -1648,7 +1908,8 @@
   "order": 386,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "stephenlee_meritz",
@@ -1666,7 +1927,8 @@
   "order": 387,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "HANA_Macro",
@@ -1684,11 +1946,16 @@
   "order": 388,
   "directory": "https://telegramchannels.io/channel/channel-i3hwyqa0",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "rocket_news1",
@@ -1698,15 +1965,20 @@
   "cat": "news",
   "label": "뉴스",
   "topic": "뉴스",
-  "num": 7708,
-  "count": "7,708",
-  "photo": "",
+  "num": 7706,
+  "count": "7,706",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=rocket_news1",
   "desc": "국내 증시에서 주목받는 종목과 관련 뉴스를 모아 봅니다.",
-  "source": "5 months ago",
+  "source": "TGDirectory",
   "order": 169,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/channel-lp4a11zf",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "thebio111",
@@ -1724,7 +1996,8 @@
   "order": 191,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "huhpharm",
@@ -1742,11 +2015,16 @@
   "order": 23,
   "directory": "https://telegramchannels.io/channel/channel-5t44mrcx",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "stock_messenger",
@@ -1764,11 +2042,16 @@
   "order": 22,
   "directory": "https://telegramchannels.io/channel/2-13",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "realtime_stock_news",
@@ -1786,7 +2069,8 @@
   "order": 307,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "ghoststock",
@@ -1804,7 +2088,8 @@
   "order": 340,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "cheonjiilbo",
@@ -1822,7 +2107,8 @@
   "order": 395,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "governmentpolicynews",
@@ -1840,7 +2126,8 @@
   "order": 398,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "politics_monitoring",
@@ -1858,7 +2145,8 @@
   "order": 399,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "hkbioinsight",
@@ -1876,7 +2164,8 @@
   "order": 400,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "naverpopularnews",
@@ -1894,7 +2183,8 @@
   "order": 402,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "sedaily_real_estate",
@@ -1912,7 +2202,8 @@
   "order": 403,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "web3progamer",
@@ -1930,7 +2221,8 @@
   "order": 411,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "jw_tech",
@@ -1946,13 +2238,18 @@
   "desc": "반도체를 비롯한 기술 산업과 관련 기업의 동향을 다룹니다.",
   "source": "TGDirectory",
   "order": 82,
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/channel-toor82az",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "cjdbj",
@@ -1970,11 +2267,16 @@
   "order": 57,
   "directory": "https://telegramchannels.io/channel/channel-w5h2g1ct",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "itforyoufromhana",
@@ -1990,13 +2292,18 @@
   "desc": "전자부품과 IT 기업에 관한 증권사 분석을 살펴보세요.",
   "source": "TGDirectory",
   "order": 87,
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/it-9",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "mirae_internet",
@@ -2006,15 +2313,20 @@
   "cat": "tech",
   "label": "IT·AI",
   "topic": "IT·AI",
-  "num": 8269,
-  "count": "8,269",
-  "photo": "https://cdn5.telesco.pe/file/V27sH_EOOj8KhoT4KWCb-ZF0sThtufr0PIIoLCUo7A4VHn9tA4mxjJm4xvj_5_Hh0xUwrzVwtmQnogXZ9RAnT1g-lJjCfmZAMc_HSPT51y1BQ7yfe3HX85Truessgr8h2aIup7dfTjkh-EE5E6bCqu32DL_Eb1i6UlUHQURWI1Hf_t0rnAE1gG68nG3klMPX1eMPoMbuIkA2zfLTgY5n1m_o9iSgGGdR7MV-WzvYvOIJedmYJwJef3GytwjwqJFO7vmIZUal51dqll3kj8G_DHosc-JPeXsG0O_XEOUckYNmXdRyv6DNopvzNht9dAX6Eb4x_QLp9E6PYzdRaZQlwA.jpg",
+  "num": 8270,
+  "count": "8,270",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=mirae_internet",
   "desc": "인터넷 플랫폼과 게임, 소프트웨어 기업 분석입니다.",
-  "source": "3 days ago",
+  "source": "TGDirectory",
   "order": 156,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/sw",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "meritz_tech",
@@ -2024,19 +2336,24 @@
   "cat": "tech",
   "label": "IT·AI",
   "topic": "IT·AI",
-  "num": 25110,
-  "count": "25,110",
+  "num": 25153,
+  "count": "25,153",
   "photo": "https://telegramchannels.io/api/telegram/photo?channel=meritz_tech",
   "desc": "메리츠 테크팀의 기술 산업 리서치를 확인하세요.",
   "source": "TGDirectory",
   "order": 21,
   "directory": "https://telegramchannels.io/channel/tech",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 43,
+   "pct": 0.171,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "kisemicon",
@@ -2052,13 +2369,18 @@
   "desc": "한국투자증권 테크팀의 업종 분석을 모아 봅니다.",
   "source": "TGDirectory",
   "order": 65,
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/channel-hka652rw",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "eugene2team",
@@ -2076,7 +2398,8 @@
   "order": 181,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "myu_moonyu",
@@ -2094,7 +2417,8 @@
   "order": 184,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "coincodekr",
@@ -2104,15 +2428,20 @@
   "cat": "crypto",
   "label": "코인",
   "topic": "코인",
-  "num": 11239,
-  "count": "11,239",
-  "photo": "",
+  "num": 9963,
+  "count": "9,963",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=coincodekr",
   "desc": "암호화폐 관련 기사와 시장 이슈를 살펴보세요.",
-  "source": "6 months ago",
+  "source": "TGDirectory",
   "order": 125,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/channel-5aaac5de",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "xvgwhitedog2",
@@ -2128,13 +2457,18 @@
   "desc": "암호화폐와 블록체인 주제를 공부할 때 참고하세요.",
   "source": "TGDirectory",
   "order": 71,
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/channel-z1kchmr0",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "coinsaywhat",
@@ -2144,15 +2478,20 @@
   "cat": "crypto",
   "label": "코인",
   "topic": "코인",
-  "num": 9266,
-  "count": "9,266",
-  "photo": "https://cdn5.telesco.pe/file/MtKZnoRTZryIos_4GvOdHbpH1d3ujc7Xv6PV9PIMOwls5sWYkqHj4uY-OuQTONhDavqMagc_nOmVmbl4Yr1sA5Ik8lDk_26YVO_ySHvWQvJIcSNW4Z-NWo9Uy-p9zWZHq2XqTh-rjT5OyPABBgXd6J9Dh6dk-VualLbCijRp9SezHGgRboCh7KXZGOAU0qvj4vc_lXzWlQsFVeetUPdy5oPt289_uXjWvk6F-L77jYmTuow-PKTEUB1nfL01NesspqPDtfHh2H4NRBuxowNGf7LBwH5IC4g5fQYAIzO94kL650lCKqOytAf39_njd4JRaTYOBvSUGxKNc9FuiS-KCA.jpg",
+  "num": 9282,
+  "count": "9,282",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=coinsaywhat",
   "desc": "해외 가상자산 관련 소식을 한국어로 접하고 싶은 분께 추천합니다.",
-  "source": "today",
+  "source": "TGDirectory",
   "order": 138,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/channel-e29oe6in",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "bsc_farmer_kr",
@@ -2170,11 +2509,16 @@
   "order": 45,
   "directory": "https://telegramchannels.io/channel/defi",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "coinboys",
@@ -2190,13 +2534,18 @@
   "desc": "코인소년의 시각으로 암호화폐 관련 이야기를 읽어보세요.",
   "source": "TGDirectory",
   "order": 64,
-  "d1": null,
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
   "state": "인원 확인",
   "directory": "https://telegramchannels.io/channel/channel-o70itzeg",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26"
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "jutrobedzielepsze",
@@ -2208,13 +2557,18 @@
   "topic": "코인",
   "num": 8701,
   "count": "8,701",
-  "photo": "https://cdn5.telesco.pe/file/MYocdrzlOiBXofHn01HqEXKUpz5EcYPp6HyQQTvuiDUyK9oDh__B3SwmZc20swQ_oEidwR2xWjScArdgyIIZJSVJcE_v0Z5BQOPI5fd1ICXOG0MIJQfwwrH5HZ-iJT0wBukBfQJsru8v11u1J5SOF5ulY6_UMccW0-KXFcUyYdzSZEH0IAFbJtHRyZxyQgwXFSK_ZHFsJBiOhzgq__GNCOah2WhdyJW5qW-H7xGSfOWpVqcMQrnmgn38Xfdz3OO9r965WM5IbRFqXyDSkTZUAwYDk9UHZM-cqJJfW4QmT6hNbgwLymXvIvWv5YEQqYBdeikRuXLPPdeyKGsH7Eb6Vg.jpg",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=jutrobedzielepsze",
   "desc": "블록체인에 기록된 온체인 데이터를 공부할 때 참고하세요.",
-  "source": "today",
+  "source": "TGDirectory",
   "order": 145,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/channel-7mg3mehq",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "ggyuweb3",
@@ -2232,7 +2586,8 @@
   "order": 204,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "coinpo2",
@@ -2250,7 +2605,8 @@
   "order": 189,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "jirum",
@@ -2268,7 +2624,8 @@
   "order": 417,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "hotdeal_kr",
@@ -2286,7 +2643,8 @@
   "order": 422,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "RuliDeals",
@@ -2304,7 +2662,8 @@
   "order": 424,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "airkorea",
@@ -2322,7 +2681,8 @@
   "order": 440,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "banjang9",
@@ -2332,15 +2692,20 @@
   "cat": "life",
   "label": "생활·문화",
   "topic": "생활·문화",
-  "num": 7458,
-  "count": "7,458",
-  "photo": "https://cdn5.telesco.pe/file/fRrtGGY2-ptz690R5ieTcH7k3tD08WwDSJmwnzua18wvt7IuGbm_LUfgANGWbQ7X2D2-gPPI4LObHd1V-M_bcb5j8rsfmzu-kokHSz9zdty8uPqSxfAHbC_5Idr6emOjaPVQXqhHRORPFXzz8uB3uXG_Bd4iY7EJBjloxZ8FdcYGXLDYxB4E2lunPGBLmjfgUmj0O18OSzTSKTdRRVxxyaPufdbsOKVFEfeu-9mubZasGEJ0PQ13hU_sqdTgif8vVWC4-CZGNbfJxsHRsHQctjV1rGgfiLckUqPQP4gHg623cpJlxF-Ni_OSxl6nj1M_wNTi_lgMIGob8GVyUcKdkQ.jpg",
+  "num": 7478,
+  "count": "7,478",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=banjang9",
   "desc": "짧은 글과 읽을거리를 찾는 분께 추천합니다.",
-  "source": "6 days ago",
+  "source": "TGDirectory",
   "order": 177,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/channel-kf746ur8",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "saramgal",
@@ -2358,7 +2723,8 @@
   "order": 416,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "iuuuuu",
@@ -2376,7 +2742,8 @@
   "order": 426,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "taeyeon_sss",
@@ -2394,7 +2761,8 @@
   "order": 427,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "pomnyun",
@@ -2412,7 +2780,8 @@
   "order": 432,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "best_article",
@@ -2430,7 +2799,8 @@
   "order": 434,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "yongsan_cgv_4dx",
@@ -2448,7 +2818,8 @@
   "order": 435,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "megabox_coex_dolby",
@@ -2466,7 +2837,8 @@
   "order": 437,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "daumPopular",
@@ -2484,7 +2856,8 @@
   "order": 441,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "blockstackchatkorea",
@@ -2494,15 +2867,20 @@
   "cat": "groups",
   "label": "그룹방",
   "topic": "그룹방",
-  "num": 2294,
-  "count": "2,294",
-  "photo": "https://cdn5.telesco.pe/file/TnEUzvVL3mjx5keTS3H42FsxLmianKRqeLRUkWcuAnmn6bbSVkhHAu323Xa5f4Gffveg97PCxQor9aiQA_t4GntrHClH1-suqgKtHUu7RegAv1_fhHWqdXxAi0K2WnpZXNtxr5Ors3jaNrjmDyqejyyv5BHHNgmTL0jJvvR0Xp3G_4ttRWAgSMhgWr_2gmHLHe_IzT6dNvYUyht0z00QeqCRSH1Ekw2SIETenozaQIEOJUsNfH1-AipqdSrF8DTdjOZrDQVTWr-zgjPFzfVHV4cARRuVnfA9jApYs7VK7dt84e0XKnQ4TC6bEw7Da6Umuh9LKv8__hC-miHY9mgrrg.jpg",
+  "num": 2293,
+  "count": "2,293",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=blockstackchatkorea",
   "desc": "비트코인과 스택스 생태계를 이야기하는 그룹입니다.",
-  "source": "today",
+  "source": "TGDirectory",
   "order": 235,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/stacks-korea",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "solanakor",
@@ -2520,7 +2898,8 @@
   "order": 265,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "koreanads",
@@ -2532,13 +2911,18 @@
   "topic": "그룹방",
   "num": 1689,
   "count": "1,689",
-  "photo": "",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=koreanads",
   "desc": "모나드를 주제로 대화하는 비공식 한국어 커뮤니티입니다.",
-  "source": "csv",
+  "source": "TGDirectory",
   "order": 254,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/monad-korea",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "flockiokoreachat",
@@ -2556,7 +2940,8 @@
   "order": 296,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "mantle_kr",
@@ -2574,11 +2959,16 @@
   "order": 229,
   "directory": "https://telegramchannels.io/channel/mantle",
   "missing": 0,
-  "checked": "2026-12-26",
-  "observed": "2026-12-26",
-  "d1": null,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d1": {
+   "delta": 0,
+   "pct": 0.0,
+   "date": "2026-12-27"
+  },
   "d7": null,
-  "state": "인원 확인"
+  "state": "인원 확인",
+  "d30": null
  },
  {
   "id": "paycoin_korea",
@@ -2588,15 +2978,20 @@
   "cat": "groups",
   "label": "그룹방",
   "topic": "그룹방",
-  "num": 2086,
-  "count": "2,086",
-  "photo": "https://cdn5.telesco.pe/file/D7wwhL99DCTYZgQzvIkhUUK_N2T4b2Lci-ljuAut7__MAPhyeZR9-eehVIk6MV4F5zWqBX3TSmaHtj9IEXKAa2XlYh-AHffWovnm1jurI4VUSXJKlOkJOvh9cNajH7uDMW7jQNWQAlywIdvIuWzcKEySw4tW1Q3P4Rl8NbdWEbPPikjbpNu8HGwBCgCuZo1t2Fkpe1kD3KC9XxhKBWV9jprb2aCkCAtkQu7dkrBP7rX-UyQlYw5ksl-fNy5PDrnoXiFYqWy80wl3hx_vSl9Cmez9DB2lQLKdaVRbjI9VefqvMchoW9AJ0pki0SGxTOsEKkOt8CsUdB7T1eCfXkBFXQ.jpg",
+  "num": 2103,
+  "count": "2,103",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=paycoin_korea",
   "desc": "페이코인 관련 질문과 이용자 의견을 나누는 그룹입니다.",
-  "source": "today",
+  "source": "TGDirectory",
   "order": 240,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/paycoin-korea",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "sahara_ai_kr",
@@ -2606,15 +3001,20 @@
   "cat": "groups",
   "label": "그룹방",
   "topic": "그룹방",
-  "num": 2144,
-  "count": "2,144",
-  "photo": "https://cdn5.telesco.pe/file/ZeWQY3_gK7GLMICkqkQcJKicDGA6hDqUW-usiWFgl2IMX6nfkK81mIcjjqRk52m4Nr-9mC5knLacWt6gLMgS6SNqNLUJHs37_ki3rRWrKze_Lzd7c6FUTQL0IAAknmVKkq_pw4vGtE0QYP33vyyXeK3h54PXqx50K6T5JgiT8Q3jtua21tocihKh3wpo46YN1Humkm4eEapLyPV323KFtZVljfq5RcJd54cvYn62H9vYOwZpAM1bsGeNvpUN1g96WXLZjimWKEd0YKtRVqbcBeUY-fTNPdxRrEHwgB9dJnlfy1SpjQDQHWLMAR9DZSPxsydb5NBHPSmkqIFvIFq5_w.jpg",
+  "num": 1941,
+  "count": "1,941",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=sahara_ai_kr",
   "desc": "Sahara AI에 관심 있는 한국어 사용자를 위한 그룹입니다.",
-  "source": "4 months ago",
+  "source": "TGDirectory",
   "order": 243,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/sahara-ai-chat-kr",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "officialioskorean",
@@ -2624,15 +3024,20 @@
   "cat": "groups",
   "label": "그룹방",
   "topic": "그룹방",
-  "num": 1985,
-  "count": "1,985",
-  "photo": "",
+  "num": 1719,
+  "count": "1,719",
+  "photo": "https://telegramchannels.io/api/telegram/photo?channel=officialioskorean",
   "desc": "IOST 생태계를 주제로 소통하는 한국어 그룹입니다.",
-  "source": "5 months ago",
+  "source": "TGDirectory",
   "order": 252,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "인원 확인",
+  "directory": "https://telegramchannels.io/channel/iost",
+  "missing": 0,
+  "checked": "2026-12-27",
+  "observed": "2026-12-27",
+  "d30": null
  },
  {
   "id": "minaprotocol_kr",
@@ -2650,7 +3055,8 @@
   "order": 255,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  },
  {
   "id": "babylon_kr",
@@ -2668,6 +3074,7 @@
   "order": 285,
   "d1": null,
   "d7": null,
-  "state": "이전 자료"
+  "state": "이전 자료",
+  "d30": null
  }
 ]
