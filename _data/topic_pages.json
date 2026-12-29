@@ -1,0 +1,90 @@
+[
+  {
+    "name": "산업분석",
+    "parent": "stock",
+    "label": "주식",
+    "path": "/stock/industry/",
+    "ids": [],
+    "match": "산업분석"
+  },
+  {
+    "name": "AI",
+    "parent": "tech",
+    "label": "IT·AI",
+    "path": "/tech/ai/",
+    "ids": [
+      "samsung_global_ai_sw",
+      "web3progamer",
+      "amgnresearch",
+      "coinaiai_report",
+      "easobi_ai"
+    ],
+    "match": ""
+  },
+  {
+    "name": "채권·금리",
+    "parent": "economy",
+    "label": "경제",
+    "path": "/economy/bonds/",
+    "ids": [
+      "deandatbond",
+      "miraebond",
+      "hanabond",
+      "jk_bond",
+      "kisthemacro"
+    ],
+    "match": ""
+  },
+  {
+    "name": "제약·바이오 뉴스",
+    "parent": "news",
+    "label": "뉴스",
+    "path": "/news/bio/",
+    "ids": [
+      "thebio111",
+      "huhpharm",
+      "hkbioinsight",
+      "global_biohealthcare_news",
+      "haeskwon",
+      "bbainsights"
+    ],
+    "match": ""
+  },
+  {
+    "name": "주식 속보",
+    "parent": "news",
+    "label": "뉴스",
+    "path": "/news/stocks/",
+    "ids": [
+      "rocket_news1",
+      "stock_messenger",
+      "realtime_stock_news",
+      "ghoststock"
+    ],
+    "match": ""
+  },
+  {
+    "name": "코인 공지",
+    "parent": "crypto",
+    "label": "코인",
+    "path": "/crypto/announcements/",
+    "ids": [],
+    "match": "코인 공지"
+  },
+  {
+    "name": "블록체인 네트워크",
+    "parent": "groups",
+    "label": "그룹방",
+    "path": "/groups/blockchain/",
+    "ids": [],
+    "match": "블록체인 네트워크"
+  },
+  {
+    "name": "프로젝트 커뮤니티",
+    "parent": "groups",
+    "label": "그룹방",
+    "path": "/groups/projects/",
+    "ids": [],
+    "match": "프로젝트 커뮤니티"
+  }
+]

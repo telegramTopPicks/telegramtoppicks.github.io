@@ -15,6 +15,7 @@ layout: null
 {% elsif parts[1] != 'guide' and site.data.monitor.day > modified %}
 {% assign modified = site.data.monitor.day %}
 {% endif %}
+{% if entry.updated and entry.updated > modified %}{% assign modified = entry.updated %}{% endif %}
 <url><loc>https://telegramtoppicks.github.io{{ route | xml_escape }}</loc><lastmod>{{ modified }}</lastmod></url>
 {% endunless %}{% endif %}{% endfor %}
 </urlset>

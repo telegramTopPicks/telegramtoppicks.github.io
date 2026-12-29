@@ -1,0 +1,7 @@
+{% assign parent_key = collection_info.parent | default: item.cat | default: page.rankcat | default: section %}
+{% capture related_topics %}{% for t in site.data.topic_pages %}
+{% if t.path != canonical_path %}{% if section == 'home' or section == 'search' or parent_key == t.parent %}
+<a href="{{ t.path }}"><strong>{{ t.name }}{% if t.parent == 'groups' %} 그룹방{% else %} 채널{% endif %} ↗</strong></a>
+{% endif %}{% endif %}{% endfor %}{% endcapture %}
+{% assign related_topics = related_topics | strip %}
+{% if related_topics != '' %}<section class="reading"><h2>주제별로 찾아보기</h2><div style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">{{ related_topics }}</div></section>{% endif %}

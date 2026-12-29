@@ -5,10 +5,19 @@
 {% if page.rankcat %}{% assign section = 'ranking' %}{% endif %}
 {% if page.focus %}{% assign section = 'focus' %}{% elsif page.group_rank %}{% assign section = 'members' %}{% endif %}
 {% assign db = site.data.channels | where_exp: 'row', 'row.suspended != true' %}
+{% if page.topic_key != nil %}{% assign section = 'collection' %}{% assign collection_info = site.data.topic_pages[page.topic_key] %}{% endif %}
 {% assign list = db %}
 {% assign heading = '텔레그램 채널 추천' %}
 {% assign about = '국내주식, 미국주식, 경제, 코인, 뉴스 등 관심 분야별로 한국어 텔레그램 채널과 그룹방을 검색하고 구독자 순위를 비교하세요.' %}
 {% case section %}
+{% when 'collection' %}
+{% assign heading = page.heading %}{% assign about = page.summary %}
+{% assign pool = db | where: 'cat', collection_info.parent %}
+{% assign list = '' | split: ',' %}
+{% for entry in pool %}
+{% assign tag = site.data.group_topics[entry.id] | default: entry.topic %}
+{% if collection_info.ids contains entry.id or tag == collection_info.match %}{% assign list = list | push: entry %}{% endif %}
+{% endfor %}
 {% when 'focus', 'members' %}
 {% assign heading = page.heading %}{% assign about = page.summary %}
 {% if page.focus %}{% assign list = db | where: 'cat', 'stock' | where: 'topic', page.focus %}
@@ -92,7 +101,7 @@
 {% include comparison.html %}{% endif %}
 <h2>같은 주제의 다른 {% if item.group %}그룹방{% else %}채널{% endif %}</h2>
 {% elsif section != 'home' %}
-<div class="sub"><a href="/">홈으로 돌아가기</a><h1>{{ heading }}</h1><p>{{ about }}</p></div>
+<div class="sub">{% if collection_info %}<a href="/{{ collection_info.parent }}/">{{ collection_info.label }} 전체</a>{% else %}<a href="/">홈으로 돌아가기</a>{% endif %}<h1>{{ heading }}</h1><p>{{ about }}</p></div>
 {% endif %}
 {% unless item %}
 {% if section == 'home' or section == 'ranking' %}{% include monitor.html %}{% endif %}
@@ -101,7 +110,7 @@
 {% if section == 'stock' %}
 <div class="stocknav"><button aria-pressed="true">전체 주식</button><button>미국주식</button><button>국내주식</button><button>공시·실적</button><button>증권사</button><button>산업분석</button></div>
 {% endif %}
-{% unless section == 'home' or section == 'favorites' %}<form role="search"><svg class="ico"><use href="#isearch"/></svg><input type="search" aria-label="목록 검색" placeholder="{% if section == 'groups' or page.group_rank %}그룹명, 주제, @아이디 또는 t.me 링크{% else %}이 목록에서 채널명, 키워드, @아이디 검색{% endif %}"><button>검색</button></form>{% endunless %}
+{% unless section == 'home' or section == 'favorites' %}<form role="search"><svg class="ico"><use href="#isearch"/></svg><input type="search" aria-label="목록 검색" placeholder="{% if section == 'groups' or page.group_rank or collection_info.parent == 'groups' %}그룹명, 주제, @아이디 또는 t.me 링크{% else %}이 목록에서 채널명, 키워드, @아이디 검색{% endif %}"><button>검색</button></form>{% endunless %}
 {% if section == 'groups' or page.group_rank %}
 <div class="stocknav group-topics" role="group" aria-label="그룹방 주제" style="flex-wrap:wrap"></div>
 <p class="note">주제와 검색어를 함께 적용할 수 있습니다. 버튼의 숫자는 주제별 전체 그룹 수입니다. <button type="button" id="clear-groups">조건 초기화</button></p>
@@ -121,7 +130,7 @@
 {% endfor %}</div>
 <div id="empty" hidden><p></p><a href="/">전체 채널 보기</a></div>
 <button id="more" hidden>더 보기</button>
-{% if page.focus or page.group_rank %}<section class="compare">{{ content }}</section>{% endif %}
+{% if collection_info or page.focus or page.group_rank %}<section class="compare">{{ content }}</section>{% endif %}
 <p class="note">텔레그램 공개 검색 기록과 TelegramChannels.io 수집 자료 기준입니다. 자동 갱신에 실패한 항목은 이전 수치를 유지합니다. 인원 집계 시점이 다르며 실시간 순위가 아닙니다. 입장 전에 주소와 운영 주체를 확인하세요.</p>
 {% if section == 'ranking' %}{% unless page.rankcat %}{% include new.html %}{% endunless %}
 <section class="tips"><h2>채널 순위는 어떻게 계산하나요?</h2>
@@ -140,6 +149,7 @@
 <details><summary>채널 추천과 순위는 어떻게 정하나요?</summary>추천순은 여러 분야를 비교할 수 있도록 편집한 순서입니다. 채널 순위는 이곳에 등록된 채널의 공개 자료에 나온 구독자 수를 기준으로 하며 그룹은 제외합니다. 인원수는 정보의 정확성이나 투자 성과를 뜻하지 않습니다.</details>
 <details><summary>즐겨찾기는 어디에 저장되나요?</summary>카드의 별을 누르면 지금 사용하는 브라우저에 저장됩니다. 다른 기기와 동기화되지 않으며 사이트 데이터를 지우면 사라집니다.</details>
 <details><summary>주식 채널에 들어가기 전에 무엇을 확인해야 하나요?</summary>금융사 공식 홈페이지의 채널 주소와 대조하세요. 원금이나 수익을 보장한다며 송금이나 앱 설치를 요구하는 경우 응하지 마세요. 이 목록은 투자 권유가 아닙니다.</details></section>{% endif %}
+{% include topic_links.html %}
 {% assign qa = site.data.category_faq[section] %}
 {% if qa and section != 'groups' %}<p class="compare"><a href="/{{ section }}/ranking/">{{ list.first.label }} 채널 순위와 증가율 보기 →</a></p>{% endif %}
 {% if qa %}<section class="questions"><h2>{{ list.first.label }} 자주 묻는 질문</h2>
