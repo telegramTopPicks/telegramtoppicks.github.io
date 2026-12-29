@@ -45,7 +45,7 @@
 {% endcase %}
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 {% include metadata.html %}
-<link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css?v=4"><script src="/app.js?v=5" defer></script></head>
+<link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css?v=4"><script src="/app.js?v=6" defer></script></head>
 <body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="istar" viewBox="0 0 24 24"><path d="m12 2 3 6.6 7.2 1-5.3 5.1 1.4 7.2-6.3-3.5-6.3 3.5 1.4-7.2-5.3-5.1 7.2-1Z"/></symbol><symbol id="isearch" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol><symbol id="i주식" viewBox="0 0 24 24"><path d="m2 17 7-7 4 4 9-10m-7 0h7v7"/></symbol><symbol id="i경제" viewBox="0 0 24 24"><path d="M2 9h20L12 3ZM5 12v6m5-6v6m4-6v6m5-6v6M2 21h20"/></symbol><symbol id="i뉴스" viewBox="0 0 24 24"><path d="M5 20h14a2 2 0 0 0 2-2V4H7v14a2 2 0 0 1-4 0V8h4m4 0h6m-6 4h6m-6 4h4"/></symbol><symbol id="i코인" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 7h6a2.5 2.5 0 0 1 0 5H9h5a2.5 2.5 0 0 1 0 5H8m2 0V7m2-2v2m0 10v2"/></symbol><symbol id="iIT·AI" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M10 10h4v4h-4Z"/></symbol><symbol id="i그룹방" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 5 0 0 1 14 0v2m0-17a4 4 0 0 1 0 8m2 3q4 1 4 6"/></symbol><symbol id="i전체" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol><symbol id="iarrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol><symbol id="icopy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16H3V3h13v2"/></symbol><symbol id="imenu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol><symbol id="ipeople" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 5 0 0 1 14 0v2m0-17a4 4 0 0 1 0 8m2 3q4 1 4 6"/></symbol></svg>
 <header><div class="wrap row"><a class="brand" href="/"><img alt="" src="/logo.svg" width="36" height="36">Telegram <em>Top Picks</em></a>
 <nav><a href="/">홈</a><a href="/search/">채널 검색</a><a href="/ranking/">채널 순위</a><a href="/stock/">주식 채널</a><a href="/groups/">그룹방</a><a href="/guide/">이용 가이드</a></nav>
@@ -83,7 +83,7 @@
 <div class="row"><span class="avatar a0">{{ item.label | slice: 0 }}{% if item.photo != '' %}<img referrerpolicy="no-referrer" src="{{ item.photo }}" alt="">{% endif %}</span>
 <div class="name"><h1>{{ item.name | escape }}</h1><small>@{{ item.id }}</small></div>
 <button class="save" aria-label="즐겨찾기" aria-pressed="false"><svg class="ico"><use href="#istar"/></svg></button></div>
-<p>{{ about | escape }}</p><div class="row meta"><span class="tag">{{ item.topic }}</span>{% if item.group %}그룹 멤버{% else %}구독자{% endif %} {{ item.count }}명</div>
+<p>{{ about | escape }}</p><div class="row meta"><span class="tag">{{ site.data.group_topics[item.id] | default: item.topic | escape }}</span>{% if item.group %}그룹 멤버{% else %}구독자{% endif %} {{ item.count }}명</div>
 <div class="actions"><button class="copy" aria-label="링크 복사"><svg class="ico"><use href="#icopy"/></svg></button><a class="out" href="https://t.me/{{ item.id }}" target="_blank" rel="noopener noreferrer">텔레그램에서 보기 ↗</a></div>
 <p class="hint">인원 출처 · {% if item.source == 'TGDirectory' %}<a href="{{ item.directory | escape }}" rel="noopener noreferrer">TelegramChannels.io</a>{% elsif item.source == 'telegram_preview' %}텔레그램 공개 페이지 직접 조회{% elsif item.source == 'csv' %}TelegramChannels.io 수집 자료{% else %}텔레그램 공개 페이지의 검색 기록{% endif %} · 실시간 정보가 아닙니다.</p></section>
 {% include metrics.html %}
@@ -99,7 +99,11 @@
 {% if section == 'stock' %}
 <div class="stocknav"><button aria-pressed="true">전체 주식</button><button>미국주식</button><button>국내주식</button><button>공시·실적</button><button>증권사</button><button>산업분석</button></div>
 {% endif %}
-{% unless section == 'home' or section == 'favorites' %}<form role="search"><svg class="ico"><use href="#isearch"/></svg><input type="search" aria-label="목록 검색" placeholder="이 목록에서 채널명, 키워드, @아이디 검색"><button>검색</button></form>{% endunless %}
+{% unless section == 'home' or section == 'favorites' %}<form role="search"><svg class="ico"><use href="#isearch"/></svg><input type="search" aria-label="목록 검색" placeholder="{% if section == 'groups' or page.group_rank %}그룹명, 주제, @아이디 또는 t.me 링크{% else %}이 목록에서 채널명, 키워드, @아이디 검색{% endif %}"><button>검색</button></form>{% endunless %}
+{% if section == 'groups' or page.group_rank %}
+<div class="stocknav group-topics" role="group" aria-label="그룹방 주제" style="flex-wrap:wrap"></div>
+<p class="note">주제와 검색어를 함께 적용할 수 있습니다. 버튼의 숫자는 주제별 전체 그룹 수입니다. <button type="button" id="clear-groups">조건 초기화</button></p>
+{% endif %}
 <div class="row heading"><h2 id="title">{% if page.group_rank %}멤버 수 순위{% elsif page.focus %}{{ page.focus }} 채널 목록{% elsif section == 'home' %}추천 채널·그룹{% elsif section == 'groups' %}그룹방 목록{% elsif section == 'ranking' %}구독자 순위{% else %}목록{% endif %}</h2><span id="total" aria-live="polite">{{ list.size }}</span>
 {% unless section == 'ranking' or page.group_rank %}<select aria-label="정렬"><option value="pick">추천순</option><option value="size">인원 많은 순</option><option value="name">이름순</option></select>{% endunless %}</div>
 {% endunless %}
@@ -108,10 +112,10 @@
 {% assign shown = 0 %}{% for c in list %}
 {% if item %}{% if c.slug == item.slug %}{% continue %}{% endif %}{% if shown >= 3 %}{% break %}{% endif %}{% endif %}
 {% assign shown = shown | plus: 1 %}
-<article {% if section == 'ranking' %}data-d30="{{ c.d30.pct }}" data-date30="{{ c.d30.date }}" data-delta30="{{ c.d30.delta }}" data-d1="{{ c.d1.pct }}" data-d7="{{ c.d7.pct }}" data-date1="{{ c.d1.date }}" data-date7="{{ c.d7.date }}" data-delta1="{{ c.d1.delta }}" data-delta7="{{ c.d7.delta }}" {% endif %}data-id="{{ c.id }}" data-users="{{ c.num }}" data-topic="{{ c.topic }}" data-label="{{ c.label }}">
+<article {% if section == 'ranking' %}data-d30="{{ c.d30.pct }}" data-date30="{{ c.d30.date }}" data-delta30="{{ c.d30.delta }}" data-d1="{{ c.d1.pct }}" data-d7="{{ c.d7.pct }}" data-date1="{{ c.d1.date }}" data-date7="{{ c.d7.date }}" data-delta1="{{ c.d1.delta }}" data-delta7="{{ c.d7.delta }}" {% endif %}data-id="{{ c.id }}" data-users="{{ c.num }}" data-topic="{{ c.topic }}" data-label="{{ c.label }}" data-group-topic="{{ site.data.group_topics[c.id] | escape }}">
 <div class="row"><span class="avatar a{{ shown | modulo: 9 }}">{{ c.label | slice: 0 }}{% if c.photo != '' %}<img referrerpolicy="no-referrer" loading="lazy" alt="" data-src="{{ c.photo }}">{% endif %}</span>
 <div class="name"><h3><a href="/channel/{{ c.slug }}/">{{ c.name | escape }}</a></h3><small>@{{ c.id }}</small></div></div>
-<p>{{ c.desc | escape }}</p><div class="row meta"><span class="tag">{{ c.topic }}</span>{{ c.count }}명<span class="kind">{% if section == 'ranking' or page.group_rank %}{{ shown }}위{% elsif c.group %}그룹방{% else %}채널{% endif %}</span></div>{% if section == 'ranking' %}<div class="growth" hidden></div>{% endif %}<small style="display:block;margin-top:8px;color:#52647c">인원 확인 · {{ c.observed | default: '날짜 미상' }}</small></article>
+<p>{{ c.desc | escape }}</p><div class="row meta"><span class="tag">{{ site.data.group_topics[c.id] | default: c.topic | escape }}</span>{{ c.count }}명<span class="kind">{% if section == 'ranking' or page.group_rank %}{{ shown }}위{% elsif c.group %}그룹방{% else %}채널{% endif %}</span></div>{% if section == 'ranking' %}<div class="growth" hidden></div>{% endif %}<small style="display:block;margin-top:8px;color:#52647c">인원 확인 · {{ c.observed | default: '날짜 미상' }}</small></article>
 {% endfor %}</div>
 <div id="empty" hidden><p></p><a href="/">전체 채널 보기</a></div>
 <button id="more" hidden>더 보기</button>

@@ -14,12 +14,16 @@ const clean=s=>s.toLowerCase().replace(/https?:\/\/|t\.me\/|[\s@#·/]/g,'')
 read()
 $('#count').textContent=saved.size
 if(view!=='guide'){
-const terms=new Map(cards.map(a=>[a,clean(a.textContent+' '+a.dataset.label+' '+a.dataset.topic+' '+(view==='stock'?'주식':''))]))
+const groupNav=$('.group-topics')
+const groupOf=a=>a.dataset.groupTopic||'기타'
+const params=new URLSearchParams(location.search)
+const queryText=s=>s.trim().replace(/^(?:https?:\/\/)?(?:www\.)?(?:t\.me|telegram\.me)\/(?:s\/)?([\w]+).*$/i,'$1')
+const terms=new Map(cards.map(a=>[a,clean(a.dataset.id+' '+(a.dataset.groupTopic||'')+' '+a.textContent+' '+a.dataset.label+' '+a.dataset.topic+' '+(view==='stock'?'주식':''))]))
 const originalRank=new Map(cards.map((a,i)=>[a,i+1]))
 function render(){
- const q=clean(input?.value||''),fav=view==='favorites'
+ const q=clean(queryText(input?.value||'')),fav=view==='favorites'
  const ranked=period?cards.filter(a=>Number(a.dataset[period])>0).sort((a,b)=>Number(b.dataset[period])-Number(a.dataset[period])||Number(b.dataset.users)-Number(a.dataset.users)):cards
- const results=ranked.filter(a=>(!fav||saved.has(a.dataset.id))&&(!topic||a.dataset.topic===topic)&&terms.get(a).includes(q))
+ const results=ranked.filter(a=>(!fav||saved.has(a.dataset.id))&&(!topic||(groupNav?groupOf(a):a.dataset.topic)===topic)&&(groupNav?queryText(input.value).trim().split(/\s+/).every(word=>terms.get(a).includes(clean(word))):terms.get(a).includes(q)))
  if(sort?.value==='size')results.sort((a,b)=>b.dataset.users-a.dataset.users)
  if(sort?.value==='name')results.sort((a,b)=>a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent,'ko'))
  cards.forEach(a=>a.hidden=true)
@@ -54,14 +58,38 @@ function render(){
  $('#more').hidden=results.length<=limit
  $('#more').textContent='더 보기  ('+limit+' / '+results.length+')'
 }
-function refresh(){limit=9;render()}
+function refresh(){
+ limit=9
+ if(groupNav){
+  for(const [k,v] of [['q',input.value.trim()],['topic',topic],['sort',sort&&sort.value!=='pick'?sort.value:'']]){
+   if(v)params.set(k,v);else params.delete(k)
+  }
+  history.replaceState(null,'',location.pathname+(params.size?'?'+params:'')+location.hash)
+  groupNav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.topic===topic))
+ }
+ render()
+}
 if(input){
  input.value=new URLSearchParams(location.search).get('q')||''
  input.oninput=refresh
  $('form').onsubmit=e=>{e.preventDefault();input.blur();refresh();$('.heading').scrollIntoView()}
  all('.quick button').forEach(b=>b.onclick=()=>{input.value=b.textContent;$('form').requestSubmit()})
 }
-all('.stocknav:not(.rates) button').forEach((b,i)=>b.onclick=()=>{topic=i?b.textContent:'';all('.stocknav:not(.rates) button').forEach(x=>x.setAttribute('aria-pressed',x===b));refresh()})
+if(groupNav){
+ const counts=new Map([['',cards.length]])
+ cards.forEach(a=>counts.set(groupOf(a),(counts.get(groupOf(a))||0)+1))
+ topic=counts.has(params.get('topic'))?params.get('topic'):''
+ if(sort&&['size','name'].includes(params.get('sort')))sort.value=params.get('sort')
+ for(const [key,n] of [...counts].sort((a,b)=>b[1]-a[1])){
+  const b=document.createElement('button')
+  b.type='button';b.dataset.topic=key;b.textContent=(key||'전체')+' '+n
+  b.setAttribute('aria-pressed',key===topic)
+  b.onclick=()=>{topic=key;refresh()}
+  groupNav.append(b)
+ }
+ $('#clear-groups').onclick=()=>{input.value='';topic='';if(sort)sort.value='pick';refresh();input.focus()}
+}
+all('.stocknav:not(.rates):not(.group-topics) button').forEach((b,i)=>b.onclick=()=>{topic=i?b.textContent:'';all('.stocknav:not(.rates) button').forEach(x=>x.setAttribute('aria-pressed',x===b));refresh()})
 if(view==='ranking'){
  const tabs=all('.rates button')
  function selectPeriod(next){
