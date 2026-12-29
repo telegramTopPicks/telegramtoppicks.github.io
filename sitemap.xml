@@ -16,6 +16,8 @@ layout: null
 {% assign modified = site.data.monitor.day %}
 {% endif %}
 {% if entry.updated and entry.updated > modified %}{% assign modified = entry.updated %}{% endif %}
+{% if route == '/report/' or route == '/ranking/rising/' or route == '/ranking/new/' or route == '/ranking/' or route == '/groups/ranking/' or entry.rankcat %}{% if site.data.growth.day > modified %}{% assign modified = site.data.growth.day %}{% endif %}{% endif %}
+{% if route == '/methodology/' %}{% assign modified = '2026-12-29' %}{% endif %}
 <url><loc>https://telegramtoppicks.github.io{{ route | xml_escape }}</loc><lastmod>{{ modified }}</lastmod></url>
 {% endunless %}{% endif %}{% endfor %}
 </urlset>
