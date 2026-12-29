@@ -16,6 +16,7 @@
  ],
  "registered": 332,
  "health_checks": 25,
- "suspended": 1,
- "errors": {}
+ "suspended": 2,
+ "errors": {},
+ "visible": 330
 }

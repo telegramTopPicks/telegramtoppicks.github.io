@@ -16,7 +16,7 @@ def norm(s):
     return re.sub(r'[\W_]+','',unicodedata.normalize('NFKC',s).casefold())
 
 CATS={'코인':'crypto','주식':'stock','뉴스':'news','IT·AI':'tech','쇼핑':'shopping','경제':'economy','생활·문화':'life'}
-BLOCK=r'토토|배팅|베팅|사설놀이터|카지노|바카라|홍보방|총판|수익인증|리딩|원금보장|무료픽|고액알바|유료회원|추천코드|레퍼럴|리퍼럴|출금대행|보증업체|대출상담|성인인증|공식인증|사칭계정|betting|betgotong|airdrop|에어드[롭랍]|가입보너스|선물거래'
+BLOCK=r'해외선물|대여계좌|대여업체|토토|배팅|베팅|사설놀이터|카지노|바카라|홍보방|총판|수익인증|리딩|원금보장|무료픽|고액알바|유료회원|추천코드|레퍼럴|리퍼럴|출금대행|보증업체|대출상담|성인인증|공식인증|사칭계정|betting|betgotong|airdrop|에어드[롭랍]|가입보너스|선물거래'
 def gate(old,new,bio,names):
     name=new.get('name','')
     if new.get('status')!='screened' or new.get('flags') or new.get('count',0)<100: return 'screen'
@@ -71,6 +71,7 @@ def run():
             errors[code]+=1
             if code in ('403','429') or errors['network']>=8: raise
             return ''
+    manual=set(read('_intake/manual-holds.json',[]))
     checked=0
     for x in sorted(live,key=lambda x:health.get(x['id'],{}).get('checked',''))[:25]:
         uid=x['id']
@@ -84,6 +85,7 @@ def run():
         rec=health.setdefault(uid,{})
         manage(rec,result,day,age)
         if result.get('kind') and norm(result['name'])!=norm(x['name']): rec['review']=True
+        if uid in manual: rec['hidden']=True
         if rec.get('hidden'): x['suspended']=True
         if 'inactive' in rec: x['inactive']=rec['inactive']
         checked+=1
@@ -91,7 +93,7 @@ def run():
     examined=0
     for x in queue:
         uid=x['id']
-        if uid in ids or not valid(uid) or decisions.get(uid,{}).get('verified')==x['verified']: continue
+        if uid in manual or uid in ids or not valid(uid) or decisions.get(uid,{}).get('verified')==x['verified']: continue
         if not 0 <= (now-dt.datetime.fromisoformat(x['verified'])).days < 14: continue
         if examined>=40 or len(added)>=15: break
         examined+=1
@@ -107,7 +109,7 @@ def run():
         decisions[uid]=dict(verified=x['verified'],day=day,reason=reason)
         if reason!='pass': continue
         group=new['kind']=='group'
-        topic=new['topic']
+        topic='코인' if re.search('크로스체인|탈중앙화|디파이|웹3',field(page,'tgme_page_description')) else new['topic']
         label='그룹방' if group else topic
         name=new['name']
         if group: topics[uid]={'코인':'코인 토론','IT·AI':'IT·AI'}.get(topic,topic)
@@ -127,6 +129,7 @@ def run():
     save('_intake/maintenance.json',state)
     save('_intake/review-ready.json',[x for x in queue if x['id'] not in ids])
     report=dict(day=day,examined=examined,added=added,registered=len(live),health_checks=checked,
+                visible=sum(not x.get('suspended') for x in live),
                 suspended=sum(bool(x.get('suspended')) for x in live),errors=dict(errors))
     save('_intake/publication.json',report)
     print(report)

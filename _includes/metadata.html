@@ -18,7 +18,7 @@ if(new URLSearchParams(location.search).has('q')){
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Telegram Top Picks 텔레그램 채널 추천과 구독자 순위">
 <meta name="twitter:image" content="{{ origin }}/share.png">
-{% if section == 'favorites' %}<meta name="robots" content="noindex,follow">{% else %}
+{% if section == 'favorites' or item.suspended %}<meta name="robots" content="noindex,follow">{% else %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {% if section == 'home' %}{"@type":"WebSite","@id":"{{ origin }}/#website","name":"Telegram Top Picks","url":"{{ origin }}/","inLanguage":"ko-KR"},{% else %}
