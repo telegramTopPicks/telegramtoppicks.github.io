@@ -55,28 +55,6 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
-  "id": "alteogenir",
-  "status": "screened",
-  "kind": "channel",
-  "count": 9798,
-  "ko_hint": true,
-  "topic": "주식",
-  "flags": [],
-  "name": "알테오젠 IR",
-  "verified": "2026-12-29T05:29:14+00:00"
- },
- {
-  "id": "barbarian_global_tech",
-  "status": "screened",
-  "kind": "channel",
-  "count": 8570,
-  "ko_hint": true,
-  "topic": "주식",
-  "flags": [],
-  "name": "BK Tech Insight - 바바리안 리서치",
-  "verified": "2026-12-29T05:29:14+00:00"
- },
- {
   "id": "bananamilkrich",
   "status": "screened",
   "kind": "channel",
@@ -110,28 +88,6 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
-  "id": "apkwon3pronews",
-  "status": "screened",
-  "kind": "channel",
-  "count": 5009,
-  "ko_hint": true,
-  "topic": "뉴스",
-  "flags": [],
-  "name": "삼프로TV 뉴스 공유방",
-  "verified": "2026-12-29T05:29:14+00:00"
- },
- {
-  "id": "anysong_technon",
-  "status": "screened",
-  "kind": "channel",
-  "count": 4972,
-  "ko_hint": true,
-  "topic": "주식",
-  "flags": [],
-  "name": "@아무자료 아무노래(2026년, 계급사회 가속화 3.0)",
-  "verified": "2026-12-29T05:29:14+00:00"
- },
- {
   "id": "batbat_field",
   "status": "screened",
   "kind": "channel",
@@ -154,17 +110,6 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
-  "id": "basketballcryptochat",
-  "status": "screened",
-  "kind": "group",
-  "count": 2804,
-  "ko_hint": true,
-  "topic": "코인",
-  "flags": [],
-  "name": "🏀 크립토농구 대화방 (Crypto Basketball) 🏀",
-  "verified": "2026-12-29T05:29:14+00:00"
- },
- {
   "id": "alpha_duo",
   "status": "screened",
   "kind": "channel",
@@ -176,17 +121,6 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
-  "id": "axelar_kor_update",
-  "status": "screened",
-  "kind": "channel",
-  "count": 2383,
-  "ko_hint": true,
-  "topic": "IT·AI",
-  "flags": [],
-  "name": "엑셀라 네트워크 한국 공지채널 (Axelar Network)",
-  "verified": "2026-12-29T05:29:14+00:00"
- },
- {
   "id": "aeonkr_community",
   "status": "screened",
   "kind": "group",
@@ -195,17 +129,6 @@
   "topic": "지역커뮤니티 (Local Communities)",
   "flags": [],
   "name": "AEON KR Community",
-  "verified": "2026-12-29T05:29:14+00:00"
- },
- {
-  "id": "andyc14note",
-  "status": "screened",
-  "kind": "channel",
-  "count": 2081,
-  "ko_hint": true,
-  "topic": "뉴스",
-  "flags": [],
-  "name": "CHO투자노트",
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
@@ -286,17 +209,6 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
-  "id": "bbainsights",
-  "status": "screened",
-  "kind": "channel",
-  "count": 1199,
-  "ko_hint": true,
-  "topic": "뉴스",
-  "flags": [],
-  "name": "더파마 뉴스·인사이트| THE PHARMA",
-  "verified": "2026-12-29T05:29:14+00:00"
- },
- {
   "id": "bbiddulcrypto",
   "status": "screened",
   "kind": "channel",
@@ -305,17 +217,6 @@
   "topic": "코인",
   "flags": [],
   "name": "뭐 재밌는거 있냐?",
-  "verified": "2026-12-29T05:29:14+00:00"
- },
- {
-  "id": "arkhamintelligence_kr",
-  "status": "screened",
-  "kind": "group",
-  "count": 1109,
-  "ko_hint": true,
-  "topic": "코인",
-  "flags": [],
-  "name": "Arkham KR",
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
@@ -393,28 +294,6 @@
   "topic": "코인",
   "flags": [],
   "name": "바운스토큰 한국 공식 커뮤니티🇰🇷",
-  "verified": "2026-12-29T05:29:14+00:00"
- },
- {
-  "id": "chartedu",
-  "status": "screened",
-  "kind": "channel",
-  "count": 498,
-  "ko_hint": true,
-  "topic": "경제",
-  "flags": [],
-  "name": "공쌤의 실전 자산운용 이야기",
-  "verified": "2026-12-29T05:29:14+00:00"
- },
- {
-  "id": "dudalslrj12",
-  "status": "screened",
-  "kind": "channel",
-  "count": 365,
-  "ko_hint": true,
-  "topic": "주식",
-  "flags": [],
-  "name": "해외선물 이지스퀘어TV",
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {

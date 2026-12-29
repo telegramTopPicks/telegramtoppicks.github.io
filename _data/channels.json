@@ -35,7 +35,8 @@
   "misses": 0,
   "linkCheck": "2026-12-26",
   "linkState": "공개 링크 확인",
-  "d30": null
+  "d30": null,
+  "inactive": false
  },
  {
   "id": "coinnesskr",
@@ -72,7 +73,8 @@
   "misses": 0,
   "linkCheck": "2026-12-26",
   "linkState": "공개 링크 확인",
-  "d30": null
+  "d30": null,
+  "inactive": false
  },
  {
   "id": "samsung_global_ai_sw",
@@ -110,7 +112,8 @@
   "misses": 0,
   "linkCheck": "2026-12-26",
   "linkState": "공개 링크 확인",
-  "d30": null
+  "d30": null,
+  "inactive": false
  },
  {
   "id": "hanaresearch",
@@ -146,7 +149,8 @@
   "misses": 0,
   "linkCheck": "2026-12-26",
   "linkState": "공개 링크 확인",
-  "d30": null
+  "d30": null,
+  "inactive": false
  },
  {
   "id": "lim_econ",
@@ -186,7 +190,8 @@
   "misses": 0,
   "linkCheck": "2026-12-26",
   "linkState": "공개 링크 확인",
-  "d30": null
+  "d30": null,
+  "inactive": false
  },
  {
   "id": "telonews_kr",
@@ -222,7 +227,9 @@
   "d30": null,
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "suspended": true,
+  "inactive": true
  },
  {
   "id": "maindisclosurenews",
@@ -246,7 +253,8 @@
   "d30": null,
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "newstapa",
@@ -270,7 +278,8 @@
   "d30": null,
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "TelegramTipsKo",
@@ -304,7 +313,8 @@
   "d30": null,
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "yongsan_cgv_imax",
@@ -328,7 +338,8 @@
   "d30": null,
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "community_hotdeal",
@@ -352,7 +363,8 @@
   "d30": null,
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "aptoskr",
@@ -417,7 +429,8 @@
   "d30": null,
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "kwusa",
@@ -453,7 +466,8 @@
   "d30": null,
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "mkglobalinvest",
@@ -477,7 +491,8 @@
   "d30": null,
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "faststocknews",
@@ -514,7 +529,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "growthresearch",
@@ -551,7 +567,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "hanasmallcap",
@@ -588,7 +605,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "deandatbond",
@@ -624,7 +642,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "FastStockNewsUSA",
@@ -661,7 +680,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "itechkorea",
@@ -698,7 +718,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "yakjangsu",
@@ -735,7 +756,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "yeonsour",
@@ -772,7 +794,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "g2strategy",
@@ -808,7 +831,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "hanaglobalbottomup",
@@ -844,7 +868,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "mirae_dm",
@@ -8697,5 +8722,280 @@
   "observed": "2026-12-29",
   "linkState": "공개 링크 확인",
   "linkCheck": "2026-12-29"
+ },
+ {
+  "id": "alteogenir",
+  "slug": "alteogenir",
+  "name": "알테오젠 IR",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 9798,
+  "count": "9,798",
+  "photo": "",
+  "desc": "알테오젠 IR에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 850,
+  "missing": 0,
+  "checked": "2026-12-29",
+  "observed": "2026-12-29",
+  "added": "2026-12-29",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-29",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "barbarian_global_tech",
+  "slug": "barbarian_global_tech",
+  "name": "BK Tech Insight - 바바리안 리서치",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 8570,
+  "count": "8,570",
+  "photo": "",
+  "desc": "BK Tech Insight - 바바리안 리서치에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 851,
+  "missing": 0,
+  "checked": "2026-12-29",
+  "observed": "2026-12-29",
+  "added": "2026-12-29",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-29",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "apkwon3pronews",
+  "slug": "apkwon3pronews",
+  "name": "삼프로TV 뉴스 공유방",
+  "group": false,
+  "topic": "뉴스",
+  "label": "뉴스",
+  "cat": "news",
+  "num": 5009,
+  "count": "5,009",
+  "photo": "",
+  "desc": "삼프로TV 뉴스 공유방에서 뉴스 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 852,
+  "missing": 0,
+  "checked": "2026-12-29",
+  "observed": "2026-12-29",
+  "added": "2026-12-29",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-29",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "anysong_technon",
+  "slug": "anysong_technon",
+  "name": "@아무자료 아무노래(2026년, 계급사회 가속화 3.0)",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 4972,
+  "count": "4,972",
+  "photo": "",
+  "desc": "@아무자료 아무노래(2026년, 계급사회 가속화 3.0)에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 853,
+  "missing": 0,
+  "checked": "2026-12-29",
+  "observed": "2026-12-29",
+  "added": "2026-12-29",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-29",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "basketballcryptochat",
+  "slug": "basketballcryptochat",
+  "name": "🏀 크립토농구 대화방 (Crypto Basketball) 🏀",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 2804,
+  "count": "2,804",
+  "photo": "",
+  "desc": "🏀 크립토농구 대화방 (Crypto Basketball) 🏀에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 854,
+  "missing": 0,
+  "checked": "2026-12-29",
+  "observed": "2026-12-29",
+  "added": "2026-12-29",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-29",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "axelar_kor_update",
+  "slug": "axelar_kor_update",
+  "name": "엑셀라 네트워크 한국 공지채널 (Axelar Network)",
+  "group": false,
+  "topic": "IT·AI",
+  "label": "IT·AI",
+  "cat": "tech",
+  "num": 2383,
+  "count": "2,383",
+  "photo": "",
+  "desc": "엑셀라 네트워크 한국 공지채널 (Axelar Network)에서 IT·AI 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 855,
+  "missing": 0,
+  "checked": "2026-12-29",
+  "observed": "2026-12-29",
+  "added": "2026-12-29",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-29",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "andyc14note",
+  "slug": "andyc14note",
+  "name": "CHO투자노트",
+  "group": false,
+  "topic": "뉴스",
+  "label": "뉴스",
+  "cat": "news",
+  "num": 2081,
+  "count": "2,081",
+  "photo": "",
+  "desc": "CHO투자노트에서 뉴스 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 856,
+  "missing": 0,
+  "checked": "2026-12-29",
+  "observed": "2026-12-29",
+  "added": "2026-12-29",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-29",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "bbainsights",
+  "slug": "bbainsights",
+  "name": "더파마 뉴스·인사이트| THE PHARMA",
+  "group": false,
+  "topic": "뉴스",
+  "label": "뉴스",
+  "cat": "news",
+  "num": 1199,
+  "count": "1,199",
+  "photo": "",
+  "desc": "더파마 뉴스·인사이트| THE PHARMA에서 뉴스 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 857,
+  "missing": 0,
+  "checked": "2026-12-29",
+  "observed": "2026-12-29",
+  "added": "2026-12-29",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-29",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "arkhamintelligence_kr",
+  "slug": "arkhamintelligence_kr",
+  "name": "Arkham KR",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 1109,
+  "count": "1,109",
+  "photo": "",
+  "desc": "Arkham KR에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 858,
+  "missing": 0,
+  "checked": "2026-12-29",
+  "observed": "2026-12-29",
+  "added": "2026-12-29",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-29",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "chartedu",
+  "slug": "chartedu",
+  "name": "공쌤의 실전 자산운용 이야기",
+  "group": false,
+  "topic": "경제",
+  "label": "경제",
+  "cat": "economy",
+  "num": 498,
+  "count": "498",
+  "photo": "",
+  "desc": "공쌤의 실전 자산운용 이야기에서 경제 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 859,
+  "missing": 0,
+  "checked": "2026-12-29",
+  "observed": "2026-12-29",
+  "added": "2026-12-29",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-29",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "dudalslrj12",
+  "slug": "dudalslrj12",
+  "name": "해외선물 이지스퀘어TV",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 365,
+  "count": "365",
+  "photo": "",
+  "desc": "해외선물 이지스퀘어TV에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 860,
+  "missing": 0,
+  "checked": "2026-12-29",
+  "observed": "2026-12-29",
+  "added": "2026-12-29",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-29",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
  }
 ]
