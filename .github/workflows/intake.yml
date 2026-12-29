@@ -1,0 +1,22 @@
+name: Check public directory candidates
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['_intake/pending.json', '_intake/check.py', '.github/workflows/intake.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 _intake/check.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add _intake/results.json
+          git commit -m 'Record Telegram public metadata checks for review'
+          git pull --rebase origin main
+          git push origin HEAD:main
