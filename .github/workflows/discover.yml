@@ -1,0 +1,32 @@
+name: Discover Korean Telegram directories
+on:
+  schedule:
+    - cron: '17 21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['_intake/discover.py', '.github/workflows/discover.yml']
+concurrency:
+  group: telegram-discovery
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 -m unittest discover -s _intake -p 'test_*.py'
+      - run: python3 _intake/discover.py
+      - run: |
+          cat _intake/daily.json >> "$GITHUB_STEP_SUMMARY"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add _intake/{discovery,review-ready,daily}.json
+          git commit -m 'Refresh Korean Telegram review queue'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          python3 -c "import json,sys; d=json.load(open('_intake/daily.json')); sys.exit(int(d['stopped'] or not d['checked']))"
