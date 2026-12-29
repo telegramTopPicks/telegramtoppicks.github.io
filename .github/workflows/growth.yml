@@ -1,0 +1,31 @@
+name: Measure Telegram audience growth
+on:
+  schedule:
+    - cron: '37 23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['_intake/growth.py', '.github/workflows/growth.yml']
+concurrency:
+  group: telegram-discovery
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 -m unittest discover -s _intake -p 'test_*.py'
+      - run: python3 _intake/growth.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add _data/growth.json _data/channels.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Record measured audience and exact-date trends'
+          git pull --rebase origin main
+          git push origin HEAD:main
