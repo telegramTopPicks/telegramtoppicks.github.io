@@ -85,7 +85,7 @@
 <button class="save" aria-label="즐겨찾기" aria-pressed="false"><svg class="ico"><use href="#istar"/></svg></button></div>
 <p>{{ about | escape }}</p><div class="row meta"><span class="tag">{{ item.topic }}</span>{% if item.group %}그룹 멤버{% else %}구독자{% endif %} {{ item.count }}명</div>
 <div class="actions"><button class="copy" aria-label="링크 복사"><svg class="ico"><use href="#icopy"/></svg></button><a class="out" href="https://t.me/{{ item.id }}" target="_blank" rel="noopener noreferrer">텔레그램에서 보기 ↗</a></div>
-<p class="hint">인원 출처 · {% if item.source == 'TGDirectory' %}<a href="{{ item.directory | escape }}" rel="noopener noreferrer">TelegramChannels.io</a>{% elsif item.source == 'csv' %}TelegramChannels.io 수집 자료{% else %}텔레그램 공개 페이지의 검색 기록{% endif %} · 실시간 정보가 아닙니다.</p></section>
+<p class="hint">인원 출처 · {% if item.source == 'TGDirectory' %}<a href="{{ item.directory | escape }}" rel="noopener noreferrer">TelegramChannels.io</a>{% elsif item.source == 'telegram_preview' %}텔레그램 공개 페이지 직접 조회{% elsif item.source == 'csv' %}TelegramChannels.io 수집 자료{% else %}텔레그램 공개 페이지의 검색 기록{% endif %} · 실시간 정보가 아닙니다.</p></section>
 {% include metrics.html %}
 {% include comparison.html %}
 <h2>같은 주제의 다른 {% if item.group %}그룹방{% else %}채널{% endif %}</h2>
