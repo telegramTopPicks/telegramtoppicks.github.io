@@ -4,7 +4,7 @@
 {% if page.policy or page.rising %}{% assign section = 'guide' %}{% endif %}
 {% if page.rankcat %}{% assign section = 'ranking' %}{% endif %}
 {% if page.focus %}{% assign section = 'focus' %}{% elsif page.group_rank %}{% assign section = 'members' %}{% endif %}
-{% assign db = site.data.channels %}
+{% assign db = site.data.channels | where_exp: 'row', 'row.suspended != true' %}
 {% assign list = db %}
 {% assign heading = '텔레그램 채널 추천' %}
 {% assign about = '국내주식, 미국주식, 경제, 코인, 뉴스 등 관심 분야별로 한국어 텔레그램 채널과 그룹방을 검색하고 구독자 순위를 비교하세요.' %}
@@ -14,7 +14,7 @@
 {% if page.focus %}{% assign list = db | where: 'cat', 'stock' | where: 'topic', page.focus %}
 {% else %}{% assign list = db | where: 'cat', 'groups' | sort: 'num' | reverse %}{% endif %}
 {% when 'channel' %}
-{% assign slug = parts[2] %}{% assign item = db | where: 'slug', slug | first %}
+{% assign slug = parts[2] %}{% assign item = site.data.channels | where: 'slug', slug | first %}
 {% capture heading %}{{ item.name }} (@{{ item.id }}){% endcapture %}
 {% assign about = item.desc %}{% assign list = db | where: 'cat', item.cat %}
 {% when 'search' %}{% assign heading = '텔레그램 채널 검색' %}{% assign about = '채널명이나 관심 주제, @아이디를 입력하세요. t.me 공개 주소를 붙여 넣어 채널과 그룹방을 찾을 수도 있습니다.' %}
@@ -79,6 +79,8 @@
 {% else %}
 {% if item %}
 <div class="crumb"><a href="/">홈</a> / <a href="/{{ item.cat }}/">{{ item.label }}</a> / 상세 정보</div>
+{% if item.suspended %}<h1>{{ item.name | escape }}</h1><p>공개 링크 또는 활동 상태를 재확인 중입니다. 참여 링크 제공을 잠시 중단했습니다.</p>{% else %}
+{% if item.inactive %}<p class="note">최근 확인한 공개 게시물이 90일 이상 지났습니다.</p>{% endif %}
 <section class="profile" data-id="{{ item.id }}">
 <div class="row"><span class="avatar a0">{{ item.label | slice: 0 }}{% if item.photo != '' %}<img referrerpolicy="no-referrer" src="{{ item.photo }}" alt="">{% endif %}</span>
 <div class="name"><h1>{{ item.name | escape }}</h1><small>@{{ item.id }}</small></div>
@@ -87,7 +89,7 @@
 <div class="actions"><button class="copy" aria-label="링크 복사"><svg class="ico"><use href="#icopy"/></svg></button><a class="out" href="https://t.me/{{ item.id }}" target="_blank" rel="noopener noreferrer">텔레그램에서 보기 ↗</a></div>
 <p class="hint">인원 출처 · {% if item.source == 'TGDirectory' %}<a href="{{ item.directory | escape }}" rel="noopener noreferrer">TelegramChannels.io</a>{% elsif item.source == 'telegram_preview' %}텔레그램 공개 페이지 직접 조회{% elsif item.source == 'csv' %}TelegramChannels.io 수집 자료{% else %}텔레그램 공개 페이지의 검색 기록{% endif %} · 실시간 정보가 아닙니다.</p></section>
 {% include metrics.html %}
-{% include comparison.html %}
+{% include comparison.html %}{% endif %}
 <h2>같은 주제의 다른 {% if item.group %}그룹방{% else %}채널{% endif %}</h2>
 {% elsif section != 'home' %}
 <div class="sub"><a href="/">홈으로 돌아가기</a><h1>{{ heading }}</h1><p>{{ about }}</p></div>
@@ -115,7 +117,7 @@
 <article {% if section == 'ranking' %}data-d30="{{ c.d30.pct }}" data-date30="{{ c.d30.date }}" data-delta30="{{ c.d30.delta }}" data-d1="{{ c.d1.pct }}" data-d7="{{ c.d7.pct }}" data-date1="{{ c.d1.date }}" data-date7="{{ c.d7.date }}" data-delta1="{{ c.d1.delta }}" data-delta7="{{ c.d7.delta }}" {% endif %}data-id="{{ c.id }}" data-users="{{ c.num }}" data-topic="{{ c.topic }}" data-label="{{ c.label }}" data-group-topic="{{ site.data.group_topics[c.id] | escape }}">
 <div class="row"><span class="avatar a{{ shown | modulo: 9 }}">{{ c.label | slice: 0 }}{% if c.photo != '' %}<img referrerpolicy="no-referrer" loading="lazy" alt="" data-src="{{ c.photo }}">{% endif %}</span>
 <div class="name"><h3><a href="/channel/{{ c.slug }}/">{{ c.name | escape }}</a></h3><small>@{{ c.id }}</small></div></div>
-<p>{{ c.desc | escape }}</p><div class="row meta"><span class="tag">{{ site.data.group_topics[c.id] | default: c.topic | escape }}</span>{{ c.count }}명<span class="kind">{% if section == 'ranking' or page.group_rank %}{{ shown }}위{% elsif c.group %}그룹방{% else %}채널{% endif %}</span></div>{% if section == 'ranking' %}<div class="growth" hidden></div>{% endif %}<small style="display:block;margin-top:8px;color:#52647c">인원 확인 · {{ c.observed | default: '날짜 미상' }}</small></article>
+<p>{% if c.inactive %}최근 공개 게시물 90일 이상 경과 · {% endif %}{{ c.desc | escape }}</p><div class="row meta"><span class="tag">{{ site.data.group_topics[c.id] | default: c.topic | escape }}</span>{{ c.count }}명<span class="kind">{% if section == 'ranking' or page.group_rank %}{{ shown }}위{% elsif c.group %}그룹방{% else %}채널{% endif %}</span></div>{% if section == 'ranking' %}<div class="growth" hidden></div>{% endif %}<small style="display:block;margin-top:8px;color:#52647c">인원 확인 · {{ c.observed | default: '날짜 미상' }}</small></article>
 {% endfor %}</div>
 <div id="empty" hidden><p></p><a href="/">전체 채널 보기</a></div>
 <button id="more" hidden>더 보기</button>
@@ -147,4 +149,3 @@
 {% endif %}</div></main>
 <footer><div class="wrap row" style="flex-wrap:wrap;gap:10px 20px"><a href="/about/">사이트 소개</a><a href="/editorial-policy/">채널 선정 기준</a><a href="/methodology/">순위 산정 기준</a><a href="/data-policy/">데이터 갱신 정책</a><a href="/privacy/">개인정보처리방침</a></div><div class="wrap row">© Telegram Top Picks <a href="https://github.com/telegramTopPicks/telegramtoppicks.github.io/issues">정보 수정·삭제 요청 ↗</a></div>텔레그램과 독립적으로 운영됩니다. 공개 문의에 개인정보를 적지 마세요.</footer>
 <div id="toast" role="status"></div></body></html>
-

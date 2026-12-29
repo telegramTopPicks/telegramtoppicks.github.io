@@ -9,6 +9,7 @@ layout: null
 {% assign parts = route | split: '/' %}
 {% if entry.policy and route != '/report/' %}{% assign modified = '2026-12-27' %}{% elsif parts[1] == 'channel' %}
 {% assign record = site.data.channels | where: 'slug', parts[2] | first %}
+{% if record.suspended %}{% continue %}{% endif %}
 {% if record.added and record.added > modified %}{% assign modified = record.added %}{% endif %}
 {% if record.observed and record.observed > modified %}{% assign modified = record.observed %}{% endif %}
 {% elsif parts[1] != 'guide' and site.data.monitor.day > modified %}

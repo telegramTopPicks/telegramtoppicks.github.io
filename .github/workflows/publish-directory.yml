@@ -1,0 +1,32 @@
+name: Review and publish Korean directory entries
+on:
+  schedule:
+    - cron: '17 22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['_intake/publish.py', '.github/workflows/publish-directory.yml']
+concurrency:
+  group: telegram-discovery
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 -m unittest discover -s _intake -p 'test_*.py'
+      - run: python3 _intake/publish.py
+      - run: |
+          cat _intake/publication.json >> "$GITHUB_STEP_SUMMARY"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add _intake/{maintenance,publication,review-ready}.json _data/{channels,group_topics}.json channel/
+          git diff --cached --quiet && exit 0
+          git commit -m 'Publish rechecked directory profiles and update activity status'
+          git pull --rebase origin main
+          git push origin HEAD:main
