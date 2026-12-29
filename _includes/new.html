@@ -1,6 +1,1 @@
-{% if site.data.monitor.new.size > 0 %}
-<section id="new" class="compare">
-<h2>새로 발견한 채널</h2><p>한국어 목록에서 자동으로 찾은 후보입니다. 날짜는 처음 발견한 날입니다. 추천 여부를 검토하기 전이며, 링크를 누르면 수집처의 소개 페이지가 열립니다.</p>
-<div class="discover">{% for candidate in site.data.monitor.new limit:12 %}<a href="{{ candidate.url | escape }}" target="_blank" rel="noopener noreferrer nofollow"><b>@{{ candidate.id | escape }} ↗</b> <small>{{ candidate.first }}</small></a>{% endfor %}</div>
-</section>
-{% endif %}
+<section class="compare" id="new"><h2>신규 등록 채널</h2><a href="/ranking/new/">최근 30일 등록 채널을 구독자 순으로 보기 →</a></section>

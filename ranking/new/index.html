@@ -1,0 +1,14 @@
+---
+layout: directory
+policy: true
+headline: 신규 등록 텔레그램 채널 순위
+summary: 최근 30일 동안 Telegram Top Picks에 등록된 한국어 채널을 구독자 수로 비교하세요.
+---
+{% assign end_day = site.data.growth.day | default: site.time | date: '%s' | plus: 0 %}
+{% assign cutoff = end_day | minus: 2505600 %}
+{% assign sorted = site.data.channels | where_exp: 'r', 'r.suspended != true' | where: 'group', false | sort: 'num' | reverse %}
+<p>집계일 {{ site.data.growth.day }} 포함 30일 · 채널 개설일과 사이트 등록일은 다릅니다. 등록일이 없는 기존 채널과 그룹방은 제외합니다.</p>
+<p><a href="/ranking/">전체 채널 순위</a> · <a href="/ranking/rising/">급상승 순위</a></p>
+{% assign rank = 0 %}<ol>{% for r in sorted %}{% unless r.added %}{% continue %}{% endunless %}{% assign stamp = r.added | date: '%s' | plus: 0 %}{% if stamp >= cutoff and stamp <= end_day %}{% assign rank = rank | plus: 1 %}
+<li style="margin-bottom:14px"><a href="/channel/{{ r.slug }}/">{{ r.name | escape }}</a> · {{ r.count }}명<br><small>{{ r.label }} · {{ r.added }} 등록 · {{ r.observed }} 인원 확인</small></li>{% endif %}{% endfor %}</ol>
+{% if rank == 0 %}<p>해당 기간에 등록일이 확인된 채널이 없습니다.</p>{% endif %}

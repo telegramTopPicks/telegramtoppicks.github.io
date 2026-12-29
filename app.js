@@ -2,7 +2,7 @@ const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)]
 const view=$('main').dataset.view, old=location.hash.slice(1)
 if(view==='home'&&['ranking','search','favorites','stock','groups'].includes(old))location.replace('/'+old+'/')
 const key='picks-v1', cards=all('article'), input=$('input'), sort=$('select')
-let period='',saved=new Set(),limit=9,topic='',timer
+let order='pct',period='',saved=new Set(),limit=9,topic='',timer
 function notify(s){$('#toast').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('#toast').textContent='',2300)}
 function read(){try{saved=new Set(JSON.parse(localStorage.getItem(key)||'[]'))}catch{notify('저장소를 사용할 수 없습니다.')}}
 function menu(open){$('nav').classList.toggle('open',open);$('#menu').setAttribute('aria-expanded',open)}
@@ -22,7 +22,8 @@ const terms=new Map(cards.map(a=>[a,clean(a.dataset.id+' '+(a.dataset.groupTopic
 const originalRank=new Map(cards.map((a,i)=>[a,i+1]))
 function render(){
  const q=clean(queryText(input?.value||'')),fav=view==='favorites'
- const ranked=period?cards.filter(a=>Number(a.dataset[period])>0).sort((a,b)=>Number(b.dataset[period])-Number(a.dataset[period])||Number(b.dataset.users)-Number(a.dataset.users)):cards
+ const delta='delta'+period.slice(1),metric=order==='pct'?period:delta
+ const ranked=period?cards.filter(a=>Number(a.dataset[delta])>0).sort((a,b)=>Number(b.dataset[metric])-Number(a.dataset[metric])||Number(b.dataset.users)-Number(a.dataset.users)):cards
  const results=ranked.filter(a=>(!fav||saved.has(a.dataset.id))&&(!topic||(groupNav?groupOf(a):a.dataset.topic)===topic)&&(groupNav?queryText(input.value).trim().split(/\s+/).every(word=>terms.get(a).includes(clean(word))):terms.get(a).includes(q)))
  if(sort?.value==='size')results.sort((a,b)=>b.dataset.users-a.dataset.users)
  if(sort?.value==='name')results.sort((a,b)=>a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent,'ko'))
@@ -38,7 +39,7 @@ function render(){
  a.append(controls)
  bind(a)
  }
- if(view==='ranking'){
+ if((view==='ranking'||view==='members')){
    const info=a.querySelector('.growth')
    a.querySelector('.kind').textContent=(period?ranked.indexOf(a)+1:originalRank.get(a))+'위'
    info.hidden=!period
@@ -54,7 +55,7 @@ function render(){
  $('#count').textContent=saved.size
  if($('#total'))$('#total').textContent=results.length
  $('#empty').hidden=results.length>0
- $('#empty p').textContent=period&&!ranked.length?(cards.some(a=>a.dataset[period])?'비교 가능한 채널 중 증가한 곳이 없습니다.':'비교 자료가 부족합니다. 두 날짜의 인원이 확인되면 순위를 표시합니다.'):fav?'현재 목록에 저장된 채널이 없습니다. 카드의 별을 눌러 추가하세요.':'일치하는 결과가 없습니다. 다른 검색어를 입력해 보세요.'
+ $('#empty p').textContent=period&&!ranked.length?(cards.some(a=>a.dataset[period])?'비교 가능한 항목 중 증가한 곳이 없습니다.':'비교 자료가 부족합니다. 두 날짜의 인원이 확인되면 순위를 표시합니다.'):fav?'현재 목록에 저장된 채널이 없습니다. 카드의 별을 눌러 추가하세요.':'일치하는 결과가 없습니다. 다른 검색어를 입력해 보세요.'
  $('#more').hidden=results.length<=limit
  $('#more').textContent='더 보기  ('+limit+' / '+results.length+')'
 }
@@ -64,7 +65,7 @@ function refresh(){
   for(const [k,v] of [['q',input.value.trim()],['topic',topic],['sort',sort&&sort.value!=='pick'?sort.value:'']]){
    if(v)params.set(k,v);else params.delete(k)
   }
-  history.replaceState(null,'',location.pathname+(params.size?'?'+params:'')+location.hash)
+  history.replaceState(null,'',location.pathname+(params.size?'?'+params:'')+(period?"#"+period:""))
   groupNav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.topic===topic))
  }
  render()
@@ -89,18 +90,25 @@ if(groupNav){
  }
  $('#clear-groups').onclick=()=>{input.value='';topic='';if(sort)sort.value='pick';refresh();input.focus()}
 }
-all('.stocknav:not(.rates):not(.group-topics) button').forEach((b,i)=>b.onclick=()=>{topic=i?b.textContent:'';all('.stocknav:not(.rates) button').forEach(x=>x.setAttribute('aria-pressed',x===b));refresh()})
-if(view==='ranking'){
+all('.stocknav:not(.rates):not(.group-topics):not(.growth-order) button').forEach((b,i)=>b.onclick=()=>{topic=i?b.textContent:'';all('.stocknav:not(.rates) button').forEach(x=>x.setAttribute('aria-pressed',x===b));refresh()})
+if((view==='ranking'||view==='members')){
  const tabs=all('.rates button')
+ const byGroup=view==='members'
+ const orderBtns=all('.growth-order button')
+ orderBtns.forEach(btn=>btn.onclick=()=>{order=btn.dataset.order;selectPeriod(period)})
  function selectPeriod(next){
    period=next
+   $('.growth-order').style.display=period?'flex':'none'
+   $('.growth-order').hidden=!period
+   orderBtns.forEach(btn=>btn.setAttribute('aria-pressed',btn.dataset.order===order))
    tabs.forEach(t=>t.setAttribute('aria-pressed',t.dataset.period===period))
-   $('#title').textContent=period?(period==='d1'?'일간 급상승':period==='d7'?'주간 급상승':'월간 급상승(30일)'):'구독자 순위'
-   $('#explain').textContent=period?'정확히 '+period.slice(1)+'일 전보다 구독자가 증가한 채널을 증가율 순으로 표시합니다. 기준일은 카드에 표시됩니다.':'구독자 수를 비교합니다. 상세보기에서 개별 집계일을 확인하세요.'
+   $('#title').textContent=period?(period==='d1'?'일간 급상승':period==='d7'?'주간 급상승':'월간 급상승(30일)'):(byGroup?'멤버 수 순위':'구독자 순위')
+   const valid=cards.filter(a=>a.dataset[period]).length
+   $('#explain').textContent=period?'전체 '+cards.length+'개 중 '+valid+'개 비교 가능 · '+period.slice(1)+'일 전보다 인원이 늘어난 '+(byGroup?'그룹방':'채널')+'을 '+(order==='pct'?'증가율':'증가 인원')+' 순으로 표시합니다.':'마지막으로 확인한 인원이 많은 순서입니다. 확인일은 항목마다 다를 수 있습니다.'
    refresh()
  }
- tabs.forEach(t=>t.onclick=()=>{history.replaceState(null,'',location.pathname+(t.dataset.period?'#'+t.dataset.period:''));selectPeriod(t.dataset.period)})
- function sync(){if(['#rising','#d1','#d7','#d30'].includes(location.hash)){selectPeriod(location.hash==='#d30'?'d30':location.hash==='#d7'?'d7':'d1');$('#rising').scrollIntoView()}}
+ tabs.forEach(t=>t.onclick=()=>{history.replaceState(null,'',location.pathname+location.search+(t.dataset.period?'#'+t.dataset.period:''));selectPeriod(t.dataset.period)})
+ function sync(){if(['#rising','#d1','#d7','#d30'].includes(location.hash)){selectPeriod(location.hash==='#d30'?'d30':location.hash==='#d7'?'d7':'d1');$('#rising').scrollIntoView()}else selectPeriod('')}
  window.addEventListener('hashchange',sync)
  sync()
 }

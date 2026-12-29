@@ -1,23 +1,23 @@
 ---
 layout: directory
 policy: true
-headline: 한국어 텔레그램 채널 통계 리포트
-summary: 등록된 채널과 그룹방의 인원 갱신 현황, 분야별 중앙값과 급상승 집계 범위를 비교합니다.
+headline: 텔레그램 채널·그룹방 통계 리포트
+summary: 공개 목록의 구독자와 그룹 멤버 수, 카테고리별 중앙값, 일간·주간·30일 성장 비교 범위를 확인하세요.
 ---
-{% assign stats = site.data.insights %}{% assign report = site.data.monitor %}
-<h2>{{ stats.day }} 집계</h2>
-<p>전체 {{ report.total }}개 중 {{ report.updated }}개({{ report.updated | times: 100.0 | divided_by: report.total | round: 1 }}%)의 인원을 확인했습니다. 나머지 {{ report.total | minus: report.updated }}개는 이전 자료를 사용합니다.</p>
-<h2>분야별 인원 비교</h2><p>중앙값은 인원순으로 정렬했을 때 가운데 값입니다. 항목이 짝수이면 가운데 두 값의 평균을 표시합니다. 그룹방은 멤버 수, 채널은 구독자 수 기준입니다.</p>
-<table style="width:100%;font-size:15px;text-align:right;word-break:normal"><thead><tr><th style="text-align:left">분야</th><th>등록</th><th>갱신</th><th>중앙값</th></tr></thead><tbody>
-{% assign cat = stats.categories.stock %}<tr><th style="text-align:left"><a href="/stock/ranking/">주식</a></th><td>{{ cat.total }}</td><td>{{ cat.updated }}</td><td>{{ cat.median }}명</td></tr>
-{% assign cat = stats.categories.economy %}<tr><th style="text-align:left"><a href="/economy/ranking/">경제</a></th><td>{{ cat.total }}</td><td>{{ cat.updated }}</td><td>{{ cat.median }}명</td></tr>
-{% assign cat = stats.categories.news %}<tr><th style="text-align:left"><a href="/news/ranking/">뉴스</a></th><td>{{ cat.total }}</td><td>{{ cat.updated }}</td><td>{{ cat.median }}명</td></tr>
-{% assign cat = stats.categories.crypto %}<tr><th style="text-align:left"><a href="/crypto/ranking/">코인</a></th><td>{{ cat.total }}</td><td>{{ cat.updated }}</td><td>{{ cat.median }}명</td></tr>
-{% assign cat = stats.categories.tech %}<tr><th style="text-align:left"><a href="/tech/ranking/">IT·AI</a></th><td>{{ cat.total }}</td><td>{{ cat.updated }}</td><td>{{ cat.median }}명</td></tr>
-{% assign cat = stats.categories.shopping %}<tr><th style="text-align:left"><a href="/shopping/ranking/">쇼핑</a></th><td>{{ cat.total }}</td><td>{{ cat.updated }}</td><td>{{ cat.median }}명</td></tr>
-{% assign cat = stats.categories.life %}<tr><th style="text-align:left"><a href="/life/ranking/">생활·문화</a></th><td>{{ cat.total }}</td><td>{{ cat.updated }}</td><td>{{ cat.median }}명</td></tr>
-{% assign cat = stats.categories.groups %}<tr><th style="text-align:left"><a href="/groups/">그룹방</a></th><td>{{ cat.total }}</td><td>{{ cat.updated }}</td><td>{{ cat.median }}명</td></tr>
-</tbody></table>
-<h2>기간별 구독자 증가 현황</h2>
-{% for period in stats.periods %}<p><a href="/ranking/#d{{ period.days }}">{{ period.days }}일 전 대비</a> · {% if period.eligible == 0 %}비교 자료 부족{% else %}비교 가능 {{ period.eligible }}개 중 {{ period.up }}개 증가{% endif %}</p>{% endfor %}
-<p>등록된 채널에 한정한 통계입니다. 자료가 없는 채널은 증가율 계산에서 제외합니다. <a href="/methodology/">순위 계산 방식</a> · <a href="/data-policy/">자료 출처</a></p>
+{% assign stats = site.data.growth %}
+{% if stats.day %}
+<p>{{ stats.day }} 한국시간 기준 · 공개 {{ stats.total }}개 중 {{ stats.checked }}개 인원 확인</p>
+<div class="metrics-grid"><div>채널<strong>{{ stats.total | minus: stats.groups }}개</strong></div><div>그룹방<strong>{{ stats.groups }}개</strong></div><div>당일 확인율<strong>{{ stats.checked | times: 100.0 | divided_by: stats.total | round: 1 }}%</strong></div></div>
+<h2>분야별 인원 분포</h2>
+<p>분야를 누르면 해당 순위로 이동합니다. 막대는 최다 등록 분야 대비 목록 규모입니다.</p>
+<div style="overflow:auto"><table style="width:100%;text-align:right;white-space:nowrap"><thead><tr><th style="text-align:left">분야</th><th>등록</th><th>당일 확인</th><th>중앙값</th></tr></thead><tbody>
+{% assign cats = stats.categories | sort: 'total' | reverse %}
+{% for cat in cats %}<tr><td style="text-align:left"><a href="/{{ cat.cat }}/ranking/">{{ cat.label }}</a><div style="height:5px;background:#1767cf;border-radius:4px;width:{{ cat.total | times: 100.0 | divided_by: cats.first.total }}%"></div></td><td>{{ cat.total }}</td><td>{{ cat.checked }}</td><td>{{ cat.median }}명</td></tr>{% endfor %}
+</tbody></table></div>
+<p>중앙값은 마지막으로 확인한 인원을 크기순으로 정렬한 가운데 값입니다. 짝수이면 가운데 두 값의 평균입니다. 당일 확인하지 못한 곳은 이전 인원을 사용합니다.</p>
+<h2>기간별 성장 현황</h2>
+<table style="width:100%;text-align:right"><thead><tr><th style="text-align:left">기간과 대상</th><th>비교 가능</th><th>증가</th></tr></thead><tbody>
+{% for p in stats.periods %}<tr><td style="text-align:left"><a href="{% if p.group %}/groups{% endif %}/ranking/#d{{ p.days }}">{{ p.days }}일 · {% if p.group %}그룹방{% else %}채널{% endif %}</a></td><td>{{ p.eligible }}개</td><td>{{ p.positive }}개</td></tr>{% endfor %}</tbody></table>
+<p>각 기간은 집계일과 정확히 해당 일수 전의 인원을 비교합니다. 기준 인원이 0이거나 기록이 빠진 항목은 제외합니다. 중간 날짜를 추정하지 않습니다.</p>
+{% else %}<p>첫 집계를 준비하고 있습니다.</p>{% endif %}
+<p><a href="/ranking/rising/">급상승 비교</a> · <a href="/ranking/new/">신규 채널 순위</a> · <a href="/methodology/">순위 산정 기준</a></p>
