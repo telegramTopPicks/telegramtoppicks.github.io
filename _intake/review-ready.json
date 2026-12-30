@@ -11,6 +11,17 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "jeilstock",
+  "status": "screened",
+  "kind": "channel",
+  "count": 25938,
+  "ko_hint": true,
+  "topic": "주식",
+  "flags": [],
+  "name": "이지스스트레티지 리서치",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
   "id": "bounty_atm",
   "status": "screened",
   "kind": "channel",
@@ -44,6 +55,17 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "kdsut5",
+  "status": "screened",
+  "kind": "channel",
+  "count": 13305,
+  "ko_hint": true,
+  "topic": "스포츠",
+  "flags": [],
+  "name": "알림방 LIVE스포츠 [ZICO]",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
   "id": "board_the_ark",
   "status": "screened",
   "kind": "channel",
@@ -66,6 +88,28 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "blockchainseoul_news",
+  "status": "screened",
+  "kind": "channel",
+  "count": 7964,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "블록체인서울 | Blockchain Seoul",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
+  "id": "c_ryptodiary",
+  "status": "screened",
+  "kind": "channel",
+  "count": 7242,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "크립토다이어리",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
   "id": "airdropcosm",
   "status": "screened",
   "kind": "channel",
@@ -75,6 +119,28 @@
   "flags": [],
   "name": "코스모스 생태계 에어드랍 소개",
   "verified": "2026-12-29T05:29:14+00:00"
+ },
+ {
+  "id": "biospectatort",
+  "status": "screened",
+  "kind": "channel",
+  "count": 5854,
+  "ko_hint": true,
+  "topic": "뉴스 (News)",
+  "flags": [],
+  "name": "바이오스펙테이터",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
+  "id": "buykkang",
+  "status": "screened",
+  "kind": "channel",
+  "count": 5577,
+  "ko_hint": true,
+  "topic": "주식",
+  "flags": [],
+  "name": "유진투자증권 ETF/파생 강송철",
+  "verified": "2026-12-30T01:53:27+00:00"
  },
  {
   "id": "airdropbbak",
@@ -88,6 +154,17 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "butterbread_diary",
+  "status": "screened",
+  "kind": "channel",
+  "count": 4754,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "고매AI일기장",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
   "id": "batbat_field",
   "status": "screened",
   "kind": "channel",
@@ -97,6 +174,17 @@
   "flags": [],
   "name": "🌱받밭🌱",
   "verified": "2026-12-29T05:29:14+00:00"
+ },
+ {
+  "id": "cctgavong",
+  "status": "screened",
+  "kind": "channel",
+  "count": 3694,
+  "ko_hint": true,
+  "topic": "탈중앙화금융 (DeFi)",
+  "flags": [],
+  "name": "가봉의 일드파밍과 AI청년단",
+  "verified": "2026-12-30T01:53:27+00:00"
  },
  {
   "id": "aurumresearch",
@@ -110,6 +198,17 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "blockstreetkrcommunity",
+  "status": "screened",
+  "kind": "group",
+  "count": 2675,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "Block street 한국 커뮤니티",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
   "id": "alpha_duo",
   "status": "screened",
   "kind": "channel",
@@ -121,6 +220,61 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "chat_jong",
+  "status": "screened",
+  "kind": "group",
+  "count": 2479,
+  "ko_hint": true,
+  "topic": "대화·친목 (Chat & Social)",
+  "flags": [],
+  "name": "종명이의 꿀팁",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
+  "id": "btspick",
+  "status": "screened",
+  "kind": "channel",
+  "count": 2449,
+  "ko_hint": true,
+  "topic": "주식",
+  "flags": [],
+  "name": "반지하흑우 독거남 [부동산,TAX, AI,IPO ] 잉여남, 솔로남, 흑우남",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
+  "id": "blockstreetkr",
+  "status": "screened",
+  "kind": "channel",
+  "count": 2394,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "Block street 한국 공지방",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
+  "id": "bnbchain_southkorea",
+  "status": "screened",
+  "kind": "group",
+  "count": 2336,
+  "ko_hint": true,
+  "topic": "IT·AI",
+  "flags": [],
+  "name": "BNB Chain 공식 한국 커뮤니티🇰🇷",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
+  "id": "bullbitkoreachannel",
+  "status": "screened",
+  "kind": "channel",
+  "count": 2322,
+  "ko_hint": true,
+  "topic": "탈중앙화금융 (DeFi)",
+  "flags": [],
+  "name": "Bullbit_korea 한국채널",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
   "id": "aeonkr_community",
   "status": "screened",
   "kind": "group",
@@ -130,6 +284,28 @@
   "flags": [],
   "name": "AEON KR Community",
   "verified": "2026-12-29T05:29:14+00:00"
+ },
+ {
+  "id": "bestyeezus",
+  "status": "screened",
+  "kind": "channel",
+  "count": 2248,
+  "ko_hint": true,
+  "topic": "트레이딩 (Trading)",
+  "flags": [],
+  "name": "Yeezy Invest",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
+  "id": "bqkoreachat",
+  "status": "screened",
+  "kind": "group",
+  "count": 2238,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "비큐BQ 소통방",
+  "verified": "2026-12-30T01:53:27+00:00"
  },
  {
   "id": "babylonbtc",
@@ -154,6 +330,17 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "bulbul2cryptodao",
+  "status": "screened",
+  "kind": "channel",
+  "count": 1872,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "30대에 퇴학당했다 살아돌아온 불불(🔥,🔥)",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
   "id": "avesouthkorea",
   "status": "screened",
   "kind": "channel",
@@ -174,6 +361,17 @@
   "flags": [],
   "name": "TEAM DAM",
   "verified": "2026-12-29T05:29:14+00:00"
+ },
+ {
+  "id": "catsaveworld",
+  "status": "screened",
+  "kind": "channel",
+  "count": 1676,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "고양이가세상을구한다",
+  "verified": "2026-12-30T01:53:27+00:00"
  },
  {
   "id": "anomakorea",
@@ -209,6 +407,17 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "bubblemapskr",
+  "status": "screened",
+  "kind": "group",
+  "count": 1123,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "Bubblemaps 한국 커뮤니티",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
   "id": "bbiddulcrypto",
   "status": "screened",
   "kind": "channel",
@@ -220,6 +429,28 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "busanstock",
+  "status": "screened",
+  "kind": "channel",
+  "count": 1072,
+  "ko_hint": true,
+  "topic": "주식",
+  "flags": [],
+  "name": "트비 주식뉴스 어그리게이터 방(시운전)",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
+  "id": "lg_rightnow",
+  "status": "screened",
+  "kind": "channel",
+  "count": 1030,
+  "ko_hint": true,
+  "topic": "주식",
+  "flags": [],
+  "name": "RIGHT NOW",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
   "id": "airdropgazua_kor",
   "status": "screened",
   "kind": "group",
@@ -229,6 +460,17 @@
   "flags": [],
   "name": "에어드랍 채팅방 (AirdropGazua)",
   "verified": "2026-12-29T05:29:14+00:00"
+ },
+ {
+  "id": "bebop_chat",
+  "status": "screened",
+  "kind": "group",
+  "count": 953,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "코인 스페이스 (by 크립토비밥🎖)_채팅방",
+  "verified": "2026-12-30T01:53:27+00:00"
  },
  {
   "id": "b3_korean_community",
@@ -308,6 +550,28 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "brcapp_korea",
+  "status": "screened",
+  "kind": "group",
+  "count": 220,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "BRC App 커뮤니티🇰🇷",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
+  "id": "blockalliance",
+  "status": "screened",
+  "kind": "group",
+  "count": 214,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "Block Alliance - 공개 대화방",
+  "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
   "id": "astraofficial",
   "status": "screened",
   "kind": "group",
@@ -317,6 +581,17 @@
   "flags": [],
   "name": "ASTRA_Official chat",
   "verified": "2026-12-29T05:29:14+00:00"
+ },
+ {
+  "id": "hanstagram",
+  "status": "screened",
+  "kind": "channel",
+  "count": 148,
+  "ko_hint": true,
+  "topic": "마케팅",
+  "flags": [],
+  "name": "한스타그램 마케팅",
+  "verified": "2026-12-30T01:53:27+00:00"
  },
  {
   "id": "adadao_korean",
