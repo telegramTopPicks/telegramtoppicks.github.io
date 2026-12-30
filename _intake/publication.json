@@ -1,22 +1,22 @@
 {
- "day": "2026-12-29",
- "examined": 40,
+ "day": "2026-12-30",
+ "examined": 26,
  "added": [
-  "alteogenir",
-  "barbarian_global_tech",
-  "apkwon3pronews",
-  "anysong_technon",
-  "basketballcryptochat",
-  "axelar_kor_update",
-  "andyc14note",
-  "bbainsights",
-  "arkhamintelligence_kr",
-  "chartedu",
-  "dudalslrj12"
+  "jeilstock",
+  "blockchainseoul_news",
+  "buykkang",
+  "btspick",
+  "bqkoreachat",
+  "bulbul2cryptodao",
+  "busanstock",
+  "bebop_chat",
+  "brcapp_korea",
+  "blockalliance",
+  "adadao_korean"
  ],
- "registered": 332,
+ "registered": 343,
  "health_checks": 25,
- "suspended": 2,
- "errors": {},
- "visible": 330
+ "visible": 339,
+ "suspended": 4,
+ "errors": {}
 }

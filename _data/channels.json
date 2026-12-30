@@ -959,7 +959,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "corevalue",
@@ -984,7 +985,8 @@
   "misses": 0,
   "linkCheck": "2026-12-27",
   "linkState": "공개 링크 확인",
-  "observed": "2026-12-29"
+  "observed": "2026-12-29",
+  "inactive": false
  },
  {
   "id": "small_stock",
@@ -1022,7 +1024,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "SmallCap",
@@ -1058,7 +1061,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "sk_smallcap",
@@ -1095,7 +1099,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "earlystock1",
@@ -1132,7 +1137,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "valuefinder",
@@ -1164,7 +1170,8 @@
   "historyCheck": "2026-12-27",
   "misses": 0,
   "linkCheck": "2026-12-27",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "jstockclass",
@@ -1201,7 +1208,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-28",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "frankinvest",
@@ -1237,7 +1245,9 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-28",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "suspended": true,
+  "inactive": true
  },
  {
   "id": "valjuman",
@@ -1262,7 +1272,8 @@
   "misses": 0,
   "linkCheck": "2026-12-28",
   "linkState": "공개 링크 확인",
-  "observed": "2026-12-29"
+  "observed": "2026-12-29",
+  "inactive": false
  },
  {
   "id": "rassiro_gongsi",
@@ -1287,7 +1298,8 @@
   "misses": 0,
   "linkCheck": "2026-12-28",
   "linkState": "공개 링크 확인",
-  "observed": "2026-12-29"
+  "observed": "2026-12-29",
+  "inactive": false
  },
  {
   "id": "irgoirgo",
@@ -1312,7 +1324,8 @@
   "misses": 0,
   "linkCheck": "2026-12-28",
   "linkState": "공개 링크 확인",
-  "observed": "2026-12-29"
+  "observed": "2026-12-29",
+  "inactive": false
  },
  {
   "id": "valueir",
@@ -1347,7 +1360,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-28",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "moneycalendar",
@@ -1372,7 +1386,9 @@
   "misses": 0,
   "linkCheck": "2026-12-28",
   "linkState": "공개 링크 확인",
-  "observed": "2026-12-29"
+  "observed": "2026-12-29",
+  "suspended": true,
+  "inactive": true
  },
  {
   "id": "awake_realtimeCheck",
@@ -1397,7 +1413,8 @@
   "misses": 0,
   "linkCheck": "2026-12-28",
   "linkState": "공개 링크 확인",
-  "observed": "2026-12-29"
+  "observed": "2026-12-29",
+  "inactive": false
  },
  {
   "id": "shinhanresearch",
@@ -1434,7 +1451,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-28",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "globaletfi",
@@ -1477,7 +1495,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-28",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "kyoborsc",
@@ -1513,7 +1532,8 @@
   },
   "misses": 0,
   "linkCheck": "2026-12-28",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "shstrategy",
@@ -1548,7 +1568,8 @@
    "2026-12-02": 6027,
    "2026-12-13": 6070,
    "2026-12-21": 6087
-  }
+  },
+  "inactive": false
  },
  {
   "id": "hedgecat0301",
@@ -1584,7 +1605,8 @@
    "2026-12-12": 34647,
    "2026-12-19": 34771,
    "2026-12-24": 34764
-  }
+  },
+  "inactive": false
  },
  {
   "id": "meritz_research",
@@ -1624,7 +1646,8 @@
    "2026-12-10": 27677,
    "2026-12-17": 27688,
    "2026-12-28": 27707
-  }
+  },
+  "inactive": false
  },
  {
   "id": "KiwoomResearch",
@@ -1659,7 +1682,8 @@
    "2026-12-12": 20012,
    "2026-12-19": 20002,
    "2026-12-24": 20005
-  }
+  },
+  "inactive": false
  },
  {
   "id": "yuantaresearch",
@@ -1684,7 +1708,8 @@
   "misses": 0,
   "linkCheck": "2026-12-28",
   "linkState": "공개 링크 확인",
-  "observed": "2026-12-29"
+  "observed": "2026-12-29",
+  "inactive": false
  },
  {
   "id": "yuantais",
@@ -1719,7 +1744,8 @@
    "2026-12-01": 6815,
    "2026-12-13": 6824,
    "2026-12-21": 6819
-  }
+  },
+  "inactive": false
  },
  {
   "id": "leadingR",
@@ -1754,7 +1780,8 @@
    "2026-12-01": 4527,
    "2026-12-09": 4553,
    "2026-12-25": 4555
-  }
+  },
+  "inactive": false
  },
  {
   "id": "hanastrategy",
@@ -9247,5 +9274,280 @@
   "d7": null,
   "d30": null,
   "suspended": true
+ },
+ {
+  "id": "jeilstock",
+  "slug": "jeilstock",
+  "name": "이지스스트레티지 리서치",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 25937,
+  "count": "25,937",
+  "photo": "",
+  "desc": "이지스스트레티지 리서치에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 861,
+  "missing": 0,
+  "checked": "2026-12-30",
+  "observed": "2026-12-30",
+  "added": "2026-12-30",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-30",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "blockchainseoul_news",
+  "slug": "blockchainseoul_news",
+  "name": "블록체인서울 | Blockchain Seoul",
+  "group": false,
+  "topic": "코인",
+  "label": "코인",
+  "cat": "crypto",
+  "num": 7964,
+  "count": "7,964",
+  "photo": "",
+  "desc": "블록체인서울 | Blockchain Seoul에서 코인 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 862,
+  "missing": 0,
+  "checked": "2026-12-30",
+  "observed": "2026-12-30",
+  "added": "2026-12-30",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-30",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "buykkang",
+  "slug": "buykkang",
+  "name": "유진투자증권 ETF/파생 강송철",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 5577,
+  "count": "5,577",
+  "photo": "",
+  "desc": "유진투자증권 ETF/파생 강송철에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 863,
+  "missing": 0,
+  "checked": "2026-12-30",
+  "observed": "2026-12-30",
+  "added": "2026-12-30",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-30",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "btspick",
+  "slug": "btspick",
+  "name": "반지하흑우 독거남 [부동산,TAX, AI,IPO ] 잉여남, 솔로남, 흑우남",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 2449,
+  "count": "2,449",
+  "photo": "",
+  "desc": "반지하흑우 독거남 [부동산,TAX, AI,IPO ] 잉여남, 솔로남, 흑우남에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 864,
+  "missing": 0,
+  "checked": "2026-12-30",
+  "observed": "2026-12-30",
+  "added": "2026-12-30",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-30",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "bqkoreachat",
+  "slug": "bqkoreachat",
+  "name": "비큐BQ 소통방",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 2238,
+  "count": "2,238",
+  "photo": "",
+  "desc": "비큐BQ 소통방에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 865,
+  "missing": 0,
+  "checked": "2026-12-30",
+  "observed": "2026-12-30",
+  "added": "2026-12-30",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-30",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "bulbul2cryptodao",
+  "slug": "bulbul2cryptodao",
+  "name": "30대에 퇴학당했다 살아돌아온 불불(🔥,🔥)",
+  "group": false,
+  "topic": "코인",
+  "label": "코인",
+  "cat": "crypto",
+  "num": 1872,
+  "count": "1,872",
+  "photo": "",
+  "desc": "30대에 퇴학당했다 살아돌아온 불불(🔥,🔥)에서 코인 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 866,
+  "missing": 0,
+  "checked": "2026-12-30",
+  "observed": "2026-12-30",
+  "added": "2026-12-30",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-30",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "busanstock",
+  "slug": "busanstock",
+  "name": "트비 주식뉴스 어그리게이터 방(시운전)",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 1072,
+  "count": "1,072",
+  "photo": "",
+  "desc": "트비 주식뉴스 어그리게이터 방(시운전)에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 867,
+  "missing": 0,
+  "checked": "2026-12-30",
+  "observed": "2026-12-30",
+  "added": "2026-12-30",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-30",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "bebop_chat",
+  "slug": "bebop_chat",
+  "name": "코인 스페이스 (by 크립토비밥🎖)_채팅방",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 953,
+  "count": "953",
+  "photo": "",
+  "desc": "코인 스페이스 (by 크립토비밥🎖)_채팅방에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 868,
+  "missing": 0,
+  "checked": "2026-12-30",
+  "observed": "2026-12-30",
+  "added": "2026-12-30",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-30",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "brcapp_korea",
+  "slug": "brcapp_korea",
+  "name": "BRC App 커뮤니티🇰🇷",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 220,
+  "count": "220",
+  "photo": "",
+  "desc": "BRC App 커뮤니티🇰🇷에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 869,
+  "missing": 0,
+  "checked": "2026-12-30",
+  "observed": "2026-12-30",
+  "added": "2026-12-30",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-30",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "blockalliance",
+  "slug": "blockalliance",
+  "name": "Block Alliance - 공개 대화방",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 214,
+  "count": "214",
+  "photo": "",
+  "desc": "Block Alliance - 공개 대화방에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 870,
+  "missing": 0,
+  "checked": "2026-12-30",
+  "observed": "2026-12-30",
+  "added": "2026-12-30",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-30",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "adadao_korean",
+  "slug": "adadao_korean",
+  "name": "Adadao Korean Community",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 140,
+  "count": "140",
+  "photo": "",
+  "desc": "Adadao Korean Community에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 871,
+  "missing": 0,
+  "checked": "2026-12-30",
+  "observed": "2026-12-30",
+  "added": "2026-12-30",
+  "state": "인원 확인",
+  "linkCheck": "2026-12-30",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
  }
 ]

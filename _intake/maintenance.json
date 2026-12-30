@@ -160,6 +160,159 @@
    "hidden": true,
    "review": true,
    "reason": "manual"
+  },
+  "mirae_dm": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-30"
+  },
+  "corevalue": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-30"
+  },
+  "small_stock": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-30"
+  },
+  "SmallCap": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-30"
+  },
+  "sk_smallcap": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 2,
+   "checked": "2026-12-30"
+  },
+  "earlystock1": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-30"
+  },
+  "valuefinder": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 2,
+   "checked": "2026-12-30"
+  },
+  "jstockclass": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-30"
+  },
+  "frankinvest": {
+   "contacts": 0,
+   "inactive": true,
+   "last_age": 699,
+   "hidden": true,
+   "checked": "2026-12-30"
+  },
+  "valjuman": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-30"
+  },
+  "rassiro_gongsi": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-30"
+  },
+  "irgoirgo": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 19,
+   "checked": "2026-12-30"
+  },
+  "valueir": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-30"
+  },
+  "moneycalendar": {
+   "contacts": 0,
+   "inactive": true,
+   "last_age": 807,
+   "hidden": true,
+   "checked": "2026-12-30"
+  },
+  "awake_realtimeCheck": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-30"
+  },
+  "shinhanresearch": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-30"
+  },
+  "globaletfi": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-30"
+  },
+  "kyoborsc": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-30"
+  },
+  "shstrategy": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-30",
+   "review": true
+  },
+  "hedgecat0301": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-30"
+  },
+  "meritz_research": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-30"
+  },
+  "KiwoomResearch": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-30"
+  },
+  "yuantaresearch": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-30"
+  },
+  "yuantais": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-30"
+  },
+  "leadingR": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 8,
+   "checked": "2026-12-30"
   }
  },
  "decisions": {
@@ -362,6 +515,136 @@
    "verified": "2026-12-29T05:29:14+00:00",
    "day": "2026-12-29",
    "reason": "identity"
+  },
+  "jeilstock": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "pass"
+  },
+  "kdsut5": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "category"
+  },
+  "blockchainseoul_news": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "pass"
+  },
+  "c_ryptodiary": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "screen"
+  },
+  "biospectatort": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "screen"
+  },
+  "buykkang": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "pass"
+  },
+  "butterbread_diary": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "screen"
+  },
+  "cctgavong": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "screen"
+  },
+  "blockstreetkrcommunity": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "screen"
+  },
+  "chat_jong": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "screen"
+  },
+  "btspick": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "pass"
+  },
+  "blockstreetkr": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "screen"
+  },
+  "bnbchain_southkorea": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "identity"
+  },
+  "bullbitkoreachannel": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "screen"
+  },
+  "bestyeezus": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "screen"
+  },
+  "bqkoreachat": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "pass"
+  },
+  "bulbul2cryptodao": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "pass"
+  },
+  "catsaveworld": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "screen"
+  },
+  "bubblemapskr": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "screen"
+  },
+  "busanstock": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "pass"
+  },
+  "lg_rightnow": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "inactive"
+  },
+  "bebop_chat": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "pass"
+  },
+  "brcapp_korea": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "pass"
+  },
+  "blockalliance": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "pass"
+  },
+  "hanstagram": {
+   "verified": "2026-12-30T01:53:27+00:00",
+   "day": "2026-12-30",
+   "reason": "category"
+  },
+  "adadao_korean": {
+   "verified": "2026-12-29T05:29:14+00:00",
+   "day": "2026-12-30",
+   "reason": "pass"
   }
  }
 }
