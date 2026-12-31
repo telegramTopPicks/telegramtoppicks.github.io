@@ -313,6 +313,159 @@
    "inactive": false,
    "last_age": 8,
    "checked": "2026-12-30"
+  },
+  "hanastrategy": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-31"
+  },
+  "bio_shinhan": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-31",
+   "review": true
+  },
+  "bioksm": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 3,
+   "checked": "2026-12-31"
+  },
+  "bdragon0808": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-31"
+  },
+  "growthbio": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-31"
+  },
+  "alexppark": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-31"
+  },
+  "kis_healthcare": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-31"
+  },
+  "kyobofnbcosmetic": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-31"
+  },
+  "joonsungkim": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-31"
+  },
+  "HanaResearchTelecom": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 9,
+   "checked": "2026-12-31"
+  },
+  "anna7673": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 2,
+   "checked": "2026-12-31"
+  },
+  "kmj_retailcosmetics": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-31"
+  },
+  "KB_EPC_MJ": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 9,
+   "checked": "2026-12-31"
+  },
+  "meritz_fnb": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 7,
+   "checked": "2026-12-31"
+  },
+  "hanabuild": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-31"
+  },
+  "hanafincial": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 10,
+   "checked": "2026-12-31"
+  },
+  "semirae": {
+   "contacts": 0,
+   "inactive": true,
+   "last_age": 190,
+   "hidden": true,
+   "checked": "2026-12-31"
+  },
+  "hanachina": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-31"
+  },
+  "globalmktinsight": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-31",
+   "review": true
+  },
+  "ehdwl": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-31"
+  },
+  "macrojunglemicrolens": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 7,
+   "checked": "2026-12-31"
+  },
+  "econostudy": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2026-12-31"
+  },
+  "economicrypto": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-31"
+  },
+  "miraebond": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2026-12-31"
+  },
+  "hanabond": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 2,
+   "checked": "2026-12-31"
   }
  },
  "decisions": {
@@ -644,6 +797,126 @@
   "adadao_korean": {
    "verified": "2026-12-29T05:29:14+00:00",
    "day": "2026-12-30",
+   "reason": "pass"
+  },
+  "cryptopandann": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "cryptospaniel": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "chikointhebox": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "cryptosch00l": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "cryptomacase": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "churin0329": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "screen"
+  },
+  "cryptoowlnotice": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "chinadagudong": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "teammelonanotice": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "coinking77777": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "chat_mineholdings_kr": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "identity"
+  },
+  "chinastockrestaurant8": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "cobacknamchat": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "screen"
+  },
+  "cihub20": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "cryptodino_dino": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "promotion"
+  },
+  "coinkookbob": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "promotion"
+  },
+  "cryptomouseview": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "coin_labpick": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "inactive"
+  },
+  "cogall2": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "cryptoponyo": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "screen"
+  },
+  "d3_kr_community": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "screen"
+  },
+  "cihub2025": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "promotion"
+  },
+  "cityforkr": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
+   "reason": "pass"
+  },
+  "coinhanna_group": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2026-12-31",
    "reason": "pass"
   }
  }
