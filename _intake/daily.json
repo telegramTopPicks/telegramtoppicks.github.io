@@ -1,19 +1,20 @@
 {
-  "utc": "2026-12-30T01:53:27+00:00",
-  "registered": 332,
+  "utc": "2026-12-31T01:44:35+00:00",
+  "registered": 343,
   "sources": {
     "combot_channel": 100,
     "combot_group": 101,
-    "public_bio": 16
+    "public_bio": 17
   },
-  "new": 6,
-  "waiting": 1016,
+  "new": 8,
+  "waiting": 1013,
   "checked": {
-    "review": 73,
-    "screened": 25,
-    "unconfirmed": 2
+    "review": 58,
+    "screened": 37,
+    "unconfirmed": 2,
+    "contact_only": 3
   },
   "errors": {},
   "stopped": false,
-  "ready": 55
+  "ready": 81
 }
