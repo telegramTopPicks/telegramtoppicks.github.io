@@ -1,24 +1,24 @@
 {
  "report": {
-  "utc": "2026-12-31T01:44:35+00:00",
-  "registered": 343,
+  "utc": "2027-01-01T01:55:45+00:00",
+  "registered": 358,
   "sources": {
    "combot_channel": 100,
    "combot_group": 101,
-   "public_bio": 17
+   "public_bio": 16
   },
-  "new": 8,
-  "waiting": 1013,
+  "new": 10,
+  "waiting": 1008,
   "checked": {
-   "review": 58,
-   "screened": 37,
-   "unconfirmed": 2,
-   "contact_only": 3
+   "review": 68,
+   "screened": 22,
+   "unconfirmed": 9,
+   "contact_only": 1
   },
   "errors": {},
   "stopped": false
  },
- "cursor": 60,
+ "cursor": 80,
  "queue": [
   {
    "id": "aagventures_kr",
@@ -1420,7 +1420,19 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "basketballcrypto",
+    "status": "screened",
+    "kind": "channel",
+    "count": 6851,
+    "ko_hint": true,
+    "topic": "코인",
+    "flags": [],
+    "name": "🏀 크립토농구 (Crypto Basketball) 🏀"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "basketballcryptocoach",
@@ -1428,7 +1440,13 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "basketballcryptocoach",
+    "status": "unconfirmed"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "batbat_field",
@@ -2449,7 +2467,13 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "bountyatm",
+    "status": "unconfirmed"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "box_korea",
@@ -2481,7 +2505,13 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "bqrypto",
+    "status": "unconfirmed"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "brain_and_body_research",
@@ -2535,7 +2565,19 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "bsquared_korea",
+    "status": "screened",
+    "kind": "channel",
+    "count": 394,
+    "ko_hint": true,
+    "topic": "코인",
+    "flags": [],
+    "name": "비제곱 네트워크(B² Network) 한국어 공지방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "btcpentagon",
@@ -2610,7 +2652,21 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "bulbul2cryptochat",
+    "status": "review",
+    "kind": "group",
+    "count": 289,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category"
+    ],
+    "name": "30대에 퇴학당했다 살아돌아온 불불(🔥,🔥)"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "bullbitkoreachannel",
@@ -2706,7 +2762,19 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "c3ummary_chat",
+    "status": "screened",
+    "kind": "group",
+    "count": 170,
+    "ko_hint": true,
+    "topic": "코인",
+    "flags": [],
+    "name": "크세요 :: Chat 💬"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "c_ryptodiary",
@@ -2759,7 +2827,22 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "cancore_io",
+    "status": "review",
+    "kind": "channel",
+    "count": 144149,
+    "ko_hint": false,
+    "topic": null,
+    "flags": [
+     "language",
+     "category"
+    ],
+    "name": "Cancore [Announcements]"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "cancore_kr",
@@ -2767,7 +2850,19 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "cancore_kr",
+    "status": "screened",
+    "kind": "channel",
+    "count": 180,
+    "ko_hint": true,
+    "topic": "코인",
+    "flags": [],
+    "name": "Cancore 한국 공지방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "canton_korea",
@@ -3319,27 +3414,6 @@
    "verified": "2026-12-31T01:44:35+00:00"
   },
   {
-   "id": "chikointhebox",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "directory"
-   ],
-   "expected": "channel",
-   "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "chikointhebox",
-    "status": "screened",
-    "kind": "channel",
-    "count": 14051,
-    "ko_hint": true,
-    "topic": "코인",
-    "flags": [],
-    "name": "치코의 코인상자"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
    "id": "chilizkr",
    "first": "2026-12-29T05:04:08.964219+00:00",
    "sources": [
@@ -3360,48 +3434,6 @@
      "category"
     ],
     "name": "Chiliz - Korean (KR) 🇰🇷"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
-   "id": "chinadagudong",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "directory"
-   ],
-   "expected": "channel",
-   "category": "금융·투자 (Finance)",
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "chinadagudong",
-    "status": "screened",
-    "kind": "channel",
-    "count": 7319,
-    "ko_hint": true,
-    "topic": "주식",
-    "flags": [],
-    "name": "[미래에셋박수진] 중국/홍콩 증시를 봅니다"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
-   "id": "chinastockrestaurant8",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "directory"
-   ],
-   "expected": "channel",
-   "category": "뉴스 (News)",
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "chinastockrestaurant8",
-    "status": "screened",
-    "kind": "channel",
-    "count": 4975,
-    "ko_hint": true,
-    "topic": "주식",
-    "flags": [],
-    "name": "중국주식반점(饭店)"
    },
    "verified": "2026-12-31T01:44:35+00:00"
   },
@@ -3475,33 +3507,11 @@
    "verified": "2026-12-31T01:44:35+00:00"
   },
   {
-   "id": "cihub20",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "directory",
-    "combot",
-    "combot_group"
-   ],
-   "expected": "group",
-   "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "cihub20",
-    "status": "screened",
-    "kind": "group",
-    "count": 4491,
-    "ko_hint": true,
-    "topic": "코인",
-    "flags": [],
-    "name": "코인끼리"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
    "id": "cihub2025",
    "first": "2026-12-29T05:04:08.964219+00:00",
    "sources": [
-    "directory"
+    "directory",
+    "public_bio"
    ],
    "expected": "channel",
    "category": "가상자산 (Crypto)",
@@ -3519,26 +3529,24 @@
    "verified": "2026-12-31T01:44:35+00:00"
   },
   {
-   "id": "cityforkr",
-   "first": "2026-12-29T05:04:08.964219+00:00",
+   "id": "cityforkrann",
+   "first": "2027-01-01T01:55:45+00:00",
    "sources": [
-    "combot",
-    "combot_group"
+    "public_bio"
    ],
-   "expected": "group",
-   "category": null,
-   "attempt": "2026-12-31T01:44:35+00:00",
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
-    "id": "cityforkr",
+    "id": "cityforkrann",
     "status": "screened",
-    "kind": "group",
-    "count": 1765,
+    "kind": "channel",
+    "count": 555,
     "ko_hint": true,
     "topic": "코인",
     "flags": [],
-    "name": "City Protocol KR Community Chat"
+    "name": "City Protocol KR Announcement"
    },
-   "verified": "2026-12-31T01:44:35+00:00"
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "cjddhkeo0",
@@ -3729,6 +3737,20 @@
    "verified": "2026-12-31T01:44:35+00:00"
   },
   {
+   "id": "cobacknam",
+   "first": "2027-01-01T01:55:45+00:00",
+   "sources": [
+    "public_bio"
+   ],
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "cobacknam",
+    "status": "unconfirmed"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
+  },
+  {
    "id": "cobacknamchat",
    "first": "2026-12-29T05:04:08.964219+00:00",
    "sources": [
@@ -3750,10 +3772,25 @@
    "verified": "2026-12-31T01:44:35+00:00"
   },
   {
+   "id": "coblin_ibc",
+   "first": "2027-01-01T01:55:45+00:00",
+   "sources": [
+    "public_bio"
+   ],
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "coblin_ibc",
+    "status": "unconfirmed"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
+  },
+  {
    "id": "coblinforest",
    "first": "2026-12-29T05:04:08.964219+00:00",
    "sources": [
-    "combot"
+    "combot",
+    "public_bio"
    ],
    "expected": "group",
    "category": null,
@@ -3794,32 +3831,11 @@
    "verified": "2026-12-31T01:44:35+00:00"
   },
   {
-   "id": "cogall2",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "combot",
-    "combot_group"
-   ],
-   "expected": "group",
-   "category": null,
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "cogall2",
-    "status": "screened",
-    "kind": "group",
-    "count": 2810,
-    "ko_hint": true,
-    "topic": "코인",
-    "flags": [],
-    "name": "코인 갤러리 소통방"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
    "id": "coin_airdrop_king",
    "first": "2026-12-29T05:29:14+00:00",
    "sources": [
-    "combot_channel"
+    "combot_channel",
+    "public_bio"
    ],
    "expected": "channel",
    "attempt": "2026-12-29T05:29:14+00:00",
@@ -3834,6 +3850,14 @@
     "name": "코인왕 ( 공지방 ◇ 에어드랍 )"
    },
    "verified": "2026-12-29T05:29:14+00:00"
+  },
+  {
+   "id": "coin_kiri",
+   "first": "2027-01-01T01:55:45+00:00",
+   "sources": [
+    "public_bio"
+   ],
+   "expected": null
   },
   {
    "id": "coin_labpick",
@@ -3870,6 +3894,30 @@
     "status": "contact_only"
    },
    "verified": "2026-12-31T01:44:35+00:00"
+  },
+  {
+   "id": "coinaiai_talk",
+   "first": "2027-01-01T01:55:45+00:00",
+   "sources": [
+    "public_bio"
+   ],
+   "expected": null
+  },
+  {
+   "id": "coinboy717",
+   "first": "2027-01-01T01:55:45+00:00",
+   "sources": [
+    "public_bio"
+   ],
+   "expected": null
+  },
+  {
+   "id": "coinboychat",
+   "first": "2027-01-01T01:55:45+00:00",
+   "sources": [
+    "public_bio"
+   ],
+   "expected": null
   },
   {
    "id": "coincatch_channel",
@@ -3932,49 +3980,6 @@
     "topic": "코인",
     "flags": [],
     "name": "코인등대 생존일기"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
-   "id": "coinhanna_group",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "combot",
-    "combot_group"
-   ],
-   "expected": "group",
-   "category": null,
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "coinhanna_group",
-    "status": "screened",
-    "kind": "group",
-    "count": 1681,
-    "ko_hint": true,
-    "topic": "코인",
-    "flags": [],
-    "name": "코인한나의 Honey Chat"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
-   "id": "coinking77777",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "directory"
-   ],
-   "expected": "channel",
-   "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "coinking77777",
-    "status": "screened",
-    "kind": "channel",
-    "count": 5616,
-    "ko_hint": true,
-    "topic": "코인",
-    "flags": [],
-    "name": "따라하면 돈버는 억까인생 근성코 일기장"
    },
    "verified": "2026-12-31T01:44:35+00:00"
   },
@@ -4284,7 +4289,13 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "crypto3summary",
+    "status": "unconfirmed"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "cryptocandy_en",
@@ -4403,90 +4414,6 @@
    "verified": "2026-12-31T01:44:35+00:00"
   },
   {
-   "id": "cryptomacase",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "directory"
-   ],
-   "expected": "channel",
-   "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "cryptomacase",
-    "status": "screened",
-    "kind": "channel",
-    "count": 10754,
-    "ko_hint": true,
-    "topic": "코인",
-    "flags": [],
-    "name": "크립토마카세"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
-   "id": "cryptomouseview",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "directory"
-   ],
-   "expected": "channel",
-   "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "cryptomouseview",
-    "status": "screened",
-    "kind": "channel",
-    "count": 3416,
-    "ko_hint": true,
-    "topic": "코인",
-    "flags": [],
-    "name": "CryptoMouse's View"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
-   "id": "cryptoowlnotice",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "directory"
-   ],
-   "expected": "channel",
-   "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "cryptoowlnotice",
-    "status": "screened",
-    "kind": "channel",
-    "count": 7548,
-    "ko_hint": true,
-    "topic": "코인",
-    "flags": [],
-    "name": "크립토 부엉이🦉"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
-   "id": "cryptopandann",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "directory"
-   ],
-   "expected": "channel",
-   "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "cryptopandann",
-    "status": "screened",
-    "kind": "channel",
-    "count": 15382,
-    "ko_hint": true,
-    "topic": "코인",
-    "flags": [],
-    "name": "Crypto 팬더 공지방🦅"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
    "id": "cryptopangpang",
    "first": "2026-12-29T05:04:08.964219+00:00",
    "sources": [
@@ -4528,27 +4455,6 @@
     "topic": "탈중앙화금융 (DeFi)",
     "flags": [],
     "name": "벼랑 위의 포뇨"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
-   "id": "cryptosch00l",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "directory"
-   ],
-   "expected": "channel",
-   "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "cryptosch00l",
-    "status": "screened",
-    "kind": "channel",
-    "count": 12223,
-    "ko_hint": true,
-    "topic": "코인",
-    "flags": [],
-    "name": "부업연구소 🦅"
    },
    "verified": "2026-12-31T01:44:35+00:00"
   },
@@ -4597,27 +4503,6 @@
      "category"
     ],
     "name": "바다이야기🐳"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
-   "id": "cryptospaniel",
-   "first": "2026-12-29T05:04:08.964219+00:00",
-   "sources": [
-    "directory"
-   ],
-   "expected": "channel",
-   "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "cryptospaniel",
-    "status": "screened",
-    "kind": "channel",
-    "count": 14408,
-    "ko_hint": true,
-    "topic": "코인",
-    "flags": [],
-    "name": "크립토 스패니얼"
    },
    "verified": "2026-12-31T01:44:35+00:00"
   },
@@ -4965,7 +4850,7 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "darwinianetwork_kor",
     "status": "review",
@@ -4977,8 +4862,10 @@
      "language",
      "category",
      "small"
-    ]
-   }
+    ],
+    "name": "Darwinia Network Korean Community"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "davidanecdotekr",
@@ -4988,7 +4875,7 @@
    ],
    "expected": "channel",
    "category": "탈중앙화금융 (DeFi)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "davidanecdotekr",
     "status": "screened",
@@ -4996,8 +4883,10 @@
     "count": 4149,
     "ko_hint": true,
     "topic": "탈중앙화금융 (DeFi)",
-    "flags": []
-   }
+    "flags": [],
+    "name": "David's Anecdote"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "db25777",
@@ -5008,18 +4897,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "db25777",
     "status": "review",
     "kind": "group",
-    "count": 793,
+    "count": 821,
     "ko_hint": true,
     "topic": "코인",
     "flags": [
-     "risk"
-    ]
-   }
+     "risk",
+     "manual"
+    ],
+    "name": "자유홍보방 디비문의 @DBHEREMES"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dbheremes",
@@ -5043,18 +4935,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dbmclarenpe1",
     "status": "review",
     "kind": "group",
-    "count": 134,
+    "count": 137,
     "ko_hint": true,
     "topic": "코인",
     "flags": [
-     "risk"
-    ]
-   }
+     "risk",
+     "manual"
+    ],
+    "name": "자유홍보방 디비문의 @DBMCLarenPE"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dbnetflixdb3",
@@ -5064,18 +4959,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dbnetflixdb3",
     "status": "review",
     "kind": "group",
-    "count": 256,
+    "count": 266,
     "ko_hint": true,
     "topic": "코인",
     "flags": [
-     "risk"
-    ]
-   }
+     "risk",
+     "manual"
+    ],
+    "name": "자유홍보방 디비문의@DBNETFLIXDB"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dcdailycombo1",
@@ -5086,18 +4984,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dcdailycombo1",
     "status": "review",
     "kind": "group",
-    "count": 151,
+    "count": 152,
     "ko_hint": false,
     "topic": "코인",
     "flags": [
      "language"
-    ]
-   }
+    ],
+    "name": "CMC Crypto Referral Group ̈⃝ㅤ"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "ddadon_info",
@@ -5107,16 +5007,18 @@
    ],
    "expected": "channel",
    "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "ddadon_info",
     "status": "screened",
     "kind": "channel",
-    "count": 3709,
+    "count": 3705,
     "ko_hint": true,
     "topic": "가상자산 (Crypto)",
-    "flags": []
-   }
+    "flags": [],
+    "name": "🐷따돈꿀"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "ddat_zip",
@@ -5126,19 +5028,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "ddat_zip",
     "status": "review",
     "kind": "group",
-    "count": 339,
+    "count": 335,
     "ko_hint": false,
     "topic": null,
     "flags": [
      "language",
      "category"
-    ]
-   }
+    ],
+    "name": "땃쥐굴"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dealsitekjy",
@@ -5148,16 +5052,18 @@
    ],
    "expected": "channel",
    "category": "트레이딩 (Trading)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dealsitekjy",
     "status": "screened",
     "kind": "channel",
-    "count": 2269,
+    "count": 2267,
     "ko_hint": true,
     "topic": "주식",
-    "flags": []
-   }
+    "flags": [],
+    "name": "[딜사이트에스]김정엽 전문가 무료커뮤니티"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "debuho",
@@ -5165,7 +5071,13 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "debuho",
+    "status": "unconfirmed"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "decentrawood_korea",
@@ -5175,7 +5087,7 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "decentrawood_korea",
     "status": "review",
@@ -5185,8 +5097,10 @@
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "Decentrawood Korea"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "decksystemskorea",
@@ -5196,19 +5110,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "decksystemskorea",
     "status": "review",
     "kind": "group",
-    "count": 49,
+    "count": 51,
     "ko_hint": true,
     "topic": null,
     "flags": [
      "category",
      "small"
-    ]
-   }
+    ],
+    "name": "deck.systems 덱시스템스 한국 커뮤니티"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "defi_ant",
@@ -5218,18 +5134,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "defi_ant",
     "status": "review",
     "kind": "group",
-    "count": 96,
+    "count": 98,
     "ko_hint": true,
     "topic": "코인",
     "flags": [
      "small"
-    ]
-   }
+    ],
+    "name": "DEFI-ANT 공식 커뮤니티"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "deikjet14",
@@ -5240,18 +5158,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "deikjet14",
     "status": "review",
     "kind": "group",
-    "count": 463,
+    "count": 462,
     "ko_hint": true,
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "💎💎홀사매14💎💎 홀덤을 사랑하는 매니아 💯홀덤 정보방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "delysiumchat_kr",
@@ -5261,16 +5181,18 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "delysiumchat_kr",
     "status": "screened",
     "kind": "group",
-    "count": 116,
+    "count": 117,
     "ko_hint": true,
     "topic": "코인",
-    "flags": []
-   }
+    "flags": [],
+    "name": "델리시움 한국 공식 커뮤니티(채팅)"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "delysiumkorean",
@@ -5280,19 +5202,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "delysiumkorean",
     "status": "review",
     "kind": "group",
-    "count": 427,
+    "count": 428,
     "ko_hint": false,
     "topic": null,
     "flags": [
      "language",
      "category"
-    ]
-   }
+    ],
+    "name": "Delysium Korean Chat"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "despread",
@@ -5302,18 +5226,20 @@
    ],
    "expected": "channel",
    "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "despread",
     "status": "review",
     "kind": "channel",
-    "count": 2240,
+    "count": 2239,
     "ko_hint": false,
     "topic": "가상자산 (Crypto)",
     "flags": [
      "language"
-    ]
-   }
+    ],
+    "name": "DeSpread Channel"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "devitakorea",
@@ -5323,7 +5249,7 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "devitakorea",
     "status": "review",
@@ -5333,8 +5259,10 @@
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "DEVITA Korea Official 🇰🇷"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dexhunter11",
@@ -5344,16 +5272,18 @@
    ],
    "expected": "channel",
    "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dexhunter11",
     "status": "screened",
     "kind": "channel",
-    "count": 2457,
+    "count": 2456,
     "ko_hint": true,
     "topic": "코인",
-    "flags": []
-   }
+    "flags": [],
+    "name": "덱헌의 코인 커뮤니티"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dexwhaletrack",
@@ -5364,16 +5294,20 @@
    "expected": "channel",
    "category": "가상자산 (Crypto)",
    "hold": "review",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dexwhaletrack",
-    "status": "screened",
+    "status": "review",
     "kind": "channel",
-    "count": 6778,
+    "count": 6764,
     "ko_hint": true,
     "topic": "가상자산 (Crypto)",
-    "flags": []
-   }
+    "flags": [
+     "manual"
+    ],
+    "name": "실시간 고래 포지션 추적🎯"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dh_finance",
@@ -5383,16 +5317,18 @@
    ],
    "expected": "channel",
    "category": "금융·투자 (Finance)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dh_finance",
     "status": "screened",
     "kind": "channel",
-    "count": 5002,
+    "count": 5011,
     "ko_hint": true,
     "topic": "주식",
-    "flags": []
-   }
+    "flags": [],
+    "name": "한화 Research 금융 김도하"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dhedge_korea",
@@ -5402,7 +5338,7 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dhedge_korea",
     "status": "review",
@@ -5412,8 +5348,10 @@
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "디헷지 코리아 (dHEDGE KOREA)"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "diatrain",
@@ -5424,16 +5362,20 @@
    "expected": "channel",
    "category": "인공지능 (AI)",
    "hold": "review",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "diatrain",
-    "status": "screened",
+    "status": "review",
     "kind": "channel",
-    "count": 6084,
+    "count": 6074,
     "ko_hint": true,
     "topic": "인공지능 (AI)",
-    "flags": []
-   }
+    "flags": [
+     "manual"
+    ],
+    "name": "💎다이아광산특급열차"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "die_coinz",
@@ -5444,16 +5386,20 @@
    "expected": "channel",
    "category": "인공지능 (AI)",
    "hold": "topic",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "die_coinz",
-    "status": "screened",
+    "status": "review",
     "kind": "channel",
-    "count": 1139,
+    "count": 1135,
     "ko_hint": true,
     "topic": "인공지능 (AI)",
-    "flags": []
-   }
+    "flags": [
+     "manual"
+    ],
+    "name": "사망토큰"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "digital_asset_tdf",
@@ -5463,20 +5409,22 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "digital_asset_tdf",
     "status": "review",
     "kind": "group",
-    "count": 70,
+    "count": 72,
     "ko_hint": false,
     "topic": null,
     "flags": [
      "language",
      "category",
      "small"
-    ]
-   }
+    ],
+    "name": "DIGITAL_ASSET_MANAGER"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "digitalx_official",
@@ -5486,16 +5434,18 @@
    ],
    "expected": "channel",
    "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "digitalx_official",
     "status": "screened",
     "kind": "channel",
-    "count": 3349,
+    "count": 3346,
     "ko_hint": true,
     "topic": "코인",
-    "flags": []
-   }
+    "flags": [],
+    "name": "디지털엑스 Digital X 공식 채널"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dinoexchange_kr",
@@ -5505,18 +5455,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dinoexchange_kr",
     "status": "review",
     "kind": "group",
-    "count": 654,
+    "count": 659,
     "ko_hint": true,
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "Dino.exchange | 한국 커뮤니티 🇰🇷"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "distkorea",
@@ -5526,18 +5478,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "distkorea",
     "status": "review",
     "kind": "group",
-    "count": 9389,
+    "count": 9410,
     "ko_hint": true,
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "디시인사이드 커뮤니티"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "distributor_association",
@@ -5547,18 +5501,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "distributor_association",
     "status": "review",
     "kind": "group",
-    "count": 10765,
+    "count": 10800,
     "ko_hint": true,
     "topic": null,
     "flags": [
-     "category"
-    ]
-   }
+     "category",
+     "manual"
+    ],
+    "name": "🕋전국 총판 연합회 홍보방🕋"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "djjdkd883",
@@ -5613,18 +5570,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dkdlehf5",
     "status": "review",
     "kind": "group",
-    "count": 7742,
+    "count": 7799,
     "ko_hint": true,
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "텔레그램메크로/유령/강초"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dnsan_070",
@@ -5635,16 +5594,18 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dnsan_070",
     "status": "screened",
     "kind": "group",
-    "count": 1427,
+    "count": 1423,
     "ko_hint": true,
     "topic": "주식",
-    "flags": []
-   }
+    "flags": [],
+    "name": "7번방의 선물 - 가치"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dnu_sotong",
@@ -5654,7 +5615,7 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dnu_sotong",
     "status": "review",
@@ -5666,8 +5627,10 @@
      "risk",
      "category",
      "small"
-    ]
-   }
+    ],
+    "name": "더블업 소통방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dodokorea",
@@ -5678,18 +5641,28 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dodokorea",
     "status": "review",
     "kind": "group",
-    "count": 290,
+    "count": 294,
     "ko_hint": true,
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "DODO 한국 공식 커뮤니티"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
+  },
+  {
+   "id": "dogeland01",
+   "first": "2027-01-01T01:55:45+00:00",
+   "sources": [
+    "public_bio"
+   ],
+   "expected": null
   },
   {
    "id": "dogrini",
@@ -5699,16 +5672,18 @@
    ],
    "expected": "channel",
    "category": "금융·투자 (Finance)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dogrini",
     "status": "screened",
     "kind": "channel",
-    "count": 4679,
+    "count": 4673,
     "ko_hint": true,
     "topic": "금융·투자 (Finance)",
-    "flags": []
-   }
+    "flags": [],
+    "name": "주린이 개소리하는 채널"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dokdodao",
@@ -5718,18 +5693,20 @@
    ],
    "expected": "channel",
    "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dokdodao",
     "status": "review",
     "kind": "channel",
-    "count": 8745,
+    "count": 8727,
     "ko_hint": false,
     "topic": "가상자산 (Crypto)",
     "flags": [
      "language"
-    ]
-   }
+    ],
+    "name": "DOKDO - NOTI"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dolbikong",
@@ -5739,16 +5716,18 @@
    ],
    "expected": "channel",
    "category": "금융·투자 (Finance)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dolbikong",
     "status": "screened",
     "kind": "channel",
-    "count": 9646,
+    "count": 9651,
     "ko_hint": true,
     "topic": "주식",
-    "flags": []
-   }
+    "flags": [],
+    "name": "돌비콩의 투자정복"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dolgomagic",
@@ -5759,18 +5738,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dolgomagic",
     "status": "review",
     "kind": "group",
-    "count": 1731,
+    "count": 1728,
     "ko_hint": true,
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "돌곰배매직 쾌락장♨️"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "donatcoin",
@@ -5780,16 +5761,18 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "donatcoin",
     "status": "screened",
     "kind": "group",
-    "count": 199,
+    "count": 200,
     "ko_hint": true,
     "topic": "코인",
-    "flags": []
-   }
+    "flags": [],
+    "name": "Donat coin Official"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dondokings",
@@ -5799,11 +5782,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dondokings",
-    "status": "contact_only"
-   }
+    "status": "review",
+    "kind": "group",
+    "count": 30,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category",
+     "small"
+    ],
+    "name": "돈독킹 수다방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "donha90000",
@@ -5814,11 +5807,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "donha90000",
-    "status": "contact_only"
-   }
+    "status": "review",
+    "kind": "group",
+    "count": 5374,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category",
+     "manual"
+    ],
+    "name": "블랙머니 : 홍보방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dontak00",
@@ -5828,11 +5831,20 @@
    ],
    "expected": "channel",
    "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dontak00",
-    "status": "contact_only"
-   }
+    "status": "review",
+    "kind": "channel",
+    "count": 15966,
+    "ko_hint": false,
+    "topic": "가상자산 (Crypto)",
+    "flags": [
+     "language"
+    ],
+    "name": "돈타쿠"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dontlosemoneyplease",
@@ -5842,11 +5854,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dontlosemoneyplease",
-    "status": "contact_only"
-   }
+    "status": "review",
+    "kind": "group",
+    "count": 659,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category"
+    ],
+    "name": "🔥탕핑"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "donzomplease",
@@ -5857,11 +5878,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "donzomplease",
-    "status": "contact_only"
-   }
+    "status": "review",
+    "kind": "group",
+    "count": 88,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category",
+     "small"
+    ],
+    "name": "돈좀요"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "doosin_nft",
@@ -5871,11 +5902,20 @@
    ],
    "expected": "channel",
    "category": "NFT (NFTs)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "doosin_nft",
-    "status": "contact_only"
-   }
+    "status": "review",
+    "kind": "channel",
+    "count": 5231,
+    "ko_hint": false,
+    "topic": "코인",
+    "flags": [
+     "language"
+    ],
+    "name": "두신의 NFT"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dopaminemaxi",
@@ -5885,11 +5925,20 @@
    ],
    "expected": "channel",
    "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dopaminemaxi",
-    "status": "contact_only"
-   }
+    "status": "review",
+    "kind": "channel",
+    "count": 2936,
+    "ko_hint": false,
+    "topic": "가상자산 (Crypto)",
+    "flags": [
+     "language"
+    ],
+    "name": "Dopamine Maxi"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dopamineonchain",
@@ -5900,11 +5949,20 @@
    "expected": "channel",
    "category": "가상자산 (Crypto)",
    "hold": "stale",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dopamineonchain",
-    "status": "contact_only"
-   }
+    "status": "review",
+    "kind": "channel",
+    "count": 5328,
+    "ko_hint": true,
+    "topic": "코인",
+    "flags": [
+     "manual"
+    ],
+    "name": "도파민 연구소"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "doratman18",
@@ -5914,11 +5972,18 @@
    ],
    "expected": "channel",
    "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "doratman18",
-    "status": "contact_only"
-   }
+    "status": "screened",
+    "kind": "channel",
+    "count": 9794,
+    "ko_hint": true,
+    "topic": "가상자산 (Crypto)",
+    "flags": [],
+    "name": "도랏맨"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "doreamer",
@@ -5929,11 +5994,20 @@
    "expected": "channel",
    "category": "금융·투자 (Finance)",
    "hold": "contact_only",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "doreamer",
-    "status": "contact_only"
-   }
+    "status": "review",
+    "kind": "channel",
+    "count": 2396,
+    "ko_hint": true,
+    "topic": "금융·투자 (Finance)",
+    "flags": [
+     "manual"
+    ],
+    "name": "doreamer의 투자 충전소⛽"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dorisdd2033",
@@ -5943,11 +6017,18 @@
    ],
    "expected": "channel",
    "category": "금융·투자 (Finance)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dorisdd2033",
-    "status": "contact_only"
-   }
+    "status": "screened",
+    "kind": "channel",
+    "count": 4380,
+    "ko_hint": true,
+    "topic": "금융·투자 (Finance)",
+    "flags": [],
+    "name": "부자고양이"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dotofree",
@@ -5957,11 +6038,22 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dotofree",
-    "status": "contact_only"
-   }
+    "status": "review",
+    "kind": "group",
+    "count": 6314,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "risk",
+     "category",
+     "manual"
+    ],
+    "name": "도토 자유홍보방🔥"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dotolounge",
@@ -5972,18 +6064,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dotolounge",
     "status": "review",
     "kind": "group",
-    "count": 1417,
+    "count": 1418,
     "ko_hint": true,
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "도토 라운지 (DOTO Lounge)"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "double_a_w",
@@ -5993,18 +6087,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "double_a_w",
     "status": "review",
     "kind": "group",
-    "count": 7290,
+    "count": 7289,
     "ko_hint": true,
     "topic": null,
     "flags": [
-     "category"
-    ]
-   }
+     "category",
+     "manual"
+    ],
+    "name": "🅰️더블에이🅰️ 자유홍보방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dragonsbkorea",
@@ -6014,7 +6111,7 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dragonsbkorea",
     "status": "review",
@@ -6024,8 +6121,18 @@
     "topic": "코인",
     "flags": [
      "small"
-    ]
-   }
+    ],
+    "name": "SB GROUP Korea"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
+  },
+  {
+   "id": "dreamtommy",
+   "first": "2027-01-01T01:55:45+00:00",
+   "sources": [
+    "public_bio"
+   ],
+   "expected": null
   },
   {
    "id": "drife_kr",
@@ -6036,18 +6143,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "drife_kr",
     "status": "review",
     "kind": "group",
-    "count": 83,
+    "count": 88,
     "ko_hint": true,
     "topic": "코인",
     "flags": [
      "small"
-    ]
-   }
+    ],
+    "name": "Drife 한국 공식 커뮤니티"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dscvr_kr_community",
@@ -6057,20 +6166,22 @@
    ],
    "expected": "group",
    "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dscvr_kr_community",
     "status": "review",
     "kind": "channel",
-    "count": 14,
+    "count": 15,
     "ko_hint": false,
     "topic": "가상자산 (Crypto)",
     "flags": [
      "kind",
      "language",
      "small"
-    ]
-   }
+    ],
+    "name": "dscvr_kr_community"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dsw_official_group",
@@ -6081,19 +6192,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dsw_official_group",
     "status": "review",
     "kind": "group",
-    "count": 3703,
+    "count": 3697,
     "ko_hint": false,
     "topic": null,
     "flags": [
      "language",
      "category"
-    ]
-   }
+    ],
+    "name": "DSW_Official_Group"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dtop_mydata",
@@ -6103,19 +6216,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dtop_mydata",
     "status": "review",
     "kind": "group",
-    "count": 392,
+    "count": 391,
     "ko_hint": false,
     "topic": null,
     "flags": [
      "language",
      "category"
-    ]
-   }
+    ],
+    "name": "DTOP_ MyDATA_DonTONG"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "durian_kr",
@@ -6125,18 +6240,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "durian_kr",
     "status": "review",
     "kind": "group",
-    "count": 548,
+    "count": 547,
     "ko_hint": true,
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "두리안 한국 공식 커뮤니티🇰🇷"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dusrmsss",
@@ -6146,11 +6263,12 @@
    ],
    "expected": "channel",
    "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dusrmsss",
     "status": "contact_only"
-   }
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "dynewscollecters",
@@ -6160,16 +6278,18 @@
    ],
    "expected": "channel",
    "category": "뉴스 (News)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "dynewscollecters",
     "status": "screened",
     "kind": "channel",
-    "count": 3754,
+    "count": 3746,
     "ko_hint": true,
     "topic": "주식",
-    "flags": []
-   }
+    "flags": [],
+    "name": "다영의 뉴스공장"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "eastgoonercrypto",
@@ -6179,18 +6299,20 @@
    ],
    "expected": "channel",
    "category": "가상자산 (Crypto)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "eastgoonercrypto",
     "status": "review",
     "kind": "channel",
-    "count": 2622,
+    "count": 2657,
     "ko_hint": false,
     "topic": "가상자산 (Crypto)",
     "flags": [
      "language"
-    ]
-   }
+    ],
+    "name": "Eastgooner Altcoin"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "ecashkorea",
@@ -6200,16 +6322,18 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "ecashkorea",
     "status": "screened",
     "kind": "group",
-    "count": 417,
+    "count": 418,
     "ko_hint": true,
     "topic": "코인",
-    "flags": []
-   }
+    "flags": [],
+    "name": "eCash Official Korea Group"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "ecochain_korea",
@@ -6219,16 +6343,18 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "ecochain_korea",
     "status": "screened",
     "kind": "group",
-    "count": 123,
+    "count": 124,
     "ko_hint": true,
     "topic": "코인",
-    "flags": []
-   }
+    "flags": [],
+    "name": "ECOC Korea Official 🇰🇷"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "economixxxx",
@@ -6239,19 +6365,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "economixxxx",
     "status": "review",
     "kind": "group",
-    "count": 854,
+    "count": 852,
     "ko_hint": false,
     "topic": null,
     "flags": [
      "language",
      "category"
-    ]
-   }
+    ],
+    "name": "낙서장"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "ehi_chat",
@@ -6261,18 +6389,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "ehi_chat",
     "status": "review",
     "kind": "group",
-    "count": 131,
+    "count": 132,
     "ko_hint": true,
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "이더하이_채팅방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "eightlends_korea",
@@ -6282,18 +6412,20 @@
    ],
    "expected": "group",
    "category": "일반 (General)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "eightlends_korea",
     "status": "review",
     "kind": "group",
-    "count": 5904,
+    "count": 5886,
     "ko_hint": false,
     "topic": "일반 (General)",
     "flags": [
      "language"
-    ]
-   }
+    ],
+    "name": "8lends 커뮤니티"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "emberetta001",
@@ -6303,18 +6435,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "emberetta001",
     "status": "review",
     "kind": "group",
-    "count": 53,
+    "count": 57,
     "ko_hint": true,
     "topic": "스포츠",
     "flags": [
      "small"
-    ]
-   }
+    ],
+    "name": "베레타 소통방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "encyclopedia_ksat",
@@ -6324,19 +6458,21 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "encyclopedia_ksat",
     "status": "review",
     "kind": "group",
-    "count": 33,
+    "count": 35,
     "ko_hint": true,
     "topic": null,
     "flags": [
      "category",
      "small"
-    ]
-   }
+    ],
+    "name": "Encyclopedia"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "engzip",
@@ -6347,18 +6483,20 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "engzip",
     "status": "review",
     "kind": "group",
-    "count": 4889,
+    "count": 4895,
     "ko_hint": true,
     "topic": null,
     "flags": [
      "category"
-    ]
-   }
+    ],
+    "name": "잉글랜드 집현전"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "enjoymyairdrop",
@@ -6368,16 +6506,18 @@
    ],
    "expected": "channel",
    "category": "에어드롭 (Airdrops)",
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "enjoymyairdrop",
     "status": "screened",
     "kind": "channel",
-    "count": 7910,
+    "count": 7897,
     "ko_hint": true,
     "topic": "코인",
-    "flags": []
-   }
+    "flags": [],
+    "name": "청년백수지원금"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "epicpokerroom",
@@ -6387,7 +6527,7 @@
    ],
    "expected": "group",
    "category": null,
-   "attempt": "2026-12-29T05:04:08.964219+00:00",
+   "attempt": "2027-01-01T01:55:45+00:00",
    "result": {
     "id": "epicpokerroom",
     "status": "review",
@@ -6400,8 +6540,10 @@
      "language",
      "category",
      "small"
-    ]
-   }
+    ],
+    "name": "Epic Poker Room(Won Casino)"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "espressokorea_ann",
@@ -8773,7 +8915,8 @@
    "id": "honeyoftodaychat",
    "first": "2026-12-29T05:04:08.964219+00:00",
    "sources": [
-    "combot"
+    "combot",
+    "combot_group"
    ],
    "expected": "group",
    "category": null,
@@ -14132,7 +14275,8 @@
    "id": "orderlynetwork_krchat",
    "first": "2026-12-29T05:04:08.964219+00:00",
    "sources": [
-    "combot"
+    "combot",
+    "combot_group"
    ],
    "expected": "group",
    "category": null,
@@ -15140,7 +15284,13 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "prof_jo",
+    "status": "unconfirmed"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "projectpaikoreaofficial",
@@ -16034,7 +16184,13 @@
    "sources": [
     "public_bio"
    ],
-   "expected": null
+   "expected": null,
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "rokorea",
+    "status": "unconfirmed"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "rolypopa",
@@ -18213,26 +18369,6 @@
    }
   },
   {
-   "id": "teammelonanotice",
-   "first": "2026-12-29T05:29:14+00:00",
-   "sources": [
-    "combot_channel"
-   ],
-   "expected": "channel",
-   "attempt": "2026-12-31T01:44:35+00:00",
-   "result": {
-    "id": "teammelonanotice",
-    "status": "screened",
-    "kind": "channel",
-    "count": 7064,
-    "ko_hint": true,
-    "topic": "뉴스",
-    "flags": [],
-    "name": "팀 메로나 📌공지방"
-   },
-   "verified": "2026-12-31T01:44:35+00:00"
-  },
-  {
    "id": "teamyonseident",
    "first": "2026-12-29T05:04:08.964219+00:00",
    "sources": [
@@ -18886,7 +19022,21 @@
    "sources": [
     "combot_channel"
    ],
-   "expected": "channel"
+   "expected": "channel",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "top1123",
+    "status": "review",
+    "kind": "channel",
+    "count": 1955,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category"
+    ],
+    "name": "TOP 알림방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "topgoalkorea",
@@ -18955,7 +19105,21 @@
    "sources": [
     "combot_channel"
    ],
-   "expected": "channel"
+   "expected": "channel",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "totogall247",
+    "status": "review",
+    "kind": "channel",
+    "count": 111,
+    "ko_hint": true,
+    "topic": "스포츠",
+    "flags": [
+     "risk"
+    ],
+    "name": "토토갤 공지/이벤트/스포츠픽"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "tourcom_blockchain_official",
@@ -19064,7 +19228,21 @@
    "sources": [
     "combot_channel"
    ],
-   "expected": "channel"
+   "expected": "channel",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "trdeverythingkr",
+    "status": "review",
+    "kind": "channel",
+    "count": 1527,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category"
+    ],
+    "name": "Everything 한국 공지방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "trex_chain_kr",
@@ -19176,7 +19354,21 @@
    "sources": [
     "combot_channel"
    ],
-   "expected": "channel"
+   "expected": "channel",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "tvhot_url",
+    "status": "review",
+    "kind": "channel",
+    "count": 144,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category"
+    ],
+    "name": "무료OTT 주소모음"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "twainmm",
@@ -19326,7 +19518,22 @@
    "sources": [
     "combot_channel"
    ],
-   "expected": "channel"
+   "expected": "channel",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "umiraclecity",
+    "status": "review",
+    "kind": "channel",
+    "count": 40,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category",
+     "small"
+    ],
+    "name": "미라클 - 접수방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "unicly_kor",
@@ -19394,7 +19601,21 @@
    "sources": [
     "combot_channel"
    ],
-   "expected": "channel"
+   "expected": "channel",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "upmarket2",
+    "status": "review",
+    "kind": "channel",
+    "count": 320,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category"
+    ],
+    "name": "지금 자동홍보 안하는 바보없지?"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "userving",
@@ -19560,7 +19781,22 @@
    "sources": [
     "combot_channel"
    ],
-   "expected": "channel"
+   "expected": "channel",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "verifyblock_notice",
+    "status": "review",
+    "kind": "channel",
+    "count": 137,
+    "ko_hint": false,
+    "topic": null,
+    "flags": [
+     "language",
+     "category"
+    ],
+    "name": "[RFY] VerifyBlock Official"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "versace44521",
@@ -19671,7 +19907,21 @@
    "sources": [
     "combot_channel"
    ],
-   "expected": "channel"
+   "expected": "channel",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "vietnamkingtravel",
+    "status": "review",
+    "kind": "channel",
+    "count": 360,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category"
+    ],
+    "name": "🇻🇳베트남-나트랑 밤문화, VIP 마사지,노래방(NhaTrang)🇰🇷🔞"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "viewofdata",
@@ -19786,7 +20036,21 @@
    "sources": [
     "combot_channel"
    ],
-   "expected": "channel"
+   "expected": "channel",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "virtuals_kr",
+    "status": "review",
+    "kind": "channel",
+    "count": 1169,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category"
+    ],
+    "name": "Virtuals 한국 공지방"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "vmc_official",
@@ -20123,7 +20387,21 @@
    "sources": [
     "combot_group"
    ],
-   "expected": "group"
+   "expected": "group",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "witch_korea",
+    "status": "review",
+    "kind": "group",
+    "count": 1445,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category"
+    ],
+    "name": "WITCH커뮤니티"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "witch_mj",
@@ -20275,7 +20553,22 @@
    "sources": [
     "combot_group"
    ],
-   "expected": "group"
+   "expected": "group",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "xmfjavmqkd1",
+    "status": "review",
+    "kind": "group",
+    "count": 270,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "risk",
+     "category"
+    ],
+    "name": "백악관 Since-2026"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "xnepeacx",
@@ -20339,6 +20632,14 @@
    }
   },
   {
+   "id": "xsizex",
+   "first": "2027-01-01T01:55:45+00:00",
+   "sources": [
+    "public_bio"
+   ],
+   "expected": null
+  },
+  {
    "id": "xyonetwork_kr",
    "first": "2026-12-29T05:04:08.964219+00:00",
    "sources": [
@@ -20367,7 +20668,21 @@
    "sources": [
     "combot_channel"
    ],
-   "expected": "channel"
+   "expected": "channel",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "yadong697474",
+    "status": "review",
+    "kind": "channel",
+    "count": 191,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category"
+    ],
+    "name": "섯다방 대피소"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "yehxhehdg3",
@@ -20566,7 +20881,21 @@
    "sources": [
     "combot_channel"
    ],
-   "expected": "channel"
+   "expected": "channel",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "yubin_mpga_math",
+    "status": "review",
+    "kind": "channel",
+    "count": 133264,
+    "ko_hint": true,
+    "topic": null,
+    "flags": [
+     "category"
+    ],
+    "name": "유빈‘s 수학 서랍장"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "yuseong_hongbo",
@@ -20675,7 +21004,22 @@
    "sources": [
     "combot_channel"
    ],
-   "expected": "channel"
+   "expected": "channel",
+   "attempt": "2027-01-01T01:55:45+00:00",
+   "result": {
+    "id": "zemiter",
+    "status": "review",
+    "kind": "channel",
+    "count": 7578,
+    "ko_hint": false,
+    "topic": null,
+    "flags": [
+     "language",
+     "category"
+    ],
+    "name": "ZEMITER Official Announcement"
+   },
+   "verified": "2027-01-01T01:55:45+00:00"
   },
   {
    "id": "zerotobaek",
