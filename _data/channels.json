@@ -2964,7 +2964,8 @@
   "observed": "2026-12-31",
   "misses": 0,
   "linkCheck": "2026-12-29",
-  "linkState": "공개 링크 확인"
+  "linkState": "공개 링크 확인",
+  "inactive": false
  },
  {
   "id": "hankyung_fin",
@@ -2991,7 +2992,8 @@
   "d30": null,
   "missing": 2,
   "reviewed": "2026-12-29",
-  "observed": "2026-12-31"
+  "observed": "2026-12-31",
+  "inactive": false
  },
  {
   "id": "Meritz_strategy",
@@ -3022,7 +3024,8 @@
   "reviewed": "2026-12-27",
   "lastPost": "2026-12-17",
   "active": false,
-  "observed": "2026-12-31"
+  "observed": "2026-12-31",
+  "inactive": false
  },
  {
   "id": "china_kis",
@@ -3053,7 +3056,8 @@
   "reviewed": "2026-12-27",
   "lastPost": "2026-12-22",
   "active": true,
-  "observed": "2026-12-31"
+  "observed": "2026-12-31",
+  "inactive": false
  },
  {
   "id": "SK_Research_Asset",
@@ -3095,7 +3099,8 @@
    "2026-12-01": 5867,
    "2026-12-09": 5897,
    "2026-12-25": 5909
-  }
+  },
+  "inactive": false
  },
  {
   "id": "stephenlee_meritz",
@@ -3122,7 +3127,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2026-12-31"
+  "observed": "2026-12-31",
+  "inactive": false
  },
  {
   "id": "HANA_Macro",
@@ -3156,7 +3162,8 @@
    "2026-11-30": 4458,
    "2026-12-16": 4494,
    "2026-12-23": 4501
-  }
+  },
+  "inactive": false
  },
  {
   "id": "rocket_news1",
@@ -3191,7 +3198,8 @@
    "2026-12-11": 7737,
    "2026-12-19": 7706,
    "2026-12-27": 7701
-  }
+  },
+  "inactive": false
  },
  {
   "id": "thebio111",
@@ -3228,7 +3236,8 @@
    "2026-12-11": 6572,
    "2026-12-14": 6565,
    "2026-12-21": 6567
-  }
+  },
+  "inactive": false
  },
  {
   "id": "huhpharm",
@@ -3263,7 +3272,8 @@
    "2026-12-07": 24346,
    "2026-12-16": 24356,
    "2026-12-28": 24349
-  }
+  },
+  "inactive": false
  },
  {
   "id": "stock_messenger",
@@ -3298,7 +3308,8 @@
    "2026-12-10": 24988,
    "2026-12-18": 24919,
    "2026-12-23": 24894
-  }
+  },
+  "inactive": false
  },
  {
   "id": "realtime_stock_news",
@@ -3325,7 +3336,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2026-12-31"
+  "observed": "2026-12-31",
+  "inactive": false
  },
  {
   "id": "ghoststock",
@@ -3352,7 +3364,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2026-12-31"
+  "observed": "2026-12-31",
+  "inactive": false
  },
  {
   "id": "cheonjiilbo",
@@ -3379,7 +3392,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2026-12-31"
+  "observed": "2026-12-31",
+  "inactive": false
  },
  {
   "id": "governmentpolicynews",
@@ -3406,7 +3420,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2026-12-31"
+  "observed": "2026-12-31",
+  "inactive": false
  },
  {
   "id": "politics_monitoring",
@@ -3433,7 +3448,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2026-12-31"
+  "observed": "2026-12-31",
+  "inactive": false
  },
  {
   "id": "hkbioinsight",
@@ -3470,7 +3486,8 @@
    "2026-12-09": 4268,
    "2026-12-14": 4268,
    "2026-12-25": 4267
-  }
+  },
+  "inactive": false
  },
  {
   "id": "naverpopularnews",
@@ -3501,7 +3518,8 @@
   "reviewed": "2026-12-28",
   "lastPost": "2026-12-18",
   "active": false,
-  "observed": "2026-12-31"
+  "observed": "2026-12-31",
+  "inactive": false
  },
  {
   "id": "sedaily_real_estate",
@@ -3532,7 +3550,8 @@
   "reviewed": "2026-12-28",
   "lastPost": "2026-12-19",
   "active": false,
-  "observed": "2026-12-31"
+  "observed": "2026-12-31",
+  "inactive": false
  },
  {
   "id": "web3progamer",
@@ -3559,7 +3578,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2026-12-31"
+  "observed": "2026-12-31",
+  "inactive": false
  },
  {
   "id": "jw_tech",
@@ -3591,7 +3611,8 @@
   "historyCheck": "2026-12-29",
   "series": {
    "2026-12-21": 14178
-  }
+  },
+  "inactive": false
  },
  {
   "id": "cjdbj",
@@ -3625,7 +3646,8 @@
    "2026-11-29": 16405,
    "2026-12-20": 16385,
    "2026-12-25": 16367
-  }
+  },
+  "inactive": false
  },
  {
   "id": "itforyoufromhana",
@@ -3658,7 +3680,8 @@
   "series": {
    "2026-12-02": 13317,
    "2026-12-18": 13341
-  }
+  },
+  "inactive": false
  },
  {
   "id": "mirae_internet",
@@ -3692,7 +3715,8 @@
    "2026-12-06": 8254,
    "2026-12-18": 8271,
    "2026-12-19": 8270
-  }
+  },
+  "inactive": false
  },
  {
   "id": "meritz_tech",
@@ -3727,7 +3751,8 @@
    "2026-12-15": 25064,
    "2026-12-21": 25110,
    "2026-12-26": 25153
-  }
+  },
+  "inactive": false
  },
  {
   "id": "kisemicon",
@@ -11321,6 +11346,306 @@
   "added": "2026-12-31",
   "state": "인원 확인",
   "linkCheck": "2026-12-31",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "dolbikong",
+  "slug": "dolbikong",
+  "name": "돌비콩의 투자정복",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 9651,
+  "count": "9,651",
+  "photo": "",
+  "desc": "돌비콩의 투자정복에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 887,
+  "missing": 0,
+  "checked": "2027-01-01",
+  "observed": "2027-01-01",
+  "added": "2027-01-01",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-01",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "basketballcrypto",
+  "slug": "basketballcrypto",
+  "name": "🏀 크립토농구 (Crypto Basketball) 🏀",
+  "group": false,
+  "topic": "코인",
+  "label": "코인",
+  "cat": "crypto",
+  "num": 6851,
+  "count": "6,851",
+  "photo": "",
+  "desc": "🏀 크립토농구 (Crypto Basketball) 🏀에서 코인 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 888,
+  "missing": 0,
+  "checked": "2027-01-01",
+  "observed": "2027-01-01",
+  "added": "2027-01-01",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-01",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "dh_finance",
+  "slug": "dh_finance",
+  "name": "한화 Research 금융 김도하",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 5011,
+  "count": "5,011",
+  "photo": "",
+  "desc": "한화 Research 금융 김도하에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 889,
+  "missing": 0,
+  "checked": "2027-01-01",
+  "observed": "2027-01-01",
+  "added": "2027-01-01",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-01",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "dynewscollecters",
+  "slug": "dynewscollecters",
+  "name": "다영의 뉴스공장",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 3746,
+  "count": "3,746",
+  "photo": "",
+  "desc": "다영의 뉴스공장에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 890,
+  "missing": 0,
+  "checked": "2027-01-01",
+  "observed": "2027-01-01",
+  "added": "2027-01-01",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-01",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "dealsitekjy",
+  "slug": "dealsitekjy",
+  "name": "[딜사이트에스]김정엽 전문가 무료커뮤니티",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 2267,
+  "count": "2,267",
+  "photo": "",
+  "desc": "[딜사이트에스]김정엽 전문가 무료커뮤니티에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 891,
+  "missing": 0,
+  "checked": "2027-01-01",
+  "observed": "2027-01-01",
+  "added": "2027-01-01",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-01",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "dnsan_070",
+  "slug": "dnsan_070",
+  "name": "7번방의 선물 - 가치",
+  "group": true,
+  "topic": "주식",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 1423,
+  "count": "1,423",
+  "photo": "",
+  "desc": "7번방의 선물 - 가치에서 주식 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 892,
+  "missing": 0,
+  "checked": "2027-01-01",
+  "observed": "2027-01-01",
+  "added": "2027-01-01",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-01",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "coindeungdae",
+  "slug": "coindeungdae",
+  "name": "코인등대 생존일기",
+  "group": false,
+  "topic": "코인",
+  "label": "코인",
+  "cat": "crypto",
+  "num": 1124,
+  "count": "1,124",
+  "photo": "",
+  "desc": "코인등대 생존일기에서 코인 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 893,
+  "missing": 0,
+  "checked": "2027-01-01",
+  "observed": "2027-01-01",
+  "added": "2027-01-01",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-01",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "cryptocurrychatroom",
+  "slug": "cryptocurrychatroom",
+  "name": "크립토커리:대화방",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 605,
+  "count": "605",
+  "photo": "",
+  "desc": "크립토커리:대화방에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 894,
+  "missing": 0,
+  "checked": "2027-01-01",
+  "observed": "2027-01-01",
+  "added": "2027-01-01",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-01",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "cityforkrann",
+  "slug": "cityforkrann",
+  "name": "City Protocol KR Announcement",
+  "group": false,
+  "topic": "코인",
+  "label": "코인",
+  "cat": "crypto",
+  "num": 555,
+  "count": "555",
+  "photo": "",
+  "desc": "City Protocol KR Announcement에서 코인 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 895,
+  "missing": 0,
+  "checked": "2027-01-01",
+  "observed": "2027-01-01",
+  "added": "2027-01-01",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-01",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "cryptokracommunity",
+  "slug": "cryptokracommunity",
+  "name": "🇰🇷 CryptoKorean 크립토코리안🇰🇷",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 284,
+  "count": "284",
+  "photo": "",
+  "desc": "🇰🇷 CryptoKorean 크립토코리안🇰🇷에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 896,
+  "missing": 0,
+  "checked": "2027-01-01",
+  "observed": "2027-01-01",
+  "added": "2027-01-01",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-01",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "cancore_kr",
+  "slug": "cancore_kr",
+  "name": "Cancore 한국 공지방",
+  "group": false,
+  "topic": "코인",
+  "label": "코인",
+  "cat": "crypto",
+  "num": 180,
+  "count": "180",
+  "photo": "",
+  "desc": "Cancore 한국 공지방에서 코인 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 897,
+  "missing": 0,
+  "checked": "2027-01-01",
+  "observed": "2027-01-01",
+  "added": "2027-01-01",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-01",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "c3ummary_chat",
+  "slug": "c3ummary_chat",
+  "name": "크세요 :: Chat 💬",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 170,
+  "count": "170",
+  "photo": "",
+  "desc": "크세요 :: Chat 💬에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 898,
+  "missing": 0,
+  "checked": "2027-01-01",
+  "observed": "2027-01-01",
+  "added": "2027-01-01",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-01",
   "linkState": "공개 링크 확인",
   "d1": null,
   "d7": null,

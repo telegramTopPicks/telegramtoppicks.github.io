@@ -466,6 +466,160 @@
    "inactive": false,
    "last_age": 2,
    "checked": "2026-12-31"
+  },
+  "fastlandnews": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 2,
+   "checked": "2027-01-01"
+  },
+  "hankyung_fin": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-01"
+  },
+  "Meritz_strategy": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 12,
+   "checked": "2027-01-01"
+  },
+  "china_kis": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-01"
+  },
+  "SK_Research_Asset": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 11,
+   "checked": "2027-01-01"
+  },
+  "stephenlee_meritz": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 14,
+   "checked": "2027-01-01"
+  },
+  "HANA_Macro": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 3,
+   "checked": "2027-01-01"
+  },
+  "rocket_news1": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-01",
+   "review": true
+  },
+  "thebio111": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-01"
+  },
+  "huhpharm": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 2,
+   "checked": "2027-01-01"
+  },
+  "stock_messenger": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-01",
+   "review": true
+  },
+  "realtime_stock_news": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 2,
+   "checked": "2027-01-01"
+  },
+  "ghoststock": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 11,
+   "checked": "2027-01-01"
+  },
+  "cheonjiilbo": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-01"
+  },
+  "governmentpolicynews": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-01"
+  },
+  "politics_monitoring": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-01"
+  },
+  "hkbioinsight": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-01"
+  },
+  "naverpopularnews": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-01"
+  },
+  "sedaily_real_estate": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-01"
+  },
+  "web3progamer": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 6,
+   "checked": "2027-01-01",
+   "review": true
+  },
+  "jw_tech": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 22,
+   "checked": "2027-01-01"
+  },
+  "cjdbj": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 2,
+   "checked": "2027-01-01"
+  },
+  "itforyoufromhana": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-01",
+   "review": true
+  },
+  "mirae_internet": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 2,
+   "checked": "2027-01-01"
+  },
+  "meritz_tech": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-01"
   }
  },
  "decisions": {
@@ -918,6 +1072,181 @@
    "verified": "2026-12-31T01:44:35+00:00",
    "day": "2026-12-31",
    "reason": "pass"
+  },
+  "doratman18": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "screen"
+  },
+  "dolbikong": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "pass"
+  },
+  "enjoymyairdrop": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "promotion"
+  },
+  "basketballcrypto": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "pass"
+  },
+  "dh_finance": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "pass"
+  },
+  "dogrini": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "screen"
+  },
+  "dorisdd2033": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "screen"
+  },
+  "davidanecdotekr": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "screen"
+  },
+  "dynewscollecters": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "pass"
+  },
+  "ddadon_info": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "screen"
+  },
+  "digitalx_official": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "identity"
+  },
+  "dexhunter11": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "inactive"
+  },
+  "dealsitekjy": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "pass"
+  },
+  "dnsan_070": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "pass"
+  },
+  "dailyeddieherald": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "screen"
+  },
+  "coindeungdae": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "pass"
+  },
+  "cryptocurrychatroom": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "pass"
+  },
+  "no_gongju": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "changed"
+  },
+  "cityforkrann": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "pass"
+  },
+  "ecashkorea": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "identity"
+  },
+  "bsquared_korea": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "inactive"
+  },
+  "coded_dao_chat": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "promotion"
+  },
+  "qwerbet_chat": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "identity"
+  },
+  "cryptokracommunity": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "pass"
+  },
+  "qwerkor": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "inactive"
+  },
+  "donatcoin": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "identity"
+  },
+  "cancore_kr": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "pass"
+  },
+  "c3ummary_chat": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "pass"
+  },
+  "oasisprotocolkorea": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "inactive"
+  },
+  "sportspickai": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "promotion"
+  },
+  "nftgokorea": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "identity"
+  },
+  "moonapp_koreaann": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "inactive"
+  },
+  "ecochain_korea": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "identity"
+  },
+  "royaltodayofficial": {
+   "verified": "2026-12-31T01:44:35+00:00",
+   "day": "2027-01-01",
+   "reason": "identity"
+  },
+  "delysiumchat_kr": {
+   "verified": "2027-01-01T01:55:45+00:00",
+   "day": "2027-01-01",
+   "reason": "identity"
   }
  }
 }
