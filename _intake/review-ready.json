@@ -44,17 +44,6 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
-  "id": "dogeland01",
-  "status": "screened",
-  "kind": "channel",
-  "count": 20663,
-  "ko_hint": true,
-  "topic": "코인",
-  "flags": [],
-  "name": "코인 갤러리(Coin gallery)",
-  "verified": "2027-01-02T01:59:49+00:00"
- },
- {
   "id": "kdsut5",
   "status": "screened",
   "kind": "channel",
@@ -64,17 +53,6 @@
   "flags": [],
   "name": "알림방 LIVE스포츠 [ZICO]",
   "verified": "2026-12-30T01:53:27+00:00"
- },
- {
-  "id": "harveyspectermike",
-  "status": "screened",
-  "kind": "channel",
-  "count": 12579,
-  "ko_hint": true,
-  "topic": "경제",
-  "flags": [],
-  "name": "Harvey's Macro Story",
-  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "friedsquid26",
@@ -165,17 +143,6 @@
   "verified": "2027-01-02T01:59:49+00:00"
  },
  {
-  "id": "gaori777",
-  "status": "screened",
-  "kind": "channel",
-  "count": 7681,
-  "ko_hint": true,
-  "topic": "코인",
-  "flags": [],
-  "name": "코인시티 x MEMECITY",
-  "verified": "2027-01-02T01:59:49+00:00"
- },
- {
   "id": "goraetrackerkr",
   "status": "screened",
   "kind": "channel",
@@ -207,17 +174,6 @@
   "flags": [],
   "name": "코스모스 생태계 에어드랍 소개",
   "verified": "2026-12-29T05:29:14+00:00"
- },
- {
-  "id": "coinboychat",
-  "status": "screened",
-  "kind": "group",
-  "count": 6006,
-  "ko_hint": true,
-  "topic": "코인",
-  "flags": [],
-  "name": "코인소년과 친구들의 수다방 💬",
-  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "biospectatort",
@@ -372,17 +328,6 @@
   "flags": [],
   "name": "🐷따돈꿀",
   "verified": "2027-01-01T01:55:45+00:00"
- },
- {
-  "id": "haedalinvest",
-  "status": "screened",
-  "kind": "group",
-  "count": 3700,
-  "ko_hint": true,
-  "topic": "코인",
-  "flags": [],
-  "name": "9와 3/4 승강장(코인하는 해달)",
-  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "cctgavong",
@@ -605,17 +550,6 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
-  "id": "goberny1",
-  "status": "screened",
-  "kind": "channel",
-  "count": 1931,
-  "ko_hint": true,
-  "topic": "주식",
-  "flags": [],
-  "name": "고버니 미국주식 트레이딩 센터",
-  "verified": "2027-01-02T01:59:49+00:00"
- },
- {
   "id": "bangguseokcrypto",
   "status": "screened",
   "kind": "channel",
@@ -693,17 +627,6 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
-  "id": "goldcowchat",
-  "status": "screened",
-  "kind": "group",
-  "count": 1457,
-  "ko_hint": true,
-  "topic": "코인",
-  "flags": [],
-  "name": "골드카우 Crypto 채팅방",
-  "verified": "2027-01-02T01:59:49+00:00"
- },
- {
   "id": "alpha123kr",
   "status": "screened",
   "kind": "channel",
@@ -723,17 +646,6 @@
   "topic": "스포츠",
   "flags": [],
   "name": "FightID 한국 공식 커뮤니티",
-  "verified": "2027-01-02T01:59:49+00:00"
- },
- {
-  "id": "gemhub_protocol",
-  "status": "screened",
-  "kind": "group",
-  "count": 1318,
-  "ko_hint": true,
-  "topic": "코인",
-  "flags": [],
-  "name": "GemHUB_Protocol_KOR",
   "verified": "2027-01-02T01:59:49+00:00"
  },
  {
@@ -1012,28 +924,6 @@
   "verified": "2026-12-31T01:44:35+00:00"
  },
  {
-  "id": "geumjalove",
-  "status": "screened",
-  "kind": "group",
-  "count": 255,
-  "ko_hint": true,
-  "topic": "코인",
-  "flags": [],
-  "name": "금자의 부자되는 상장알림방",
-  "verified": "2027-01-02T01:59:49+00:00"
- },
- {
-  "id": "hashbon_kr",
-  "status": "screened",
-  "kind": "group",
-  "count": 250,
-  "ko_hint": true,
-  "topic": "코인",
-  "flags": [],
-  "name": "Hashbon I $HASH 커뮤니티 🇰🇷",
-  "verified": "2027-01-02T01:59:49+00:00"
- },
- {
   "id": "qwerkor",
   "status": "screened",
   "kind": "channel",
@@ -1076,17 +966,6 @@
   "flags": [],
   "name": "Donat coin Official",
   "verified": "2027-01-01T01:55:45+00:00"
- },
- {
-  "id": "forthbox_korean",
-  "status": "screened",
-  "kind": "group",
-  "count": 196,
-  "ko_hint": true,
-  "topic": "코인",
-  "flags": [],
-  "name": "🇰🇷 ForthBox_한국어-korean",
-  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "oasisprotocolkorea",

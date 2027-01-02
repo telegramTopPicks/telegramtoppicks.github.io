@@ -3788,7 +3788,8 @@
    "2026-12-11": 15624,
    "2026-12-17": 15624,
    "2026-12-22": 15625
-  }
+  },
+  "inactive": false
  },
  {
   "id": "eugene2team",
@@ -3821,7 +3822,8 @@
   "series": {
    "2026-12-10": 7212,
    "2026-12-27": 7271
-  }
+  },
+  "inactive": false
  },
  {
   "id": "myu_moonyu",
@@ -3849,7 +3851,8 @@
   "directory": "https://telegramchannels.io/channel/myus-research-ai-web3",
   "missing": 0,
   "checked": "2026-12-29",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "coincodekr",
@@ -3877,7 +3880,9 @@
   "missing": 0,
   "checked": "2026-12-29",
   "observed": "2027-01-01",
-  "d30": null
+  "d30": null,
+  "suspended": true,
+  "inactive": true
  },
  {
   "id": "xvgwhitedog2",
@@ -3905,7 +3910,8 @@
   "missing": 0,
   "checked": "2026-12-29",
   "observed": "2027-01-01",
-  "d30": null
+  "d30": null,
+  "inactive": false
  },
  {
   "id": "coinsaywhat",
@@ -3933,7 +3939,8 @@
   "missing": 0,
   "checked": "2026-12-29",
   "observed": "2027-01-01",
-  "d30": null
+  "d30": null,
+  "inactive": false
  },
  {
   "id": "bsc_farmer_kr",
@@ -3961,7 +3968,8 @@
   },
   "d7": null,
   "state": "인원 확인",
-  "d30": null
+  "d30": null,
+  "inactive": false
  },
  {
   "id": "coinboys",
@@ -3989,7 +3997,8 @@
   "missing": 0,
   "checked": "2026-12-29",
   "observed": "2027-01-01",
-  "d30": null
+  "d30": null,
+  "inactive": false
  },
  {
   "id": "jutrobedzielepsze",
@@ -4017,7 +4026,8 @@
   "missing": 0,
   "checked": "2026-12-29",
   "observed": "2027-01-01",
-  "d30": null
+  "d30": null,
+  "inactive": false
  },
  {
   "id": "ggyuweb3",
@@ -4048,7 +4058,8 @@
   "reviewed": "2026-12-28",
   "lastPost": "2026-12-27",
   "active": true,
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "coinpo2",
@@ -4076,7 +4087,8 @@
   "directory": "https://telegramchannels.io/channel/channel-p73itd0e",
   "missing": 0,
   "checked": "2026-12-29",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "jirum",
@@ -4103,7 +4115,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "hotdeal_kr",
@@ -4130,7 +4143,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "RuliDeals",
@@ -4157,7 +4171,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "airkorea",
@@ -4184,7 +4199,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "banjang9",
@@ -4212,7 +4228,8 @@
   "missing": 0,
   "checked": "2026-12-29",
   "observed": "2027-01-01",
-  "d30": null
+  "d30": null,
+  "inactive": false
  },
  {
   "id": "saramgal",
@@ -4239,7 +4256,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "iuuuuu",
@@ -4266,7 +4284,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "taeyeon_sss",
@@ -4293,7 +4312,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "pomnyun",
@@ -4320,7 +4340,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "best_article",
@@ -4347,7 +4368,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "yongsan_cgv_4dx",
@@ -4374,7 +4396,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "megabox_coex_dolby",
@@ -4401,7 +4424,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "daumPopular",
@@ -4428,7 +4452,8 @@
   "d30": null,
   "missing": 1,
   "reviewed": "2026-12-28",
-  "observed": "2027-01-01"
+  "observed": "2027-01-01",
+  "inactive": false
  },
  {
   "id": "blockstackchatkorea",
@@ -11721,6 +11746,281 @@
   "added": "2027-01-01",
   "state": "인원 확인",
   "linkCheck": "2027-01-01",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "dogeland01",
+  "slug": "dogeland01",
+  "name": "코인 갤러리(Coin gallery)",
+  "group": false,
+  "topic": "코인",
+  "label": "코인",
+  "cat": "crypto",
+  "num": 20662,
+  "count": "20,662",
+  "photo": "",
+  "desc": "코인 갤러리(Coin gallery)에서 코인 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 899,
+  "missing": 0,
+  "checked": "2027-01-02",
+  "observed": "2027-01-02",
+  "added": "2027-01-02",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-02",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "harveyspectermike",
+  "slug": "harveyspectermike",
+  "name": "Harvey's Macro Story",
+  "group": false,
+  "topic": "경제",
+  "label": "경제",
+  "cat": "economy",
+  "num": 12579,
+  "count": "12,579",
+  "photo": "",
+  "desc": "Harvey's Macro Story에서 경제 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 900,
+  "missing": 0,
+  "checked": "2027-01-02",
+  "observed": "2027-01-02",
+  "added": "2027-01-02",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-02",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "gaori777",
+  "slug": "gaori777",
+  "name": "코인시티 x MEMECITY",
+  "group": false,
+  "topic": "코인",
+  "label": "코인",
+  "cat": "crypto",
+  "num": 7681,
+  "count": "7,681",
+  "photo": "",
+  "desc": "코인시티 x MEMECITY에서 코인 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 901,
+  "missing": 0,
+  "checked": "2027-01-02",
+  "observed": "2027-01-02",
+  "added": "2027-01-02",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-02",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "coinboychat",
+  "slug": "coinboychat",
+  "name": "코인소년과 친구들의 수다방 💬",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 6006,
+  "count": "6,006",
+  "photo": "",
+  "desc": "코인소년과 친구들의 수다방 💬에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 902,
+  "missing": 0,
+  "checked": "2027-01-02",
+  "observed": "2027-01-02",
+  "added": "2027-01-02",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-02",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "haedalinvest",
+  "slug": "haedalinvest",
+  "name": "9와 3/4 승강장(코인하는 해달)",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 3700,
+  "count": "3,700",
+  "photo": "",
+  "desc": "9와 3/4 승강장(코인하는 해달)에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 903,
+  "missing": 0,
+  "checked": "2027-01-02",
+  "observed": "2027-01-02",
+  "added": "2027-01-02",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-02",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "goberny1",
+  "slug": "goberny1",
+  "name": "고버니 미국주식 트레이딩 센터",
+  "group": false,
+  "topic": "주식",
+  "label": "주식",
+  "cat": "stock",
+  "num": 1931,
+  "count": "1,931",
+  "photo": "",
+  "desc": "고버니 미국주식 트레이딩 센터에서 주식 관련 한국어 소식을 확인할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 904,
+  "missing": 0,
+  "checked": "2027-01-02",
+  "observed": "2027-01-02",
+  "added": "2027-01-02",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-02",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "goldcowchat",
+  "slug": "goldcowchat",
+  "name": "골드카우 Crypto 채팅방",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 1457,
+  "count": "1,457",
+  "photo": "",
+  "desc": "골드카우 Crypto 채팅방에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 905,
+  "missing": 0,
+  "checked": "2027-01-02",
+  "observed": "2027-01-02",
+  "added": "2027-01-02",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-02",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "gemhub_protocol",
+  "slug": "gemhub_protocol",
+  "name": "GemHUB_Protocol_KOR",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 1318,
+  "count": "1,318",
+  "photo": "",
+  "desc": "GemHUB_Protocol_KOR에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 906,
+  "missing": 0,
+  "checked": "2027-01-02",
+  "observed": "2027-01-02",
+  "added": "2027-01-02",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-02",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "geumjalove",
+  "slug": "geumjalove",
+  "name": "금자의 부자되는 상장알림방",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 255,
+  "count": "255",
+  "photo": "",
+  "desc": "금자의 부자되는 상장알림방에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 907,
+  "missing": 0,
+  "checked": "2027-01-02",
+  "observed": "2027-01-02",
+  "added": "2027-01-02",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-02",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "hashbon_kr",
+  "slug": "hashbon_kr",
+  "name": "Hashbon I $HASH 커뮤니티 🇰🇷",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 250,
+  "count": "250",
+  "photo": "",
+  "desc": "Hashbon I $HASH 커뮤니티 🇰🇷에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 908,
+  "missing": 0,
+  "checked": "2027-01-02",
+  "observed": "2027-01-02",
+  "added": "2027-01-02",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-02",
+  "linkState": "공개 링크 확인",
+  "d1": null,
+  "d7": null,
+  "d30": null
+ },
+ {
+  "id": "forthbox_korean",
+  "slug": "forthbox_korean",
+  "name": "🇰🇷 ForthBox_한국어-korean",
+  "group": true,
+  "topic": "코인",
+  "label": "그룹방",
+  "cat": "groups",
+  "num": 196,
+  "count": "196",
+  "photo": "",
+  "desc": "🇰🇷 ForthBox_한국어-korean에서 코인 관련 한국어 대화에 참여할 수 있습니다.",
+  "source": "telegram_preview",
+  "order": 909,
+  "missing": 0,
+  "checked": "2027-01-02",
+  "observed": "2027-01-02",
+  "added": "2027-01-02",
+  "state": "인원 확인",
+  "linkCheck": "2027-01-02",
   "linkState": "공개 링크 확인",
   "d1": null,
   "d7": null,

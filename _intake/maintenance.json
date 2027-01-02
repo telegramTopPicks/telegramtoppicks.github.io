@@ -620,6 +620,156 @@
    "inactive": false,
    "last_age": 0,
    "checked": "2027-01-01"
+  },
+  "kisemicon": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 3,
+   "checked": "2027-01-02"
+  },
+  "eugene2team": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-02"
+  },
+  "myu_moonyu": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-02"
+  },
+  "coincodekr": {
+   "contacts": 0,
+   "inactive": true,
+   "last_age": 668,
+   "hidden": true,
+   "checked": "2027-01-02"
+  },
+  "xvgwhitedog2": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-02"
+  },
+  "coinsaywhat": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-02"
+  },
+  "bsc_farmer_kr": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 3,
+   "checked": "2027-01-02"
+  },
+  "coinboys": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-02"
+  },
+  "jutrobedzielepsze": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-02"
+  },
+  "ggyuweb3": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-02"
+  },
+  "coinpo2": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 2,
+   "checked": "2027-01-02"
+  },
+  "jirum": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-02"
+  },
+  "hotdeal_kr": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-02"
+  },
+  "RuliDeals": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-02"
+  },
+  "airkorea": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-02"
+  },
+  "banjang9": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-02"
+  },
+  "saramgal": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 1,
+   "checked": "2027-01-02",
+   "review": true
+  },
+  "iuuuuu": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 57,
+   "checked": "2027-01-02"
+  },
+  "taeyeon_sss": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 20,
+   "checked": "2027-01-02"
+  },
+  "pomnyun": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 7,
+   "checked": "2027-01-02"
+  },
+  "best_article": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-02"
+  },
+  "yongsan_cgv_4dx": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 2,
+   "checked": "2027-01-02"
+  },
+  "megabox_coex_dolby": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-02"
+  },
+  "daumPopular": {
+   "contacts": 0,
+   "inactive": false,
+   "last_age": 0,
+   "checked": "2027-01-02"
+  },
+  "blockstackchatkorea": {
+   "contacts": 0,
+   "checked": "2027-01-02"
   }
  },
  "decisions": {
@@ -1246,6 +1396,166 @@
   "delysiumchat_kr": {
    "verified": "2027-01-01T01:55:45+00:00",
    "day": "2027-01-01",
+   "reason": "identity"
+  },
+  "dogeland01": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "pass"
+  },
+  "harveyspectermike": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "pass"
+  },
+  "friedsquid26": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "eyang92": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "heedan22": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "gaori777": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "pass"
+  },
+  "goraetrackerkr": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "coinboychat": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "pass"
+  },
+  "heedan_memo": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "ferisbook": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "haedalinvest": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "pass"
+  },
+  "fireantrade": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "finalbossview": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "farcasterkor": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "goberny1": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "pass"
+  },
+  "g2gbio": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "goldcowchat": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "pass"
+  },
+  "fightid_krfan": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "identity"
+  },
+  "gemhub_protocol": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "pass"
+  },
+  "gyulgyul2": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "fightid_korean": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "identity"
+  },
+  "fackmeo": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "espressokorea_ann": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "getmoneywithbrother": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "fomodao_community": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "screen"
+  },
+  "gsergsergsergserg32": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "category"
+  },
+  "hcmstarbarbershop1": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "category"
+  },
+  "geumjalove": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "pass"
+  },
+  "hashbon_kr": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "pass"
+  },
+  "granx_chain_official": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "identity"
+  },
+  "forthbox_korean": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
+   "reason": "pass"
+  },
+  "guildfi_kr": {
+   "verified": "2027-01-02T01:59:49+00:00",
+   "day": "2027-01-02",
    "reason": "identity"
   }
  }
