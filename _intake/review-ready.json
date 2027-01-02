@@ -44,6 +44,17 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "dogeland01",
+  "status": "screened",
+  "kind": "channel",
+  "count": 20663,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "코인 갤러리(Coin gallery)",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
   "id": "kdsut5",
   "status": "screened",
   "kind": "channel",
@@ -53,6 +64,28 @@
   "flags": [],
   "name": "알림방 LIVE스포츠 [ZICO]",
   "verified": "2026-12-30T01:53:27+00:00"
+ },
+ {
+  "id": "harveyspectermike",
+  "status": "screened",
+  "kind": "channel",
+  "count": 12579,
+  "ko_hint": true,
+  "topic": "경제",
+  "flags": [],
+  "name": "Harvey's Macro Story",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
+  "id": "friedsquid26",
+  "status": "screened",
+  "kind": "channel",
+  "count": 12225,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "꿀프티 (세상 억까..) 공지방",
+  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "board_the_ark",
@@ -99,6 +132,17 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "eyang92",
+  "status": "screened",
+  "kind": "channel",
+  "count": 7977,
+  "ko_hint": true,
+  "topic": "금융·투자 (Finance)",
+  "flags": [],
+  "name": "작업중이양",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
   "id": "enjoymyairdrop",
   "status": "screened",
   "kind": "channel",
@@ -108,6 +152,39 @@
   "flags": [],
   "name": "청년백수지원금",
   "verified": "2027-01-01T01:55:45+00:00"
+ },
+ {
+  "id": "heedan22",
+  "status": "screened",
+  "kind": "channel",
+  "count": 7742,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "희단이의 Web3 꿀정보 공지방",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
+  "id": "gaori777",
+  "status": "screened",
+  "kind": "channel",
+  "count": 7681,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "코인시티 x MEMECITY",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
+  "id": "goraetrackerkr",
+  "status": "screened",
+  "kind": "channel",
+  "count": 7557,
+  "ko_hint": true,
+  "topic": "트레이딩 (Trading)",
+  "flags": [],
+  "name": "고따 일기장",
+  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "c_ryptodiary",
@@ -130,6 +207,17 @@
   "flags": [],
   "name": "코스모스 생태계 에어드랍 소개",
   "verified": "2026-12-29T05:29:14+00:00"
+ },
+ {
+  "id": "coinboychat",
+  "status": "screened",
+  "kind": "group",
+  "count": 6006,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "코인소년과 친구들의 수다방 💬",
+  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "biospectatort",
@@ -176,6 +264,17 @@
   "verified": "2026-12-30T01:53:27+00:00"
  },
  {
+  "id": "heedan_memo",
+  "status": "screened",
+  "kind": "channel",
+  "count": 4707,
+  "ko_hint": true,
+  "topic": "라이프스타일 (Lifestyle)",
+  "flags": [],
+  "name": "희단이 메모장",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
   "id": "dogrini",
   "status": "screened",
   "kind": "channel",
@@ -207,6 +306,17 @@
   "flags": [],
   "name": "크립토 꿀통 허니통 (DinoLabs)",
   "verified": "2026-12-31T01:44:35+00:00"
+ },
+ {
+  "id": "ferisbook",
+  "status": "screened",
+  "kind": "channel",
+  "count": 4395,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "Feri's Book📖",
+  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "dorisdd2033",
@@ -264,6 +374,17 @@
   "verified": "2027-01-01T01:55:45+00:00"
  },
  {
+  "id": "haedalinvest",
+  "status": "screened",
+  "kind": "group",
+  "count": 3700,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "9와 3/4 승강장(코인하는 해달)",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
   "id": "cctgavong",
   "status": "screened",
   "kind": "channel",
@@ -286,6 +407,17 @@
   "verified": "2027-01-01T01:55:45+00:00"
  },
  {
+  "id": "fireantrade",
+  "status": "screened",
+  "kind": "channel",
+  "count": 3170,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "불개미 시황 + 뻘글 + 살려줘",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
   "id": "aurumresearch",
   "status": "screened",
   "kind": "channel",
@@ -295,6 +427,28 @@
   "flags": [],
   "name": "Aurum Research - 투자 정보 공유",
   "verified": "2026-12-29T05:29:14+00:00"
+ },
+ {
+  "id": "finalbossview",
+  "status": "screened",
+  "kind": "channel",
+  "count": 3053,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "끝판대장 공개 브리핑",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
+  "id": "farcasterkor",
+  "status": "screened",
+  "kind": "channel",
+  "count": 2922,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "Base & Farcaster diving",
+  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "coin_labpick",
@@ -451,6 +605,17 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "goberny1",
+  "status": "screened",
+  "kind": "channel",
+  "count": 1931,
+  "ko_hint": true,
+  "topic": "주식",
+  "flags": [],
+  "name": "고버니 미국주식 트레이딩 센터",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
   "id": "bangguseokcrypto",
   "status": "screened",
   "kind": "channel",
@@ -495,6 +660,17 @@
   "verified": "2026-12-30T01:53:27+00:00"
  },
  {
+  "id": "g2gbio",
+  "status": "screened",
+  "kind": "channel",
+  "count": 1671,
+  "ko_hint": true,
+  "topic": "건강 (Health)",
+  "flags": [],
+  "name": "G2GBIO IR/PR",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
   "id": "anomakorea",
   "status": "screened",
   "kind": "channel",
@@ -517,6 +693,17 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "goldcowchat",
+  "status": "screened",
+  "kind": "group",
+  "count": 1457,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "골드카우 Crypto 채팅방",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
   "id": "alpha123kr",
   "status": "screened",
   "kind": "channel",
@@ -528,6 +715,39 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "fightid_krfan",
+  "status": "screened",
+  "kind": "group",
+  "count": 1423,
+  "ko_hint": true,
+  "topic": "스포츠",
+  "flags": [],
+  "name": "FightID 한국 공식 커뮤니티",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
+  "id": "gemhub_protocol",
+  "status": "screened",
+  "kind": "group",
+  "count": 1318,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "GemHUB_Protocol_KOR",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
+  "id": "gyulgyul2",
+  "status": "screened",
+  "kind": "group",
+  "count": 1308,
+  "ko_hint": true,
+  "topic": "일반 (General)",
+  "flags": [],
+  "name": "귤귤이의 우당탕탕 수다방",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
   "id": "dailyeddieherald",
   "status": "screened",
   "kind": "channel",
@@ -537,6 +757,28 @@
   "flags": [],
   "name": "Daily Eddie Herald",
   "verified": "2026-12-31T01:44:35+00:00"
+ },
+ {
+  "id": "fightid_korean",
+  "status": "screened",
+  "kind": "channel",
+  "count": 1235,
+  "ko_hint": true,
+  "topic": "스포츠",
+  "flags": [],
+  "name": "FightID 한국 공식 공지방",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
+  "id": "fackmeo",
+  "status": "screened",
+  "kind": "channel",
+  "count": 1218,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "팩머 크립토",
+  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "bubblemapskr",
@@ -559,6 +801,28 @@
   "flags": [],
   "name": "뭐 재밌는거 있냐?",
   "verified": "2026-12-29T05:29:14+00:00"
+ },
+ {
+  "id": "espressokorea_ann",
+  "status": "screened",
+  "kind": "channel",
+  "count": 1085,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "Espresso Korea 공지방",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
+  "id": "getmoneywithbrother",
+  "status": "screened",
+  "kind": "channel",
+  "count": 1072,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "형이랑 돈 버는 채널",
+  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "lg_rightnow",
@@ -603,6 +867,17 @@
   "flags": [],
   "name": "🚀💫4딸라 가즈아 대화방💫🚀",
   "verified": "2026-12-29T05:29:14+00:00"
+ },
+ {
+  "id": "fomodao_community",
+  "status": "screened",
+  "kind": "group",
+  "count": 749,
+  "ko_hint": true,
+  "topic": "가상자산 (Crypto)",
+  "flags": [],
+  "name": "FOMO_DAO 커뮤니티",
+  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "airdropgazza",
@@ -660,6 +935,17 @@
   "verified": "2026-12-29T05:29:14+00:00"
  },
  {
+  "id": "gsergsergsergserg32",
+  "status": "screened",
+  "kind": "group",
+  "count": 444,
+  "ko_hint": true,
+  "topic": "스포츠",
+  "flags": [],
+  "name": "𝐊𝐎𝐑전국𝖤스포츠 홀덤 소통방",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
   "id": "ecashkorea",
   "status": "screened",
   "kind": "group",
@@ -680,6 +966,17 @@
   "flags": [],
   "name": "비제곱 네트워크(B² Network) 한국어 공지방",
   "verified": "2027-01-01T01:55:45+00:00"
+ },
+ {
+  "id": "hcmstarbarbershop1",
+  "status": "screened",
+  "kind": "group",
+  "count": 350,
+  "ko_hint": true,
+  "topic": "여행",
+  "flags": [],
+  "name": "호치민 스타 이발소 소통방",
+  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "coincatch_channel",
@@ -715,6 +1012,28 @@
   "verified": "2026-12-31T01:44:35+00:00"
  },
  {
+  "id": "geumjalove",
+  "status": "screened",
+  "kind": "group",
+  "count": 255,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "금자의 부자되는 상장알림방",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
+  "id": "hashbon_kr",
+  "status": "screened",
+  "kind": "group",
+  "count": 250,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "Hashbon I $HASH 커뮤니티 🇰🇷",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
   "id": "qwerkor",
   "status": "screened",
   "kind": "channel",
@@ -724,6 +1043,17 @@
   "flags": [],
   "name": "QWERBET.GG",
   "verified": "2026-12-31T01:44:35+00:00"
+ },
+ {
+  "id": "granx_chain_official",
+  "status": "screened",
+  "kind": "group",
+  "count": 222,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "GRANX(그랑엑스) Official Community",
+  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "astraofficial",
@@ -748,6 +1078,17 @@
   "verified": "2027-01-01T01:55:45+00:00"
  },
  {
+  "id": "forthbox_korean",
+  "status": "screened",
+  "kind": "group",
+  "count": 196,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "🇰🇷 ForthBox_한국어-korean",
+  "verified": "2027-01-02T01:59:49+00:00"
+ },
+ {
   "id": "oasisprotocolkorea",
   "status": "screened",
   "kind": "channel",
@@ -757,6 +1098,17 @@
   "flags": [],
   "name": "오아시스 네트워크 ($ROSE) 공지 채널",
   "verified": "2026-12-31T01:44:35+00:00"
+ },
+ {
+  "id": "guildfi_kr",
+  "status": "screened",
+  "kind": "group",
+  "count": 162,
+  "ko_hint": true,
+  "topic": "코인",
+  "flags": [],
+  "name": "Zentry 한국 (비공식) 커뮤니티",
+  "verified": "2027-01-02T01:59:49+00:00"
  },
  {
   "id": "sportspickai",
